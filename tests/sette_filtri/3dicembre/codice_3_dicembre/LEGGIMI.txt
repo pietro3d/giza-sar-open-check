@@ -1,0 +1,11 @@
+Codice del 3 dicembre 2026, il muro finto attraverso i filtri in serie (Lab di accadradinuovo.com).
+
+Le impronte dei sigilli si controllano da questa cartella:
+  sha256sum -c 43_manu_20261203/C3/SIGILLO_C3.sha256
+  cd 43_manu_20261203 && sha256sum -c SIGILLO_ADDENDUM_C.sha256
+
+I programmi non girano da soli. Usano la replica e i dati del pacchetto del 1 dicembre (package_en.zip, cartella replica) e i tracking
+salvati, e hanno i percorsi assoluti della mia macchina. Servono a leggere esattamente cosa ho calcolato.
+prova_C.py (addendum C), prova_C2.py (esplorativa), lancia_fila_C3.py e prova_C3.py (addendum C3, sigillati), prova_C4_riassunto.py,
+prova_C5_regolazione_x50.py e prova_C5_W.py (a posteriori, finestra 1.990 e 2.500), striscia_per_riga.py (pixel forti per linea di azimut),
+controlli_finali.py (fase uguale e fasce lontane). In 42_sette_filtri_20261201 i 3 programmi del 1 dicembre coperti dal sigillo.

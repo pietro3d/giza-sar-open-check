@@ -1,0 +1,531 @@
+{
+ "K": 295,
+ "W": 175,
+ "linee": {
+  "manu": {
+   "sagoma": {
+    "A": {
+     "posizione": {
+      "valore": 0.9060771443321778,
+      "uguali_o_meglio": 1,
+      "su": 136,
+      "finestra_migliore_P": 130,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.9191452395479242,
+      "uguali_o_meglio": 0,
+      "su": 230,
+      "riconosciuta": true
+     },
+     "quota_libera": {
+      "valore": 0.9209745064778622,
+      "dp_del_massimo": 1,
+      "uguali_o_meglio": 130,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.9191452395479242,
+      "uguali_o_meglio": 698,
+      "su": 32885
+     },
+     "riconosciuta": true
+    },
+    "B": {
+     "posizione": {
+      "valore": 0.9060771443321778,
+      "uguali_o_meglio": 1,
+      "su": 136,
+      "finestra_migliore_P": 130,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.9165101490604846,
+      "uguali_o_meglio": 5,
+      "su": 230,
+      "riconosciuta": true
+     },
+     "quota_libera": {
+      "valore": 0.9172370135457384,
+      "dp_del_massimo": -1,
+      "uguali_o_meglio": 144,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.9165101490604846,
+      "uguali_o_meglio": 786,
+      "su": 32885
+     },
+     "riconosciuta": true
+    },
+    "C": {
+     "posizione": {
+      "valore": 0.9060771443321778,
+      "uguali_o_meglio": 1,
+      "su": 136,
+      "finestra_migliore_P": 130,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.9204477393515424,
+      "uguali_o_meglio": 5,
+      "su": 230,
+      "riconosciuta": true
+     },
+     "quota_libera": {
+      "valore": 0.9204477393515424,
+      "dp_del_massimo": 0,
+      "uguali_o_meglio": 133,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.9204477393515424,
+      "uguali_o_meglio": 619,
+      "su": 32655
+     },
+     "riconosciuta": true
+    }
+   },
+   "finestre_13_piu_luminose_0_35m": [
+    {
+     "P_inizio": 130,
+     "valore": 0.9101408658455639
+    },
+    {
+     "P_inizio": 131,
+     "valore": 0.9060771443321778
+    },
+    {
+     "P_inizio": 129,
+     "valore": 0.9056125082970721
+    },
+    {
+     "P_inizio": 132,
+     "valore": 0.9001548786783685
+    },
+    {
+     "P_inizio": 128,
+     "valore": 0.8997861199203482
+    }
+   ],
+   "valore_P131_143": 0.9060771443321778,
+   "macchie_5pct": [
+    {
+     "celle": 794,
+     "P_da": 43,
+     "P_a": 50,
+     "z_da": 23.75,
+     "z_a": 90.25,
+     "P_centro": 46.95088161209068,
+     "z_centro": 55.11964735516373
+    },
+    {
+     "celle": 214,
+     "P_da": 67,
+     "P_a": 72,
+     "z_da": 71.75,
+     "z_a": 99.75,
+     "P_centro": 69.20093457943925,
+     "z_centro": 90.04672897196262
+    },
+    {
+     "celle": 198,
+     "P_da": 138,
+     "P_a": 144,
+     "z_da": 0.25,
+     "z_a": 29.25,
+     "P_centro": 141.25252525252526,
+     "z_centro": 14.275252525252526
+    },
+    {
+     "celle": 109,
+     "P_da": 130,
+     "P_a": 131,
+     "z_da": 0.25,
+     "z_a": 28.75,
+     "P_centro": 130.5137614678899,
+     "z_centro": 13.947247706422019
+    },
+    {
+     "celle": 61,
+     "P_da": 125,
+     "P_a": 126,
+     "z_da": 0.25,
+     "z_a": 20.25,
+     "P_centro": 125.67213114754098,
+     "z_centro": 8.528688524590164
+    }
+   ],
+   "soglia_top5": 0.9496644295302014,
+   "rho_L_contro_L_scarto200": -0.13921124902091822
+  },
+  "c1": {
+   "sagoma": {
+    "A": {
+     "posizione": {
+      "valore": 0.8458293384467879,
+      "uguali_o_meglio": 5,
+      "su": 136,
+      "finestra_migliore_P": 136,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.8783008937371353,
+      "uguali_o_meglio": 98,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.9425503355704699,
+      "dp_del_massimo": 5,
+      "uguali_o_meglio": 117,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.8783008937371353,
+      "uguali_o_meglio": 1184,
+      "su": 32885
+     },
+     "riconosciuta": false
+    },
+    "B": {
+     "posizione": {
+      "valore": 0.8458293384467879,
+      "uguali_o_meglio": 5,
+      "su": 136,
+      "finestra_migliore_P": 136,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.8911661790856421,
+      "uguali_o_meglio": 63,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.9509747523170343,
+      "dp_del_massimo": 5,
+      "uguali_o_meglio": 96,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.8911661790856421,
+      "uguali_o_meglio": 916,
+      "su": 32885
+     },
+     "riconosciuta": false
+    },
+    "C": {
+     "posizione": {
+      "valore": 0.8458293384467879,
+      "uguali_o_meglio": 5,
+      "su": 136,
+      "finestra_migliore_P": 136,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.8800693092639401,
+      "uguali_o_meglio": 87,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.9359291218351622,
+      "dp_del_massimo": 4,
+      "uguali_o_meglio": 120,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.8800693092639401,
+      "uguali_o_meglio": 922,
+      "su": 32655
+     },
+     "riconosciuta": false
+    }
+   },
+   "finestre_13_piu_luminose_0_35m": [
+    {
+     "P_inizio": 136,
+     "valore": 0.8866066819086955
+    },
+    {
+     "P_inizio": 135,
+     "valore": 0.8818939449811933
+    },
+    {
+     "P_inizio": 134,
+     "valore": 0.8711188140718342
+    },
+    {
+     "P_inizio": 132,
+     "valore": 0.8514713474445017
+    },
+    {
+     "P_inizio": 133,
+     "valore": 0.8512205914890478
+    }
+   ],
+   "valore_P131_143": 0.8458293384467879,
+   "macchie_5pct": [
+    {
+     "celle": 772,
+     "P_da": 140,
+     "P_a": 148,
+     "z_da": 5.25,
+     "z_a": 96.25,
+     "P_centro": 145.3134715025907,
+     "z_centro": 52.943005181347154
+    },
+    {
+     "celle": 262,
+     "P_da": 139,
+     "P_a": 142,
+     "z_da": 9.75,
+     "z_a": 63.75,
+     "P_centro": 140.44274809160305,
+     "z_centro": 33.05343511450382
+    },
+    {
+     "celle": 129,
+     "P_da": 18,
+     "P_a": 22,
+     "z_da": 71.75,
+     "z_a": 99.75,
+     "P_centro": 19.643410852713178,
+     "z_centro": 89.73062015503876
+    },
+    {
+     "celle": 71,
+     "P_da": 104,
+     "P_a": 106,
+     "z_da": 0.25,
+     "z_a": 18.25,
+     "P_centro": 104.61971830985915,
+     "z_centro": 7.200704225352113
+    },
+    {
+     "celle": 67,
+     "P_da": 137,
+     "P_a": 139,
+     "z_da": 82.25,
+     "z_a": 99.75,
+     "P_centro": 137.56716417910448,
+     "z_centro": 90.80970149253731
+    },
+    {
+     "celle": 52,
+     "P_da": 100,
+     "P_a": 102,
+     "z_da": 0.25,
+     "z_a": 15.75,
+     "P_centro": 100.5576923076923,
+     "z_centro": 5.894230769230769
+    }
+   ],
+   "soglia_top5": 0.9496644295302014,
+   "rho_L_contro_L_scarto200": 0.43835350171912124
+  },
+  "c2": {
+   "sagoma": {
+    "A": {
+     "posizione": {
+      "valore": 0.8227007891437422,
+      "uguali_o_meglio": 5,
+      "su": 136,
+      "finestra_migliore_P": 136,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.892727317425304,
+      "uguali_o_meglio": 56,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.9476705397510767,
+      "dp_del_massimo": 5,
+      "uguali_o_meglio": 87,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.892727317425304,
+      "uguali_o_meglio": 1544,
+      "su": 32885
+     },
+     "riconosciuta": false
+    },
+    "B": {
+     "posizione": {
+      "valore": 0.8227007891437422,
+      "uguali_o_meglio": 5,
+      "su": 136,
+      "finestra_migliore_P": 136,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.894119527005433,
+      "uguali_o_meglio": 63,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.944212536158845,
+      "dp_del_massimo": 5,
+      "uguali_o_meglio": 116,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.894119527005433,
+      "uguali_o_meglio": 1584,
+      "su": 32885
+     },
+     "riconosciuta": false
+    },
+    "C": {
+     "posizione": {
+      "valore": 0.8227007891437422,
+      "uguali_o_meglio": 5,
+      "su": 136,
+      "finestra_migliore_P": 136,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.8932347336150469,
+      "uguali_o_meglio": 55,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.9370818550908037,
+      "dp_del_massimo": 4,
+      "uguali_o_meglio": 111,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.8932347336150469,
+      "uguali_o_meglio": 1469,
+      "su": 32655
+     },
+     "riconosciuta": false
+    }
+   },
+   "finestre_13_piu_luminose_0_35m": [
+    {
+     "P_inizio": 136,
+     "valore": 0.9338004277601595
+    },
+    {
+     "P_inizio": 135,
+     "valore": 0.9226491629176193
+    },
+    {
+     "P_inizio": 134,
+     "valore": 0.9034294564495908
+    },
+    {
+     "P_inizio": 133,
+     "valore": 0.8861641713990709
+    },
+    {
+     "P_inizio": 132,
+     "valore": 0.860520687366325
+    }
+   ],
+   "valore_P131_143": 0.8227007891437422,
+   "macchie_5pct": [
+    {
+     "celle": 551,
+     "P_da": 42,
+     "P_a": 48,
+     "z_da": 46.75,
+     "z_a": 99.75,
+     "P_centro": 45.57350272232305,
+     "z_centro": 72.86705989110708
+    },
+    {
+     "celle": 304,
+     "P_da": 144,
+     "P_a": 148,
+     "z_da": 0.25,
+     "z_a": 32.75,
+     "P_centro": 146.0953947368421,
+     "z_centro": 15.271381578947368
+    },
+    {
+     "celle": 125,
+     "P_da": 67,
+     "P_a": 70,
+     "z_da": 32.25,
+     "z_a": 57.75,
+     "P_centro": 68.352,
+     "z_centro": 43.338
+    },
+    {
+     "celle": 93,
+     "P_da": 140,
+     "P_a": 142,
+     "z_da": 6.75,
+     "z_a": 37.75,
+     "P_centro": 141.10752688172042,
+     "z_centro": 23.572580645161292
+    },
+    {
+     "celle": 85,
+     "P_da": 146,
+     "P_a": 148,
+     "z_da": 85.75,
+     "z_a": 99.75,
+     "P_centro": 146.98823529411766,
+     "z_centro": 92.91470588235295
+    },
+    {
+     "celle": 78,
+     "P_da": 75,
+     "P_a": 77,
+     "z_da": 27.75,
+     "z_a": 47.75,
+     "P_centro": 76.42307692307692,
+     "z_centro": 37.993589743589745
+    },
+    {
+     "celle": 70,
+     "P_da": 72,
+     "P_a": 72,
+     "z_da": 25.75,
+     "z_a": 60.25,
+     "P_centro": 72.0,
+     "z_centro": 43.0
+    },
+    {
+     "celle": 46,
+     "P_da": 68,
+     "P_a": 68,
+     "z_da": 60.75,
+     "z_a": 83.25,
+     "P_centro": 68.0,
+     "z_centro": 72.0
+    },
+    {
+     "celle": 34,
+     "P_da": 0,
+     "P_a": 0,
+     "z_da": 0.25,
+     "z_a": 16.75,
+     "P_centro": 0.0,
+     "z_centro": 8.5
+    }
+   ],
+   "soglia_top5": 0.9496644295302014,
+   "rho_L_contro_L_scarto200": 0.15887952044492548
+  }
+ }
+}

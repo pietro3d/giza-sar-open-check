@@ -1,0 +1,23 @@
+{
+ "lavoro": "c1_reale_intera",
+ "K": 295,
+ "linea": "c1",
+ "scarto_azimut_px": -2100,
+ "tipo": "reale",
+ "parte": "intera",
+ "centro_hz": 0,
+ "bin_per_maschera": 1772,
+ "riquadri": 487,
+ "striscia_range": [
+  13313,
+  14207
+ ],
+ "errore_DFT_relativo": 5.520273390212871e-12,
+ "errore_look_relativo": 6.892253091919487e-16,
+ "errore_moduli_massimo_relativo": null,
+ "qualita_mediana_centro": 0.999385967322013,
+ "processi": 28,
+ "secondi": 50.82767053700081,
+ "rss_picco_kib": 3584024,
+ "fine_utc": "2026-12-03T18:16:22Z"
+}

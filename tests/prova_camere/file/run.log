@@ -1,0 +1,101 @@
+2026-09-23T13:17:29.990670+00:00 sigillo scritto, sha256 d74fb2f593ca74bf627fe785848230ec7cf2e1b81914eeea8a328e266803da71
+2026-09-23T13:17:37.366102+00:00 1004 segno +1: preparo lo spettro
+2026-09-23T13:17:39.350946+00:00 0916 segno +1: preparo lo spettro
+2026-09-23T13:17:50.871249+00:00 0916 segno +1: sotto-apertura 1/151
+2026-09-23T13:17:52.189550+00:00 1004 segno +1: sotto-apertura 1/151
+2026-09-23T13:18:23.707985+00:00 0916 segno +1: sotto-apertura 11/151
+2026-09-23T13:18:27.406483+00:00 1004 segno +1: sotto-apertura 11/151
+2026-09-23T13:19:04.131354+00:00 0916 segno +1: sotto-apertura 21/151
+2026-09-23T13:19:10.372675+00:00 1004 segno +1: sotto-apertura 21/151
+2026-09-23T13:19:37.093818+00:00 0916 segno +1: sotto-apertura 31/151
+2026-09-23T13:19:47.571937+00:00 1004 segno +1: sotto-apertura 31/151
+2026-09-23T13:20:10.454397+00:00 0916 segno +1: sotto-apertura 41/151
+2026-09-23T13:20:24.301134+00:00 1004 segno +1: sotto-apertura 41/151
+2026-09-23T13:20:39.828948+00:00 0916 segno +1: sotto-apertura 51/151
+2026-09-23T13:21:00.701647+00:00 1004 segno +1: sotto-apertura 51/151
+2026-09-23T13:21:11.820879+00:00 0916 segno +1: sotto-apertura 61/151
+2026-09-23T13:21:33.309019+00:00 1004 segno +1: sotto-apertura 61/151
+2026-09-23T13:21:43.579293+00:00 0916 segno +1: sotto-apertura 71/151
+2026-09-23T13:22:07.396233+00:00 1004 segno +1: sotto-apertura 71/151
+2026-09-23T13:22:15.205079+00:00 0916 segno +1: sotto-apertura 81/151
+2026-09-23T13:22:39.069162+00:00 1004 segno +1: sotto-apertura 81/151
+2026-09-23T13:22:46.452203+00:00 0916 segno +1: sotto-apertura 91/151
+2026-09-23T13:23:11.730964+00:00 1004 segno +1: sotto-apertura 91/151
+2026-09-23T13:23:16.160588+00:00 0916 segno +1: sotto-apertura 101/151
+2026-09-23T13:23:45.060976+00:00 1004 segno +1: sotto-apertura 101/151
+2026-09-23T13:23:46.534132+00:00 0916 segno +1: sotto-apertura 111/151
+2026-09-23T13:24:16.336177+00:00 0916 segno +1: sotto-apertura 121/151
+2026-09-23T13:24:18.308297+00:00 1004 segno +1: sotto-apertura 111/151
+2026-09-23T13:24:48.903870+00:00 0916 segno +1: sotto-apertura 131/151
+2026-09-23T13:24:50.680573+00:00 1004 segno +1: sotto-apertura 121/151
+2026-09-23T13:25:18.956914+00:00 0916 segno +1: sotto-apertura 141/151
+2026-09-23T13:25:24.002244+00:00 1004 segno +1: sotto-apertura 131/151
+2026-09-23T13:25:49.688115+00:00 0916 segno +1: sotto-apertura 151/151
+2026-09-23T13:25:54.937901+00:00 1004 segno +1: sotto-apertura 141/151
+2026-09-23T13:26:18.729061+00:00 1004 segno +1: sotto-apertura 151/151
+2026-09-23T13:26:34.318631+00:00 0916 segno +1 P1: qualita mediana 0.986, spostamento mediano |Y| 0.00 mm
+2026-09-23T13:27:01.143313+00:00 1004 segno +1 P1: qualita mediana 0.986, spostamento mediano |Y| 0.00 mm
+2026-09-23T13:27:06.894700+00:00 0916 segno +1 P2: qualita mediana 0.998, spostamento mediano |Y| 0.00 mm
+2026-09-23T13:27:06.967479+00:00 0916 segno +1: tracking salvato in 568 s
+2026-09-23T13:27:06.967794+00:00 0916 segno -1: preparo lo spettro
+2026-09-23T13:27:15.812740+00:00 0916 segno -1: sotto-apertura 1/151
+2026-09-23T13:27:38.406349+00:00 0916 segno -1: sotto-apertura 11/151
+2026-09-23T13:27:59.580530+00:00 0916 segno -1: sotto-apertura 21/151
+2026-09-23T13:28:05.070196+00:00 1004 segno +1 P2: qualita mediana 0.998, spostamento mediano |Y| 0.00 mm
+2026-09-23T13:28:05.177719+00:00 1004 segno +1: tracking salvato in 628 s
+2026-09-23T13:28:05.178046+00:00 1004 segno -1: preparo lo spettro
+2026-09-23T13:28:22.536835+00:00 1004 segno -1: sotto-apertura 1/151
+2026-09-23T13:28:23.870773+00:00 0916 segno -1: sotto-apertura 31/151
+2026-09-23T13:28:54.180591+00:00 0916 segno -1: sotto-apertura 41/151
+2026-09-23T13:29:00.319102+00:00 1004 segno -1: sotto-apertura 11/151
+2026-09-23T13:29:26.005945+00:00 0916 segno -1: sotto-apertura 51/151
+2026-09-23T13:29:35.177875+00:00 1004 segno -1: sotto-apertura 21/151
+2026-09-23T13:29:56.698833+00:00 0916 segno -1: sotto-apertura 61/151
+2026-09-23T13:30:12.977185+00:00 1004 segno -1: sotto-apertura 31/151
+2026-09-23T13:30:27.929660+00:00 0916 segno -1: sotto-apertura 71/151
+2026-09-23T13:30:46.437218+00:00 1004 segno -1: sotto-apertura 41/151
+2026-09-23T13:30:56.899079+00:00 0916 segno -1: sotto-apertura 81/151
+2026-09-23T13:31:19.445938+00:00 1004 segno -1: sotto-apertura 51/151
+2026-09-23T13:31:26.834088+00:00 0916 segno -1: sotto-apertura 91/151
+2026-09-23T13:31:53.097251+00:00 1004 segno -1: sotto-apertura 61/151
+2026-09-23T13:31:57.521746+00:00 0916 segno -1: sotto-apertura 101/151
+2026-09-23T13:32:26.660754+00:00 1004 segno -1: sotto-apertura 71/151
+2026-09-23T13:32:27.931695+00:00 0916 segno -1: sotto-apertura 111/151
+2026-09-23T13:32:58.290059+00:00 0916 segno -1: sotto-apertura 121/151
+2026-09-23T13:33:00.359693+00:00 1004 segno -1: sotto-apertura 81/151
+2026-09-23T13:33:29.011610+00:00 0916 segno -1: sotto-apertura 131/151
+2026-09-23T13:33:34.434336+00:00 1004 segno -1: sotto-apertura 91/151
+2026-09-23T13:33:59.483925+00:00 0916 segno -1: sotto-apertura 141/151
+2026-09-23T13:34:07.687761+00:00 1004 segno -1: sotto-apertura 101/151
+2026-09-23T13:34:30.564908+00:00 0916 segno -1: sotto-apertura 151/151
+2026-09-23T13:34:39.981532+00:00 1004 segno -1: sotto-apertura 111/151
+2026-09-23T13:35:04.204207+00:00 1004 segno -1: sotto-apertura 121/151
+2026-09-23T13:35:26.060324+00:00 0916 segno -1 P1: qualita mediana 0.986, spostamento mediano |Y| 0.00 mm
+2026-09-23T13:35:28.049146+00:00 1004 segno -1: sotto-apertura 131/151
+2026-09-23T13:35:54.222768+00:00 1004 segno -1: sotto-apertura 141/151
+2026-09-23T13:36:19.223412+00:00 1004 segno -1: sotto-apertura 151/151
+2026-09-23T13:36:22.643699+00:00 0916 segno -1 P2: qualita mediana 0.998, spostamento mediano |Y| 0.00 mm
+2026-09-23T13:36:22.959387+00:00 0916 segno -1: tracking salvato in 556 s
+2026-09-23T13:37:04.077202+00:00 1004 segno -1 P1: qualita mediana 0.986, spostamento mediano |Y| 0.00 mm
+2026-09-23T13:37:28.271673+00:00 0916 segno +1 P1: fuoco W25 salvato; nodi validi q_arc 2492/3599
+2026-09-23T13:37:47.384531+00:00 1004 segno -1 P2: qualita mediana 0.998, spostamento mediano |Y| 0.00 mm
+2026-09-23T13:37:47.691058+00:00 1004 segno -1: tracking salvato in 583 s
+2026-09-23T13:38:29.243585+00:00 0916 segno +1 P2: fuoco W25 salvato; nodi validi q_arc 88/3599
+2026-09-23T13:39:03.723979+00:00 1004 segno +1 P1: fuoco W25 salvato; nodi validi q_arc 3057/4536
+2026-09-23T13:39:25.646874+00:00 0916 segno -1 P1: fuoco W25 salvato; nodi validi q_arc 2493/3599
+2026-09-23T13:40:14.994659+00:00 1004 segno +1 P2: fuoco W25 salvato; nodi validi q_arc 1124/4536
+2026-09-23T13:40:22.737303+00:00 0916 segno -1 P2: fuoco W25 salvato; nodi validi q_arc 94/3599
+2026-09-23T13:41:27.687176+00:00 1004 segno -1 P1: fuoco W25 salvato; nodi validi q_arc 3056/4536
+2026-09-23T13:42:40.611617+00:00 1004 segno -1 P2: fuoco W25 salvato; nodi validi q_arc 597/4536
+2026-09-23T13:42:47.299562+00:00 taratura congelata: {'bank': 'P1', 'sign': -1, 'lambda_eff_m': 0.5011872336272724, 'sign_of_D': -1.0, 'king_rank_training': 15, 'king_eligible_controls': 24, 'king_D_training': -0.060017578303813934}
+2026-09-23T13:42:47.468775+00:00 ESITO NEGATIVO: camere trovate 0/7
+2026-09-23T13:49:22.383614+00:00 sigillo appendice scritto, sha256 6023b31757f580ca32b5e421976157a6fe2454be47e1262c5fa121eeec30d6ab
+2026-09-23T13:55:27.977595+00:00 FINE 0916 segno -1: {'zero_fraction': 0.1319366490691859, 'neighbour_corr_azimut': 0.02496262196823559, 'neighbour_corr_range': 0.49871689602930824, 'stop': False} in 357 s
+2026-09-23T13:56:11.421314+00:00 FINE 1004 segno -1: {'zero_fraction': 0.12749559082892417, 'neighbour_corr_azimut': 0.03972081725226875, 'neighbour_corr_range': 0.4681155466903305, 'stop': False} in 402 s
+2026-09-23T14:02:20.601363+00:00 FINE 0916 segno +1: {'zero_fraction': 0.13212003334259517, 'neighbour_corr_azimut': 0.031484365938261934, 'neighbour_corr_range': 0.501888920018657, 'stop': False} in 343 s
+2026-09-23T14:03:04.684303+00:00 FINE 1004 segno +1: {'zero_fraction': 0.1287610229276896, 'neighbour_corr_azimut': 0.023382845861703423, 'neighbour_corr_range': 0.46655097029883846, 'stop': False} in 387 s
+2026-09-23T14:03:33.114037+00:00 FINE 0916 segno -1: fuoco salvato, nodi validi q_arc 2499
+2026-09-23T14:04:16.405344+00:00 FINE 1004 segno -1: fuoco salvato, nodi validi q_arc 3060
+2026-09-23T14:04:27.668100+00:00 FINE 0916 segno +1: fuoco salvato, nodi validi q_arc 2499
+2026-09-23T14:05:22.954571+00:00 FINE 1004 segno +1: fuoco salvato, nodi validi q_arc 3060
+2026-09-23T14:05:25.745737+00:00 FINE ESITO NEGATIVO: 0/7; taratura {'sign': -1, 'lambda_eff_m': 0.1778279410038923, 'sign_of_D': -1.0, 'king_rank_training': 22, 'king_eligible_controls': 24}

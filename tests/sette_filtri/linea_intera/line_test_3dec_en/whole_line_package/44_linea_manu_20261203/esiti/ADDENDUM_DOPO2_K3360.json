@@ -1,0 +1,5963 @@
+{
+ "nota": "calcolato dopo aver visto i risultati, non nel protocollo sigillato",
+ "A6": {
+  "manu_reale_intera|nominale|F1|ar|1990": {
+   "A": {
+    "quota": 57,
+    "libera": 221,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 41,
+    "libera": 196,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 49,
+    "libera": 213,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1|ar|1300": {
+   "A": {
+    "quota": 50,
+    "libera": 216,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 72,
+    "libera": 172,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 43,
+    "libera": 205,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1|ar|2500": {
+   "A": {
+    "quota": 63,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 58,
+    "libera": 159,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 62,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1|ar|3360": {
+   "A": {
+    "quota": 82,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 66,
+    "libera": 194,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 116,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1|r|1990": {
+   "A": {
+    "quota": 81,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 57,
+    "libera": 208,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 82,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1|r|1300": {
+   "A": {
+    "quota": 81,
+    "libera": 211,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 79,
+    "libera": 194,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 80,
+    "libera": 227,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1|r|2500": {
+   "A": {
+    "quota": 156,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 42,
+    "libera": 102,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 148,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1|r|3360": {
+   "A": {
+    "quota": 187,
+    "libera": 216,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 60,
+    "libera": 187,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 183,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1m|ar|1990": {
+   "A": {
+    "quota": 57,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 51,
+    "libera": 184,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 49,
+    "libera": 213,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1m|ar|1300": {
+   "A": {
+    "quota": 46,
+    "libera": 213,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 81,
+    "libera": 187,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 53,
+    "libera": 213,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1m|ar|2500": {
+   "A": {
+    "quota": 58,
+    "libera": 218,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 65,
+    "libera": 198,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 57,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1m|ar|3360": {
+   "A": {
+    "quota": 75,
+    "libera": 227,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 74,
+    "libera": 218,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 124,
+    "libera": 209,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1m|r|1990": {
+   "A": {
+    "quota": 77,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 64,
+    "libera": 216,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 74,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1m|r|1300": {
+   "A": {
+    "quota": 77,
+    "libera": 213,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 87,
+    "libera": 205,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 79,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1m|r|2500": {
+   "A": {
+    "quota": 148,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 54,
+    "libera": 120,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 143,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F1m|r|3360": {
+   "A": {
+    "quota": 181,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 86,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 187,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F2|ar|1990": {
+   "A": {
+    "quota": 47,
+    "libera": 193,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 42,
+    "libera": 119,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 47,
+    "libera": 176,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F2|ar|1300": {
+   "A": {
+    "quota": 28,
+    "libera": 205,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 76,
+    "libera": 63,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 32,
+    "libera": 135,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F2|ar|2500": {
+   "A": {
+    "quota": 60,
+    "libera": 217,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 51,
+    "libera": 79,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 73,
+    "libera": 200,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F2|ar|3360": {
+   "A": {
+    "quota": 65,
+    "libera": 144,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 48,
+    "libera": 149,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 83,
+    "libera": 160,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F2|r|1990": {
+   "A": {
+    "quota": 71,
+    "libera": 160,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 55,
+    "libera": 141,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 82,
+    "libera": 194,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F2|r|1300": {
+   "A": {
+    "quota": 48,
+    "libera": 189,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 107,
+    "libera": 79,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 67,
+    "libera": 148,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F2|r|2500": {
+   "A": {
+    "quota": 123,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 32,
+    "libera": 93,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 113,
+    "libera": 215,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F2|r|3360": {
+   "A": {
+    "quota": 155,
+    "libera": 127,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 38,
+    "libera": 137,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 138,
+    "libera": 196,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F3|ar|1990": {
+   "A": {
+    "quota": 4,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 38,
+    "libera": 194,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 13,
+    "libera": 141,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F3|ar|1300": {
+   "A": {
+    "quota": 26,
+    "libera": 190,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 77,
+    "libera": 171,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 27,
+    "libera": 192,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F3|ar|2500": {
+   "A": {
+    "quota": 62,
+    "libera": 171,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 5,
+    "libera": 155,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 83,
+    "libera": 182,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F3|ar|3360": {
+   "A": {
+    "quota": 98,
+    "libera": 59,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 24,
+    "libera": 127,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 124,
+    "libera": 69,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F3|r|1990": {
+   "A": {
+    "quota": 7,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 40,
+    "libera": 214,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 16,
+    "libera": 153,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F3|r|1300": {
+   "A": {
+    "quota": 31,
+    "libera": 207,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 81,
+    "libera": 206,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 29,
+    "libera": 211,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F3|r|2500": {
+   "A": {
+    "quota": 56,
+    "libera": 164,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 6,
+    "libera": 169,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 86,
+    "libera": 191,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F3|r|3360": {
+   "A": {
+    "quota": 94,
+    "libera": 67,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 26,
+    "libera": 128,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 132,
+    "libera": 89,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F0|ar|1990": {
+   "A": {
+    "quota": 58,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 53,
+    "libera": 114,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 71,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F0|ar|1300": {
+   "A": {
+    "quota": 45,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 71,
+    "libera": 162,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 60,
+    "libera": 224,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F0|ar|2500": {
+   "A": {
+    "quota": 89,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 58,
+    "libera": 67,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 98,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F0|ar|3360": {
+   "A": {
+    "quota": 78,
+    "libera": 187,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 72,
+    "libera": 200,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 126,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F0|r|1990": {
+   "A": {
+    "quota": 83,
+    "libera": 228,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 64,
+    "libera": 131,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 105,
+    "libera": 228,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F0|r|1300": {
+   "A": {
+    "quota": 70,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 72,
+    "libera": 172,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 79,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F0|r|2500": {
+   "A": {
+    "quota": 138,
+    "libera": 227,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 50,
+    "libera": 98,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 129,
+    "libera": 219,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|nominale|F0|r|3360": {
+   "A": {
+    "quota": 158,
+    "libera": 172,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 52,
+    "libera": 191,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 149,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1|ar|1990": {
+   "A": {
+    "quota": 164,
+    "libera": 33,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 82,
+    "libera": 21,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 115,
+    "libera": 14,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1|ar|1300": {
+   "A": {
+    "quota": 132,
+    "libera": 58,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 87,
+    "libera": 68,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 95,
+    "libera": 42,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1|ar|2500": {
+   "A": {
+    "quota": 168,
+    "libera": 32,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 113,
+    "libera": 24,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 151,
+    "libera": 19,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1|ar|3360": {
+   "A": {
+    "quota": 147,
+    "libera": 182,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 108,
+    "libera": 52,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 118,
+    "libera": 29,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1|r|1990": {
+   "A": {
+    "quota": 173,
+    "libera": 76,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 83,
+    "libera": 154,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 122,
+    "libera": 42,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1|r|1300": {
+   "A": {
+    "quota": 136,
+    "libera": 109,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 87,
+    "libera": 77,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 92,
+    "libera": 77,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1|r|2500": {
+   "A": {
+    "quota": 181,
+    "libera": 95,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 131,
+    "libera": 163,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 183,
+    "libera": 80,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1|r|3360": {
+   "A": {
+    "quota": 104,
+    "libera": 206,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 143,
+    "libera": 159,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 122,
+    "libera": 26,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1m|ar|1990": {
+   "A": {
+    "quota": 126,
+    "libera": 21,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 92,
+    "libera": 8,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 104,
+    "libera": 9,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1m|ar|1300": {
+   "A": {
+    "quota": 121,
+    "libera": 41,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 87,
+    "libera": 46,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 99,
+    "libera": 24,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1m|ar|2500": {
+   "A": {
+    "quota": 169,
+    "libera": 25,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 123,
+    "libera": 16,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 156,
+    "libera": 9,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1m|ar|3360": {
+   "A": {
+    "quota": 169,
+    "libera": 193,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 128,
+    "libera": 21,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 138,
+    "libera": 18,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1m|r|1990": {
+   "A": {
+    "quota": 156,
+    "libera": 34,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 92,
+    "libera": 75,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 102,
+    "libera": 17,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1m|r|1300": {
+   "A": {
+    "quota": 131,
+    "libera": 93,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 92,
+    "libera": 54,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 92,
+    "libera": 52,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1m|r|2500": {
+   "A": {
+    "quota": 191,
+    "libera": 74,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 156,
+    "libera": 132,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 193,
+    "libera": 69,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F1m|r|3360": {
+   "A": {
+    "quota": 157,
+    "libera": 195,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 133,
+    "libera": 118,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 143,
+    "libera": 22,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F2|ar|1990": {
+   "A": {
+    "quota": 112,
+    "libera": 227,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 57,
+    "libera": 124,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 89,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F2|ar|1300": {
+   "A": {
+    "quota": 111,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 93,
+    "libera": 192,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 104,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F2|ar|2500": {
+   "A": {
+    "quota": 117,
+    "libera": 201,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 61,
+    "libera": 189,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 81,
+    "libera": 178,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F2|ar|3360": {
+   "A": {
+    "quota": 165,
+    "libera": 194,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 90,
+    "libera": 131,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 123,
+    "libera": 206,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F2|r|1990": {
+   "A": {
+    "quota": 128,
+    "libera": 216,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 57,
+    "libera": 212,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 86,
+    "libera": 218,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F2|r|1300": {
+   "A": {
+    "quota": 116,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 93,
+    "libera": 117,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 103,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F2|r|2500": {
+   "A": {
+    "quota": 127,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 64,
+    "libera": 198,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 88,
+    "libera": 193,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F2|r|3360": {
+   "A": {
+    "quota": 146,
+    "libera": 217,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 92,
+    "libera": 178,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 131,
+    "libera": 139,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F3|ar|1990": {
+   "A": {
+    "quota": 177,
+    "libera": 183,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 89,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 115,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F3|ar|1300": {
+   "A": {
+    "quota": 116,
+    "libera": 137,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 85,
+    "libera": 92,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 94,
+    "libera": 148,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F3|ar|2500": {
+   "A": {
+    "quota": 192,
+    "libera": 131,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 88,
+    "libera": 220,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 139,
+    "libera": 150,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F3|ar|3360": {
+   "A": {
+    "quota": 202,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 141,
+    "libera": 104,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 172,
+    "libera": 103,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F3|r|1990": {
+   "A": {
+    "quota": 167,
+    "libera": 173,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 88,
+    "libera": 228,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 100,
+    "libera": 202,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F3|r|1300": {
+   "A": {
+    "quota": 117,
+    "libera": 142,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 83,
+    "libera": 93,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 92,
+    "libera": 167,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F3|r|2500": {
+   "A": {
+    "quota": 186,
+    "libera": 135,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 103,
+    "libera": 211,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 138,
+    "libera": 147,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F3|r|3360": {
+   "A": {
+    "quota": 203,
+    "libera": 174,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 132,
+    "libera": 136,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 175,
+    "libera": 112,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F0|ar|1990": {
+   "A": {
+    "quota": 115,
+    "libera": 213,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 65,
+    "libera": 89,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 79,
+    "libera": 97,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F0|ar|1300": {
+   "A": {
+    "quota": 105,
+    "libera": 199,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 92,
+    "libera": 169,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 86,
+    "libera": 169,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F0|ar|2500": {
+   "A": {
+    "quota": 118,
+    "libera": 190,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 81,
+    "libera": 82,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 89,
+    "libera": 139,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F0|ar|3360": {
+   "A": {
+    "quota": 126,
+    "libera": 140,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 124,
+    "libera": 87,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 111,
+    "libera": 195,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F0|r|1990": {
+   "A": {
+    "quota": 122,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 64,
+    "libera": 216,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 81,
+    "libera": 185,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F0|r|1300": {
+   "A": {
+    "quota": 90,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 90,
+    "libera": 186,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 77,
+    "libera": 193,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F0|r|2500": {
+   "A": {
+    "quota": 147,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 76,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 93,
+    "libera": 196,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_intera|mescolato|F0|r|3360": {
+   "A": {
+    "quota": 108,
+    "libera": 145,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 100,
+    "libera": 212,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 129,
+    "libera": 145,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1|ar|1990": {
+   "A": {
+    "quota": 136,
+    "libera": 46,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 19,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 142,
+    "libera": 52,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1|ar|1300": {
+   "A": {
+    "quota": 89,
+    "libera": 28,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 70,
+    "libera": 98,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 134,
+    "libera": 35,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1|ar|2500": {
+   "A": {
+    "quota": 177,
+    "libera": 72,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 71,
+    "libera": 59,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 176,
+    "libera": 23,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1|ar|3360": {
+   "A": {
+    "quota": 178,
+    "libera": 53,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 77,
+    "libera": 183,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 101,
+    "libera": 85,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1|r|1990": {
+   "A": {
+    "quota": 132,
+    "libera": 71,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 13,
+    "libera": 176,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 135,
+    "libera": 83,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1|r|1300": {
+   "A": {
+    "quota": 102,
+    "libera": 32,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 77,
+    "libera": 112,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 137,
+    "libera": 54,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1|r|2500": {
+   "A": {
+    "quota": 175,
+    "libera": 92,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 62,
+    "libera": 74,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 166,
+    "libera": 43,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1|r|3360": {
+   "A": {
+    "quota": 178,
+    "libera": 76,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 66,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 92,
+    "libera": 134,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1m|ar|1990": {
+   "A": {
+    "quota": 128,
+    "libera": 64,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 15,
+    "libera": 184,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 135,
+    "libera": 58,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1m|ar|1300": {
+   "A": {
+    "quota": 91,
+    "libera": 38,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 78,
+    "libera": 79,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 142,
+    "libera": 46,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1m|ar|2500": {
+   "A": {
+    "quota": 174,
+    "libera": 105,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 79,
+    "libera": 48,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 176,
+    "libera": 23,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1m|ar|3360": {
+   "A": {
+    "quota": 175,
+    "libera": 67,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 76,
+    "libera": 137,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 102,
+    "libera": 102,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1m|r|1990": {
+   "A": {
+    "quota": 128,
+    "libera": 79,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 11,
+    "libera": 173,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 131,
+    "libera": 81,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1m|r|1300": {
+   "A": {
+    "quota": 101,
+    "libera": 46,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 76,
+    "libera": 110,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 142,
+    "libera": 65,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1m|r|2500": {
+   "A": {
+    "quota": 175,
+    "libera": 131,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 68,
+    "libera": 68,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 167,
+    "libera": 50,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F1m|r|3360": {
+   "A": {
+    "quota": 178,
+    "libera": 80,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 65,
+    "libera": 218,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 96,
+    "libera": 148,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F2|ar|1990": {
+   "A": {
+    "quota": 185,
+    "libera": 118,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 67,
+    "libera": 179,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 206,
+    "libera": 74,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F2|ar|1300": {
+   "A": {
+    "quota": 143,
+    "libera": 124,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 122,
+    "libera": 79,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 156,
+    "libera": 103,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F2|ar|2500": {
+   "A": {
+    "quota": 203,
+    "libera": 171,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 107,
+    "libera": 115,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 224,
+    "libera": 64,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F2|ar|3360": {
+   "A": {
+    "quota": 216,
+    "libera": 124,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 78,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 199,
+    "libera": 209,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F2|r|1990": {
+   "A": {
+    "quota": 191,
+    "libera": 123,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 58,
+    "libera": 190,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 207,
+    "libera": 92,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F2|r|1300": {
+   "A": {
+    "quota": 168,
+    "libera": 114,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 121,
+    "libera": 88,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 180,
+    "libera": 100,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F2|r|2500": {
+   "A": {
+    "quota": 202,
+    "libera": 185,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 98,
+    "libera": 144,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 223,
+    "libera": 103,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F2|r|3360": {
+   "A": {
+    "quota": 215,
+    "libera": 160,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 77,
+    "libera": 209,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 180,
+    "libera": 221,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F3|ar|1990": {
+   "A": {
+    "quota": 165,
+    "libera": 74,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 65,
+    "libera": 150,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 175,
+    "libera": 74,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F3|ar|1300": {
+   "A": {
+    "quota": 130,
+    "libera": 102,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 65,
+    "libera": 66,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 129,
+    "libera": 74,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F3|ar|2500": {
+   "A": {
+    "quota": 189,
+    "libera": 166,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 132,
+    "libera": 135,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 175,
+    "libera": 117,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F3|ar|3360": {
+   "A": {
+    "quota": 219,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 147,
+    "libera": 208,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 203,
+    "libera": 164,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F3|r|1990": {
+   "A": {
+    "quota": 166,
+    "libera": 79,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 65,
+    "libera": 165,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 174,
+    "libera": 79,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F3|r|1300": {
+   "A": {
+    "quota": 134,
+    "libera": 117,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 65,
+    "libera": 66,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 132,
+    "libera": 76,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F3|r|2500": {
+   "A": {
+    "quota": 190,
+    "libera": 168,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 135,
+    "libera": 139,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 177,
+    "libera": 129,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F3|r|3360": {
+   "A": {
+    "quota": 219,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 166,
+    "libera": 201,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 198,
+    "libera": 162,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F0|ar|1990": {
+   "A": {
+    "quota": 160,
+    "libera": 62,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 49,
+    "libera": 196,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 186,
+    "libera": 45,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F0|ar|1300": {
+   "A": {
+    "quota": 118,
+    "libera": 94,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 96,
+    "libera": 73,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 157,
+    "libera": 82,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F0|ar|2500": {
+   "A": {
+    "quota": 201,
+    "libera": 161,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 116,
+    "libera": 70,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 213,
+    "libera": 41,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F0|ar|3360": {
+   "A": {
+    "quota": 215,
+    "libera": 115,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 97,
+    "libera": 150,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 157,
+    "libera": 176,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F0|r|1990": {
+   "A": {
+    "quota": 161,
+    "libera": 68,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 45,
+    "libera": 196,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 174,
+    "libera": 61,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F0|r|1300": {
+   "A": {
+    "quota": 146,
+    "libera": 115,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 100,
+    "libera": 88,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 177,
+    "libera": 97,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F0|r|2500": {
+   "A": {
+    "quota": 204,
+    "libera": 182,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 99,
+    "libera": 95,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 207,
+    "libera": 69,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_rumore_intera|nominale|F0|r|3360": {
+   "A": {
+    "quota": 219,
+    "libera": 126,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 90,
+    "libera": 172,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 137,
+    "libera": 206,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1|ar|1990": {
+   "A": {
+    "quota": 95,
+    "libera": 99,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 27,
+    "libera": 155,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 39,
+    "libera": 128,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1|ar|1300": {
+   "A": {
+    "quota": 77,
+    "libera": 137,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 63,
+    "libera": 198,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 65,
+    "libera": 171,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1|ar|2500": {
+   "A": {
+    "quota": 119,
+    "libera": 50,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 18,
+    "libera": 132,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 56,
+    "libera": 167,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1|ar|3360": {
+   "A": {
+    "quota": 135,
+    "libera": 195,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 33,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 12,
+    "libera": 37,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1|r|1990": {
+   "A": {
+    "quota": 91,
+    "libera": 111,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 31,
+    "libera": 175,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 33,
+    "libera": 147,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1|r|1300": {
+   "A": {
+    "quota": 74,
+    "libera": 149,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 61,
+    "libera": 206,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 63,
+    "libera": 179,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1|r|2500": {
+   "A": {
+    "quota": 112,
+    "libera": 53,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 13,
+    "libera": 128,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 51,
+    "libera": 181,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1|r|3360": {
+   "A": {
+    "quota": 131,
+    "libera": 149,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 35,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 9,
+    "libera": 35,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1m|ar|1990": {
+   "A": {
+    "quota": 109,
+    "libera": 129,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 34,
+    "libera": 149,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 49,
+    "libera": 142,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1m|ar|1300": {
+   "A": {
+    "quota": 115,
+    "libera": 156,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 61,
+    "libera": 196,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 66,
+    "libera": 167,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1m|ar|2500": {
+   "A": {
+    "quota": 151,
+    "libera": 110,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 19,
+    "libera": 133,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 67,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1m|ar|3360": {
+   "A": {
+    "quota": 145,
+    "libera": 192,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 26,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 18,
+    "libera": 90,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1m|r|1990": {
+   "A": {
+    "quota": 106,
+    "libera": 153,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 36,
+    "libera": 163,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 42,
+    "libera": 174,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1m|r|1300": {
+   "A": {
+    "quota": 112,
+    "libera": 159,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 61,
+    "libera": 191,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 63,
+    "libera": 162,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1m|r|2500": {
+   "A": {
+    "quota": 144,
+    "libera": 115,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 16,
+    "libera": 136,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 59,
+    "libera": 200,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F1m|r|3360": {
+   "A": {
+    "quota": 138,
+    "libera": 104,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 32,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 14,
+    "libera": 80,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F2|ar|1990": {
+   "A": {
+    "quota": 115,
+    "libera": 158,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 30,
+    "libera": 154,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 49,
+    "libera": 165,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F2|ar|1300": {
+   "A": {
+    "quota": 100,
+    "libera": 211,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 69,
+    "libera": 173,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 77,
+    "libera": 152,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F2|ar|2500": {
+   "A": {
+    "quota": 156,
+    "libera": 136,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 14,
+    "libera": 159,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 52,
+    "libera": 170,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F2|ar|3360": {
+   "A": {
+    "quota": 154,
+    "libera": 158,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 52,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 23,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F2|r|1990": {
+   "A": {
+    "quota": 114,
+    "libera": 115,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 31,
+    "libera": 146,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 44,
+    "libera": 137,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F2|r|1300": {
+   "A": {
+    "quota": 91,
+    "libera": 153,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 62,
+    "libera": 142,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 68,
+    "libera": 93,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F2|r|2500": {
+   "A": {
+    "quota": 141,
+    "libera": 36,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 11,
+    "libera": 183,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 41,
+    "libera": 146,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F2|r|3360": {
+   "A": {
+    "quota": 142,
+    "libera": 49,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 65,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 23,
+    "libera": 148,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F3|ar|1990": {
+   "A": {
+    "quota": 145,
+    "libera": 192,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 106,
+    "libera": 197,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 103,
+    "libera": 209,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F3|ar|1300": {
+   "A": {
+    "quota": 103,
+    "libera": 201,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 167,
+    "libera": 137,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 115,
+    "libera": 169,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F3|ar|2500": {
+   "A": {
+    "quota": 135,
+    "libera": 170,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 66,
+    "libera": 168,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 95,
+    "libera": 195,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F3|ar|3360": {
+   "A": {
+    "quota": 103,
+    "libera": 217,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 38,
+    "libera": 124,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 53,
+    "libera": 204,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F3|r|1990": {
+   "A": {
+    "quota": 145,
+    "libera": 175,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 107,
+    "libera": 165,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 104,
+    "libera": 159,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F3|r|1300": {
+   "A": {
+    "quota": 103,
+    "libera": 204,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 161,
+    "libera": 120,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 115,
+    "libera": 147,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F3|r|2500": {
+   "A": {
+    "quota": 135,
+    "libera": 92,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 64,
+    "libera": 179,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 93,
+    "libera": 154,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F3|r|3360": {
+   "A": {
+    "quota": 95,
+    "libera": 93,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 36,
+    "libera": 91,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 57,
+    "libera": 116,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F0|ar|1990": {
+   "A": {
+    "quota": 125,
+    "libera": 53,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 52,
+    "libera": 186,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 69,
+    "libera": 94,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F0|ar|1300": {
+   "A": {
+    "quota": 121,
+    "libera": 113,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 80,
+    "libera": 181,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 112,
+    "libera": 159,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F0|ar|2500": {
+   "A": {
+    "quota": 165,
+    "libera": 50,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 31,
+    "libera": 156,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 81,
+    "libera": 116,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F0|ar|3360": {
+   "A": {
+    "quota": 153,
+    "libera": 197,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 35,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 39,
+    "libera": 148,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F0|r|1990": {
+   "A": {
+    "quota": 123,
+    "libera": 64,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 54,
+    "libera": 201,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 62,
+    "libera": 109,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F0|r|1300": {
+   "A": {
+    "quota": 119,
+    "libera": 134,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 75,
+    "libera": 213,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 96,
+    "libera": 179,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F0|r|2500": {
+   "A": {
+    "quota": 155,
+    "libera": 54,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 25,
+    "libera": 165,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 74,
+    "libera": 131,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_prima|nominale|F0|r|3360": {
+   "A": {
+    "quota": 143,
+    "libera": 31,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 38,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 30,
+    "libera": 173,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1|ar|1990": {
+   "A": {
+    "quota": 28,
+    "libera": 219,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 130,
+    "libera": 131,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 79,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1|ar|1300": {
+   "A": {
+    "quota": 41,
+    "libera": 219,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 59,
+    "libera": 214,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 46,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1|ar|2500": {
+   "A": {
+    "quota": 26,
+    "libera": 214,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 148,
+    "libera": 181,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 71,
+    "libera": 228,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1|ar|3360": {
+   "A": {
+    "quota": 19,
+    "libera": 157,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 170,
+    "libera": 164,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 75,
+    "libera": 199,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1|r|1990": {
+   "A": {
+    "quota": 25,
+    "libera": 221,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 122,
+    "libera": 120,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 76,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1|r|1300": {
+   "A": {
+    "quota": 41,
+    "libera": 221,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 60,
+    "libera": 212,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 45,
+    "libera": 220,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1|r|2500": {
+   "A": {
+    "quota": 27,
+    "libera": 207,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 147,
+    "libera": 188,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 83,
+    "libera": 228,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1|r|3360": {
+   "A": {
+    "quota": 16,
+    "libera": 131,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 172,
+    "libera": 158,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 67,
+    "libera": 209,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1m|ar|1990": {
+   "A": {
+    "quota": 29,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 129,
+    "libera": 85,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 76,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1m|ar|1300": {
+   "A": {
+    "quota": 45,
+    "libera": 212,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 75,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 52,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1m|ar|2500": {
+   "A": {
+    "quota": 27,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 135,
+    "libera": 168,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 70,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1m|ar|3360": {
+   "A": {
+    "quota": 19,
+    "libera": 129,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 156,
+    "libera": 145,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 71,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1m|r|1990": {
+   "A": {
+    "quota": 29,
+    "libera": 227,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 131,
+    "libera": 95,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 80,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1m|r|1300": {
+   "A": {
+    "quota": 47,
+    "libera": 214,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 77,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 53,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1m|r|2500": {
+   "A": {
+    "quota": 26,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 120,
+    "libera": 163,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 75,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F1m|r|3360": {
+   "A": {
+    "quota": 16,
+    "libera": 111,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 154,
+    "libera": 148,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 66,
+    "libera": 184,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F2|ar|1990": {
+   "A": {
+    "quota": 19,
+    "libera": 221,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 97,
+    "libera": 219,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 46,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F2|ar|1300": {
+   "A": {
+    "quota": 33,
+    "libera": 207,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 56,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 41,
+    "libera": 219,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F2|ar|2500": {
+   "A": {
+    "quota": 7,
+    "libera": 220,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 157,
+    "libera": 212,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 38,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F2|ar|3360": {
+   "A": {
+    "quota": 1,
+    "libera": 190,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 119,
+    "libera": 138,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 10,
+    "libera": 211,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F2|r|1990": {
+   "A": {
+    "quota": 19,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 91,
+    "libera": 217,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 47,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F2|r|1300": {
+   "A": {
+    "quota": 38,
+    "libera": 214,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 57,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 44,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F2|r|2500": {
+   "A": {
+    "quota": 9,
+    "libera": 219,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 152,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 39,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F2|r|3360": {
+   "A": {
+    "quota": 0,
+    "libera": 191,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 118,
+    "libera": 136,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 10,
+    "libera": 219,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F3|ar|1990": {
+   "A": {
+    "quota": 0,
+    "libera": 191,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 26,
+    "libera": 200,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 1,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "manu_reale_seconda|nominale|F3|ar|1300": {
+   "A": {
+    "quota": 6,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 5,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 4,
+    "libera": 214,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "manu_reale_seconda|nominale|F3|ar|2500": {
+   "A": {
+    "quota": 0,
+    "libera": 104,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 86,
+    "libera": 194,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 1,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "manu_reale_seconda|nominale|F3|ar|3360": {
+   "A": {
+    "quota": 0,
+    "libera": 22,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 41,
+    "libera": 187,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 0,
+    "libera": 130,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "manu_reale_seconda|nominale|F3|r|1990": {
+   "A": {
+    "quota": 0,
+    "libera": 184,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 27,
+    "libera": 202,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 1,
+    "libera": 212,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "manu_reale_seconda|nominale|F3|r|1300": {
+   "A": {
+    "quota": 8,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 1,
+    "libera": 201,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 5,
+    "libera": 207,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "manu_reale_seconda|nominale|F3|r|2500": {
+   "A": {
+    "quota": 0,
+    "libera": 93,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 92,
+    "libera": 186,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 1,
+    "libera": 204,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "manu_reale_seconda|nominale|F3|r|3360": {
+   "A": {
+    "quota": 0,
+    "libera": 22,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 42,
+    "libera": 182,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 0,
+    "libera": 133,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "manu_reale_seconda|nominale|F0|ar|1990": {
+   "A": {
+    "quota": 14,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 71,
+    "libera": 144,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 40,
+    "libera": 228,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F0|ar|1300": {
+   "A": {
+    "quota": 18,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 47,
+    "libera": 221,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 22,
+    "libera": 227,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F0|ar|2500": {
+   "A": {
+    "quota": 1,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 102,
+    "libera": 108,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 33,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F0|ar|3360": {
+   "A": {
+    "quota": 2,
+    "libera": 194,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 123,
+    "libera": 72,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 28,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F0|r|1990": {
+   "A": {
+    "quota": 12,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 66,
+    "libera": 140,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 39,
+    "libera": 229,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F0|r|1300": {
+   "A": {
+    "quota": 18,
+    "libera": 225,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 46,
+    "libera": 218,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 22,
+    "libera": 227,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F0|r|2500": {
+   "A": {
+    "quota": 0,
+    "libera": 219,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 95,
+    "libera": 125,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 33,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "manu_reale_seconda|nominale|F0|r|3360": {
+   "A": {
+    "quota": 3,
+    "libera": 198,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 117,
+    "libera": 61,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 27,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1|ar|1990": {
+   "A": {
+    "quota": 95,
+    "libera": 176,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 137,
+    "libera": 152,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 100,
+    "libera": 47,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1|ar|1300": {
+   "A": {
+    "quota": 123,
+    "libera": 189,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 124,
+    "libera": 211,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 112,
+    "libera": 131,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1|ar|2500": {
+   "A": {
+    "quota": 93,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 174,
+    "libera": 81,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 81,
+    "libera": 202,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1|ar|3360": {
+   "A": {
+    "quota": 87,
+    "libera": 218,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 113,
+    "libera": 216,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 87,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1|r|1990": {
+   "A": {
+    "quota": 112,
+    "libera": 160,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 183,
+    "libera": 138,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 141,
+    "libera": 42,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1|r|1300": {
+   "A": {
+    "quota": 135,
+    "libera": 161,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 149,
+    "libera": 213,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 123,
+    "libera": 113,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1|r|2500": {
+   "A": {
+    "quota": 141,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 195,
+    "libera": 75,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 147,
+    "libera": 176,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1|r|3360": {
+   "A": {
+    "quota": 90,
+    "libera": 221,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 141,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 167,
+    "libera": 203,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1m|ar|1990": {
+   "A": {
+    "quota": 99,
+    "libera": 156,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 145,
+    "libera": 178,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 105,
+    "libera": 55,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1m|ar|1300": {
+   "A": {
+    "quota": 119,
+    "libera": 166,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 116,
+    "libera": 193,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 113,
+    "libera": 88,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1m|ar|2500": {
+   "A": {
+    "quota": 102,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 171,
+    "libera": 112,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 91,
+    "libera": 194,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1m|ar|3360": {
+   "A": {
+    "quota": 78,
+    "libera": 198,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 91,
+    "libera": 200,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 99,
+    "libera": 228,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1m|r|1990": {
+   "A": {
+    "quota": 120,
+    "libera": 164,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 176,
+    "libera": 151,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 147,
+    "libera": 49,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1m|r|1300": {
+   "A": {
+    "quota": 130,
+    "libera": 147,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 135,
+    "libera": 220,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 119,
+    "libera": 67,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1m|r|2500": {
+   "A": {
+    "quota": 150,
+    "libera": 206,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 182,
+    "libera": 105,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 151,
+    "libera": 179,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F1m|r|3360": {
+   "A": {
+    "quota": 92,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 119,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 129,
+    "libera": 208,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F2|ar|1990": {
+   "A": {
+    "quota": 95,
+    "libera": 191,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 109,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 119,
+    "libera": 94,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F2|ar|1300": {
+   "A": {
+    "quota": 67,
+    "libera": 187,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 94,
+    "libera": 209,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 59,
+    "libera": 193,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F2|ar|2500": {
+   "A": {
+    "quota": 131,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 143,
+    "libera": 163,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 100,
+    "libera": 131,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F2|ar|3360": {
+   "A": {
+    "quota": 114,
+    "libera": 218,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 54,
+    "libera": 198,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 103,
+    "libera": 195,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F2|r|1990": {
+   "A": {
+    "quota": 124,
+    "libera": 201,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 126,
+    "libera": 187,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 149,
+    "libera": 60,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F2|r|1300": {
+   "A": {
+    "quota": 102,
+    "libera": 212,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 132,
+    "libera": 220,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 66,
+    "libera": 190,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F2|r|2500": {
+   "A": {
+    "quota": 154,
+    "libera": 219,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 149,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 151,
+    "libera": 100,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F2|r|3360": {
+   "A": {
+    "quota": 120,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 75,
+    "libera": 226,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 162,
+    "libera": 167,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F3|ar|1990": {
+   "A": {
+    "quota": 99,
+    "libera": 144,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 117,
+    "libera": 86,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 85,
+    "libera": 98,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F3|ar|1300": {
+   "A": {
+    "quota": 78,
+    "libera": 101,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 67,
+    "libera": 98,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 52,
+    "libera": 85,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F3|ar|2500": {
+   "A": {
+    "quota": 74,
+    "libera": 171,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 127,
+    "libera": 69,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 36,
+    "libera": 197,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F3|ar|3360": {
+   "A": {
+    "quota": 63,
+    "libera": 173,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 84,
+    "libera": 53,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 101,
+    "libera": 175,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F3|r|1990": {
+   "A": {
+    "quota": 98,
+    "libera": 121,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 111,
+    "libera": 81,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 86,
+    "libera": 74,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F3|r|1300": {
+   "A": {
+    "quota": 75,
+    "libera": 90,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 63,
+    "libera": 90,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 45,
+    "libera": 77,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F3|r|2500": {
+   "A": {
+    "quota": 75,
+    "libera": 157,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 124,
+    "libera": 54,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 40,
+    "libera": 189,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F3|r|3360": {
+   "A": {
+    "quota": 66,
+    "libera": 156,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 103,
+    "libera": 38,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 98,
+    "libera": 162,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F0|ar|1990": {
+   "A": {
+    "quota": 67,
+    "libera": 216,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 94,
+    "libera": 128,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 67,
+    "libera": 66,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F0|ar|1300": {
+   "A": {
+    "quota": 79,
+    "libera": 124,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 99,
+    "libera": 173,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 56,
+    "libera": 105,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F0|ar|2500": {
+   "A": {
+    "quota": 99,
+    "libera": 222,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 132,
+    "libera": 73,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 32,
+    "libera": 183,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F0|ar|3360": {
+   "A": {
+    "quota": 69,
+    "libera": 124,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 46,
+    "libera": 147,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 33,
+    "libera": 146,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F0|r|1990": {
+   "A": {
+    "quota": 93,
+    "libera": 205,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 134,
+    "libera": 98,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 106,
+    "libera": 51,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F0|r|1300": {
+   "A": {
+    "quota": 90,
+    "libera": 128,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 117,
+    "libera": 158,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 64,
+    "libera": 94,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F0|r|2500": {
+   "A": {
+    "quota": 130,
+    "libera": 214,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 142,
+    "libera": 89,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 114,
+    "libera": 93,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c1_reale_intera|nominale|F0|r|3360": {
+   "A": {
+    "quota": 93,
+    "libera": 163,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 57,
+    "libera": 189,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 136,
+    "libera": 198,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F1|ar|1990": {
+   "A": {
+    "quota": 25,
+    "libera": 126,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 6,
+    "libera": 20,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 9,
+    "libera": 36,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F1|ar|1300": {
+   "A": {
+    "quota": 32,
+    "libera": 30,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 17,
+    "libera": 93,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 23,
+    "libera": 46,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F1|ar|2500": {
+   "A": {
+    "quota": 12,
+    "libera": 67,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 0,
+    "libera": 109,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 0,
+    "libera": 16,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F1|ar|3360": {
+   "A": {
+    "quota": 8,
+    "libera": 58,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 0,
+    "libera": 75,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 8,
+    "libera": 142,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F1|r|1990": {
+   "A": {
+    "quota": 29,
+    "libera": 192,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 6,
+    "libera": 54,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 12,
+    "libera": 108,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F1|r|1300": {
+   "A": {
+    "quota": 34,
+    "libera": 66,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 19,
+    "libera": 127,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 27,
+    "libera": 111,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F1|r|2500": {
+   "A": {
+    "quota": 12,
+    "libera": 133,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 0,
+    "libera": 186,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 0,
+    "libera": 66,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F1|r|3360": {
+   "A": {
+    "quota": 12,
+    "libera": 137,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 0,
+    "libera": 160,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 37,
+    "libera": 113,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F1m|ar|1990": {
+   "A": {
+    "quota": 11,
+    "libera": 25,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 4,
+    "libera": 35,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 0,
+    "libera": 18,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F1m|ar|1300": {
+   "A": {
+    "quota": 25,
+    "libera": 13,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 13,
+    "libera": 77,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 6,
+    "libera": 32,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F1m|ar|2500": {
+   "A": {
+    "quota": 0,
+    "libera": 23,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 5,
+    "libera": 210,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 0,
+    "libera": 10,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F1m|ar|3360": {
+   "A": {
+    "quota": 0,
+    "libera": 55,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 5,
+    "libera": 155,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 3,
+    "libera": 114,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F1m|r|1990": {
+   "A": {
+    "quota": 18,
+    "libera": 54,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 0,
+    "libera": 129,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 0,
+    "libera": 52,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F1m|r|1300": {
+   "A": {
+    "quota": 28,
+    "libera": 40,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 20,
+    "libera": 52,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 22,
+    "libera": 82,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F1m|r|2500": {
+   "A": {
+    "quota": 0,
+    "libera": 54,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 2,
+    "libera": 192,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 0,
+    "libera": 47,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F1m|r|3360": {
+   "A": {
+    "quota": 0,
+    "libera": 106,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 3,
+    "libera": 208,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 9,
+    "libera": 110,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F2|ar|1990": {
+   "A": {
+    "quota": 22,
+    "libera": 223,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 0,
+    "libera": 143,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 12,
+    "libera": 211,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F2|ar|1300": {
+   "A": {
+    "quota": 21,
+    "libera": 34,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 9,
+    "libera": 55,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 15,
+    "libera": 48,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F2|ar|2500": {
+   "A": {
+    "quota": 18,
+    "libera": 198,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 187,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 0,
+    "libera": 135,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F2|ar|3360": {
+   "A": {
+    "quota": 3,
+    "libera": 71,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 0,
+    "libera": 184,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 6,
+    "libera": 168,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F2|r|1990": {
+   "A": {
+    "quota": 26,
+    "libera": 230,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 0,
+    "libera": 202,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 10,
+    "libera": 227,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F2|r|1300": {
+   "A": {
+    "quota": 27,
+    "libera": 91,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 9,
+    "libera": 49,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 15,
+    "libera": 82,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F2|r|2500": {
+   "A": {
+    "quota": 13,
+    "libera": 216,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 6,
+    "libera": 217,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 0,
+    "libera": 203,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F2|r|3360": {
+   "A": {
+    "quota": 3,
+    "libera": 132,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 2,
+    "libera": 191,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 7,
+    "libera": 159,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F3|ar|1990": {
+   "A": {
+    "quota": 51,
+    "libera": 79,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 173,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 16,
+    "libera": 115,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F3|ar|1300": {
+   "A": {
+    "quota": 48,
+    "libera": 78,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 39,
+    "libera": 67,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 37,
+    "libera": 71,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F3|ar|2500": {
+   "A": {
+    "quota": 43,
+    "libera": 94,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 23,
+    "libera": 160,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 29,
+    "libera": 148,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F3|ar|3360": {
+   "A": {
+    "quota": 33,
+    "libera": 61,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 7,
+    "libera": 166,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 52,
+    "libera": 126,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F3|r|1990": {
+   "A": {
+    "quota": 53,
+    "libera": 95,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 202,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 17,
+    "libera": 138,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F3|r|1300": {
+   "A": {
+    "quota": 56,
+    "libera": 80,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 43,
+    "libera": 76,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 38,
+    "libera": 76,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F3|r|2500": {
+   "A": {
+    "quota": 44,
+    "libera": 97,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 18,
+    "libera": 195,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 26,
+    "libera": 184,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F3|r|3360": {
+   "A": {
+    "quota": 43,
+    "libera": 61,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 10,
+    "libera": 154,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 66,
+    "libera": 168,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F0|ar|1990": {
+   "A": {
+    "quota": 19,
+    "libera": 200,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 6,
+    "libera": 155,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 11,
+    "libera": 153,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F0|ar|1300": {
+   "A": {
+    "quota": 20,
+    "libera": 28,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 10,
+    "libera": 69,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 12,
+    "libera": 51,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F0|ar|2500": {
+   "A": {
+    "quota": 10,
+    "libera": 143,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 8,
+    "libera": 217,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 0,
+    "libera": 95,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F0|ar|3360": {
+   "A": {
+    "quota": 4,
+    "libera": 91,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 5,
+    "libera": 148,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 3,
+    "libera": 180,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F0|r|1990": {
+   "A": {
+    "quota": 19,
+    "libera": 221,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 4,
+    "libera": 202,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 10,
+    "libera": 209,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F0|r|1300": {
+   "A": {
+    "quota": 18,
+    "libera": 67,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "B": {
+    "quota": 11,
+    "libera": 67,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 13,
+    "libera": 100,
+    "su": 230,
+    "riconosciuta": false
+   }
+  },
+  "c2_reale_intera|nominale|F0|r|2500": {
+   "A": {
+    "quota": 5,
+    "libera": 186,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 7,
+    "libera": 215,
+    "su": 230,
+    "riconosciuta": false
+   },
+   "C": {
+    "quota": 0,
+    "libera": 150,
+    "su": 230,
+    "riconosciuta": true
+   }
+  },
+  "c2_reale_intera|nominale|F0|r|3360": {
+   "A": {
+    "quota": 4,
+    "libera": 143,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "B": {
+    "quota": 5,
+    "libera": 176,
+    "su": 230,
+    "riconosciuta": true
+   },
+   "C": {
+    "quota": 4,
+    "libera": 200,
+    "su": 230,
+    "riconosciuta": true
+   }
+  }
+ },
+ "A7": {
+  "intera": {
+   "F1": {
+    "valore": 0.6531297338008748,
+    "per_livello": [
+     0.8290508149568553,
+     0.6264429530201343,
+     0.5038954334256347
+    ],
+    "lungo_la_linea_uguali_o_meglio": 0,
+    "lungo_la_linea_su": 125,
+    "quota_per_livello_da_solo": [
+     [
+      20,
+      230
+     ],
+     [
+      104,
+      230
+     ],
+     [
+      157,
+      230
+     ]
+    ],
+    "residuo_tolta_L": {
+     "beta": 0.252219797159561,
+     "quota": 53,
+     "libera": 230,
+     "colonna": 41,
+     "riconosciuta": false
+    }
+   },
+   "F3": {
+    "valore": 0.6429496230838513,
+    "per_livello": [
+     0.9088207094918505,
+     0.6253691275167785,
+     0.3946590322429249
+    ],
+    "lungo_la_linea_uguali_o_meglio": 2,
+    "lungo_la_linea_su": 125,
+    "quota_per_livello_da_solo": [
+     [
+      4,
+      230
+     ],
+     [
+      43,
+      230
+     ],
+     [
+      182,
+      230
+     ]
+    ],
+    "residuo_tolta_L": {
+     "beta": 0.23284865005652486,
+     "quota": 3,
+     "libera": 219,
+     "colonna": 66,
+     "riconosciuta": true
+    }
+   }
+  },
+  "prima": {
+   "F1": {
+    "valore": 0.6164502834972633,
+    "per_livello": [
+     0.5600191754554169,
+     0.557248322147651,
+     0.732083352888722
+    ],
+    "lungo_la_linea_uguali_o_meglio": 11,
+    "lungo_la_linea_su": 125,
+    "quota_per_livello_da_solo": [
+     [
+      125,
+      230
+     ],
+     [
+      136,
+      230
+     ],
+     [
+      9,
+      230
+     ]
+    ]
+   },
+   "F3": {
+    "valore": 0.4658546375324899,
+    "per_livello": [
+     0.41725790987535955,
+     0.40040268456375844,
+     0.5799033181583517
+    ],
+    "lungo_la_linea_uguali_o_meglio": 75,
+    "lungo_la_linea_su": 125,
+    "quota_per_livello_da_solo": [
+     [
+      133,
+      230
+     ],
+     [
+      183,
+      230
+     ],
+     [
+      95,
+      230
+     ]
+    ]
+   }
+  },
+  "seconda": {
+   "F1": {
+    "valore": 0.5650720197028921,
+    "per_livello": [
+     0.5707574304889741,
+     0.6233557046979865,
+     0.5011029239217157
+    ],
+    "lungo_la_linea_uguali_o_meglio": 33,
+    "lungo_la_linea_su": 125,
+    "quota_per_livello_da_solo": [
+     [
+      44,
+      230
+     ],
+     [
+      32,
+      230
+     ],
+     [
+      72,
+      230
+     ]
+    ]
+   },
+   "F3": {
+    "valore": 0.7054083947372538,
+    "per_livello": [
+     0.7476510067114095,
+     0.697785234899329,
+     0.6707889426010231
+    ],
+    "lungo_la_linea_uguali_o_meglio": 2,
+    "lungo_la_linea_su": 125,
+    "quota_per_livello_da_solo": [
+     [
+      13,
+      230
+     ],
+     [
+      25,
+      230
+     ],
+     [
+      14,
+      230
+     ]
+    ]
+   }
+  }
+ },
+ "A6_conti": {
+  "manu_reale_intera|nominale": {
+   "A": {
+    "mappe": 40,
+    "riconosciute": 1,
+    "quali": [
+     "F3|ar|1990 (4, 180)"
+    ]
+   },
+   "B": {
+    "mappe": 40,
+    "riconosciute": 1,
+    "quali": [
+     "F3|ar|2500 (5, 155)"
+    ]
+   },
+   "C": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   }
+  },
+  "manu_reale_intera|mescolato": {
+   "A": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   },
+   "B": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   },
+   "C": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   }
+  },
+  "manu_rumore_intera|nominale": {
+   "A": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   },
+   "B": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   },
+   "C": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   }
+  },
+  "manu_reale_prima|nominale": {
+   "A": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   },
+   "B": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   },
+   "C": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   }
+  },
+  "manu_reale_seconda|nominale": {
+   "A": {
+    "mappe": 40,
+    "riconosciute": 12,
+    "quali": [
+     "F2|ar|3360 (1, 190)",
+     "F2|r|3360 (0, 191)",
+     "F3|ar|1990 (0, 191)",
+     "F3|ar|2500 (0, 104)",
+     "F3|ar|3360 (0, 22)",
+     "F3|r|1990 (0, 184)",
+     "F3|r|2500 (0, 93)",
+     "F3|r|3360 (0, 22)",
+     "F0|ar|2500 (1, 223)",
+     "F0|ar|3360 (2, 194)",
+     "F0|r|2500 (0, 219)",
+     "F0|r|3360 (3, 198)"
+    ]
+   },
+   "B": {
+    "mappe": 40,
+    "riconosciute": 2,
+    "quali": [
+     "F3|ar|1300 (5, 210)",
+     "F3|r|1300 (1, 201)"
+    ]
+   },
+   "C": {
+    "mappe": 40,
+    "riconosciute": 8,
+    "quali": [
+     "F3|ar|1990 (1, 210)",
+     "F3|ar|1300 (4, 214)",
+     "F3|ar|2500 (1, 210)",
+     "F3|ar|3360 (0, 130)",
+     "F3|r|1990 (1, 212)",
+     "F3|r|1300 (5, 207)",
+     "F3|r|2500 (1, 204)",
+     "F3|r|3360 (0, 133)"
+    ]
+   }
+  },
+  "c1_reale_intera|nominale": {
+   "A": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   },
+   "B": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   },
+   "C": {
+    "mappe": 40,
+    "riconosciute": 0,
+    "quali": []
+   }
+  },
+  "c2_reale_intera|nominale": {
+   "A": {
+    "mappe": 40,
+    "riconosciute": 9,
+    "quali": [
+     "F1m|ar|2500 (0, 23)",
+     "F1m|ar|3360 (0, 55)",
+     "F1m|r|2500 (0, 54)",
+     "F1m|r|3360 (0, 106)",
+     "F2|ar|3360 (3, 71)",
+     "F2|r|3360 (3, 132)",
+     "F0|ar|3360 (4, 91)",
+     "F0|r|2500 (5, 186)",
+     "F0|r|3360 (4, 143)"
+    ]
+   },
+   "B": {
+    "mappe": 40,
+    "riconosciute": 17,
+    "quali": [
+     "F1|ar|2500 (0, 109)",
+     "F1|ar|3360 (0, 75)",
+     "F1|r|2500 (0, 186)",
+     "F1|r|3360 (0, 160)",
+     "F1m|ar|1990 (4, 35)",
+     "F1m|ar|2500 (5, 210)",
+     "F1m|ar|3360 (5, 155)",
+     "F1m|r|1990 (0, 129)",
+     "F1m|r|2500 (2, 192)",
+     "F1m|r|3360 (3, 208)",
+     "F2|ar|1990 (0, 143)",
+     "F2|ar|3360 (0, 184)",
+     "F2|r|1990 (0, 202)",
+     "F2|r|3360 (2, 191)",
+     "F0|ar|3360 (5, 148)",
+     "F0|r|1990 (4, 202)",
+     "F0|r|3360 (5, 176)"
+    ]
+   },
+   "C": {
+    "mappe": 40,
+    "riconosciute": 13,
+    "quali": [
+     "F1|ar|2500 (0, 16)",
+     "F1|r|2500 (0, 66)",
+     "F1m|ar|1990 (0, 18)",
+     "F1m|ar|2500 (0, 10)",
+     "F1m|ar|3360 (3, 114)",
+     "F1m|r|1990 (0, 52)",
+     "F1m|r|2500 (0, 47)",
+     "F2|ar|2500 (0, 135)",
+     "F2|r|2500 (0, 203)",
+     "F0|ar|2500 (0, 95)",
+     "F0|ar|3360 (3, 180)",
+     "F0|r|2500 (0, 150)",
+     "F0|r|3360 (4, 200)"
+    ]
+   }
+  }
+ }
+}

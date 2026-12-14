@@ -1,0 +1,185 @@
+{
+  "punto_lon_lat_HAE": [
+    31.136417,
+    29.975561,
+    50.68
+  ],
+  "impronta": {
+    "interno": true,
+    "distanze_lati_UTM_m": [
+      2845.050745453396,
+      2372.601014021726,
+      2154.8558789482345,
+      2627.281469619586
+    ],
+    "minimo_UTM_m": 2154.8558789482345
+  },
+  "shape_riga_colonna": [
+    29730,
+    76182
+  ],
+  "RPC_riga_colonna_0_based": [
+    12834.028999820946,
+    40030.816978163144
+  ],
+  "scarto_max_vs_rasterio": 0.0,
+  "margini_px_fino_ai_centri_prima_ultima_riga_prima_ultima_colonna": [
+    12834.028999820946,
+    16894.97100017905,
+    40030.816978163144,
+    36150.183021836856
+  ],
+  "distanza_prima_riga_range_obliquo_m": 1252.8579109625207,
+  "derivata_riga_px_per_m_orizzontale": 5.942094801708634,
+  "delta_riga_per_1m_quota": -8.34427271030836,
+  "cache_inizio_riga": 12800,
+  "margine_cache_px": 34.02899982094641,
+  "margine_cache_range_obliquo_m": 3.3219109625207883,
+  "margine_cache_orizzontale_m_approx": 5.726768245293135,
+  "angoli_bocca_righe_min_max": [
+    12804.339256794097,
+    12863.719012744688
+  ],
+  "centro_righe_128": [
+    12770,
+    12897
+  ],
+  "centro_righe_non_coperte_dalla_cache_di_origine": 30,
+  "solo_sensibilita_se_trasferito_scarto_GRD_riga_colonna": [
+    12855.031932076505,
+    39860.5236668939
+  ],
+  "azimut_verso_sensore_gradi": 100.28819056218468,
+  "incidenza_LoS_gradi": 35.473166730498264,
+  "lunghezza_corda_m": 9.339752640984594,
+  "limite_illuminazione_semplice_m": 13.106829952326693,
+  "proposta_azimut_gradi": 100.20951553687811,
+  "Geo5_Geo6_Campbell_storica": {
+    "lunghezza_m": 302.221816836115,
+    "proiezione_centro_da_Geo5_m": 246.6174778440651,
+    "distanza_ortogonale_centro_m": 5.9672101917189275,
+    "punto_piu_vicino_EN_m": [
+      0.7007119140933753,
+      5.9259261120606155
+    ],
+    "estremi_RC": [
+      [
+        14125.536419932938,
+        40169.67424050227
+      ],
+      [
+        12528.557250844022,
+        39888.25844249669
+      ]
+    ],
+    "HAE_interpolata_m": 52.3461324558415
+  },
+  "inventario": {
+    "dati": {
+      "blocchi": {
+        "25": 38,
+        "26": 38,
+        "27": 38
+      },
+      "righe_complete": [
+        25,
+        26,
+        27
+      ]
+    },
+    "input_42": {
+      "blocchi": {
+        "25": 38,
+        "26": 38,
+        "27": 38
+      },
+      "righe_complete": [
+        25,
+        26,
+        27
+      ]
+    },
+    "aggiunte_locali": {
+      "blocchi": {
+        "24": 38
+      },
+      "righe_complete": [
+        24
+      ]
+    }
+  },
+  "centro_solo": {
+    "riquadri": 1,
+    "righe_incluse": [
+      12770,
+      12897
+    ],
+    "colonne_incluse": [
+      39967,
+      40094
+    ],
+    "tile_richieste": [
+      24,
+      25
+    ],
+    "tile_mancanti": [],
+    "MiB_payload_aggiuntivo": 0.0
+  },
+  "linea_proposta_e_fianchi": {
+    "riquadri": 81,
+    "righe_incluse": [
+      12592,
+      13075
+    ],
+    "colonne_incluse": [
+      39890,
+      40170
+    ],
+    "tile_richieste": [
+      24,
+      25
+    ],
+    "tile_mancanti": [],
+    "MiB_payload_aggiuntivo": 0.0
+  },
+  "6_linee_controllo_e_fianchi": {
+    "riquadri": 486,
+    "righe_incluse": [
+      12591,
+      13076
+    ],
+    "colonne_incluse": [
+      38062,
+      41999
+    ],
+    "tile_richieste": [
+      24,
+      25
+    ],
+    "tile_mancanti": [],
+    "MiB_payload_aggiuntivo": 0.0
+  },
+  "estremi_Geo5_Geo6_senza_fianchi": {
+    "riquadri": 2,
+    "righe_incluse": [
+      12465,
+      14189
+    ],
+    "colonne_incluse": [
+      39824,
+      40233
+    ],
+    "tile_richieste": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "tile_mancanti": [],
+    "MiB_payload_aggiuntivo": 0.0
+  },
+  "colonne_azimut_necessarie_per_DFT": 76182,
+  "tile_per_riga": 149,
+  "semilarghezza_bocca_normale_alla_Geo5_Geo6_m": 4.139635563549985,
+  "minima_distanza_bordo_bocca_Geo5_Geo6_nominale_m": 1.827574628168943
+}

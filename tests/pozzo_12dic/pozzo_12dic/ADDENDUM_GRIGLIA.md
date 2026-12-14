@@ -1,0 +1,4 @@
+# Sensibilità a 2 Hz nella prova interna
+Fissato il 2026-12-12T08:48:42Z, dopo aver conosciuto gli esiti interni, prima del nuovo tracking.
+
+Sul banco A (850 Hz, B = 2, leap 1, W = 1.300) lascio invariati dati, coppie, fianchi F1, filtri, quote e regola interna. Affino unicamente il passo di ricerca sul contesto 128 × 128 da 0,01 a 0,0001 su entrambi gli assi, usando la stessa funzione della replica. È una sensibilità a valle della prova sui 7 punti del banco largo, dove avevo affinato solo l'asse azimutale. Serve a capire se la mancata rilevazione nella primaria dipenda dalla quantizzazione grossolana. Riporto P = 10 e 5. Stessi controlli e semi, sempre prima di leggere la mappa vera modificata. Un'eventuale separazione non sostituisce la primaria e non convalida la profondità. Nessuna estensione automatica ai grandi scarti.

@@ -1,0 +1,114 @@
+{
+  "time_span_s": 17.835000038146973,
+  "reference_azimuth_horizontal_ENU": [
+    -0.17859466409787472,
+    -0.9839227337325667,
+    0.0
+  ],
+  "center_LOS_ENU": [
+    0.5709916307532354,
+    -0.10364234405909074,
+    0.8143873906978778
+  ],
+  "normalized_spatial_freq_sweep_cycles_per_pixel_min_max_across_targets": [
+    0.8195231278174342,
+    0.8195812458316702
+  ],
+  "metadata_processing_support_cycles_per_pixel": 0.8203975003092323,
+  "slope_cycles_per_pixel_per_s_minmax": [
+    0.046026987535371953,
+    0.04603026362825238
+  ],
+  "maximum_linear_fit_error_equivalent_s": 0.015223711848886429,
+  "maximum_equivalent_phase_2_3Hz_rad": 0.22000282600221563,
+  "endpoint_aperture_angle_deg": [
+    10.959939564704051,
+    10.959853114747615,
+    10.959704626514332,
+    10.959617840213413,
+    10.960031152550187,
+    10.959958263901855,
+    10.95983310710077,
+    10.95975997949034,
+    10.960122718557095,
+    10.960063399352332,
+    10.959961573699289,
+    10.959902096313753,
+    10.96021426272294,
+    10.960168521098026,
+    10.960090026308333,
+    10.960044190680776,
+    10.960305785046025,
+    10.960273629137692,
+    10.960218464926145,
+    10.960186262588453,
+    10.960397285524676,
+    10.960378723469978,
+    10.960346889551106,
+    10.960328312033901
+  ],
+  "stated_aperture_angle_deg": 10.971289,
+  "check": "Physical local azimuth spatial-frequency sweep from sightline; unknown complex processor phase convention and timing offsets remain.",
+  "mechanical_checks": {
+    "medium": {
+      "north_symmetry_relative_error": 0.07778669187424865,
+      "king_filled": {
+        "rms_singular_values_m_per_m_base": [
+          8.438636547294116e-06,
+          5.049865567301879e-06,
+          2.2746068778618154e-06
+        ],
+        "vertical_drive_los_rms_m_per_m_base": 5.5606112050387844e-06,
+        "vertical_drive_los_max_m_per_m_base": 1.320079128558439e-05
+      },
+      "shifted_filled": {
+        "rms_singular_values_m_per_m_base": [
+          8.812594898338463e-06,
+          5.0298466033393e-06,
+          2.4939370499579214e-06
+        ],
+        "vertical_drive_los_rms_m_per_m_base": 5.973712498958917e-06,
+        "vertical_drive_los_max_m_per_m_base": 1.3983876266934405e-05
+      },
+      "shifted_king": {
+        "rms_singular_values_m_per_m_base": [
+          4.572625173737732e-06,
+          4.125364813858345e-06,
+          1.1589142346736085e-06
+        ],
+        "vertical_drive_los_rms_m_per_m_base": 2.6104397393157403e-06,
+        "vertical_drive_los_max_m_per_m_base": 6.471491757116457e-06
+      }
+    },
+    "fine": {
+      "north_symmetry_relative_error": 0.04733703336862659,
+      "king_filled": {
+        "rms_singular_values_m_per_m_base": [
+          9.562635558102785e-06,
+          5.573560572810763e-06,
+          2.407607465914987e-06
+        ],
+        "vertical_drive_los_rms_m_per_m_base": 6.127363702790346e-06,
+        "vertical_drive_los_max_m_per_m_base": 1.45760026691934e-05
+      },
+      "shifted_filled": {
+        "rms_singular_values_m_per_m_base": [
+          1.0165261592752163e-05,
+          6.043501606719053e-06,
+          2.680528697911496e-06
+        ],
+        "vertical_drive_los_rms_m_per_m_base": 6.705025600164181e-06,
+        "vertical_drive_los_max_m_per_m_base": 1.5853870219208944e-05
+      },
+      "shifted_king": {
+        "rms_singular_values_m_per_m_base": [
+          4.998119287703948e-06,
+          4.9103679518365856e-06,
+          1.3293020393450018e-06
+        ],
+        "vertical_drive_los_rms_m_per_m_base": 2.9532665273981736e-06,
+        "vertical_drive_los_max_m_per_m_base": 7.65245623516513e-06
+      }
+    }
+  }
+}

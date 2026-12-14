@@ -1,0 +1,82 @@
+Impronte del primo calcolo verificate
+Cartella di calcolo ripetizione_b6jDt6qK
+controlli
+
+Inizio UTC 2026-12-12T09:02:08.740172+00:00  
+Fine UTC 2026-12-12T09:02:17.322454+00:00
+
+* Banco A, P = 10. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+* Banco A, P = 5. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+* Banco B, P = 10. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+* Banco B, P = 5. C1 0/1, C2 0/1, rumore 1/1, permutazioni 0/10.
+
+vera
+
+Inizio UTC 2026-12-12T09:02:18.407057+00:00  
+Fine UTC 2026-12-12T09:02:19.068812+00:00
+
+* Banco A, P = 10. Vera 0/1.
+* Banco A, P = 5. Vera 1/1.
+* Banco B, P = 10. Vera 1/1.
+* Banco B, P = 5. Vera 1/1.
+
+
+## controlli
+
+Inizio UTC 2026-12-12T09:02:19.991541+00:00  
+Fine UTC 2026-12-12T09:02:22.146625+00:00
+
+* V valido. C1 1/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+* V stringe. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+* V localizzato. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+* F valido. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+* F stringe. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+* F localizzato. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+
+## vera
+
+Inizio UTC 2026-12-12T09:02:23.238167+00:00  
+Fine UTC 2026-12-12T09:02:23.426608+00:00
+
+* V valido. vera 0/1.
+* V stringe. vera 0/1.
+* V localizzato. vera 0/1.
+* F valido. vera 0/1.
+* F stringe. vera 0/1.
+* F localizzato. vera 0/1.
+
+## controlli
+
+Inizio UTC 2026-12-12T09:02:24.345843+00:00  
+Fine UTC 2026-12-12T09:02:28.713911+00:00
+
+* Banco G, P = 10. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+* Banco G, P = 5. C1 0/1, C2 0/1, rumore 0/1, permutazioni 0/10.
+
+
+## vera
+
+Inizio UTC 2026-12-12T09:02:29.712324+00:00  
+Fine UTC 2026-12-12T09:02:30.063292+00:00
+
+* Banco G, P = 10. Vera 1/1.
+* Banco G, P = 5. Vera 1/1.
+
+controlli
+
+Inizio UTC 2026-12-12T09:02:30.961547+00:00  
+Fine UTC 2026-12-12T09:02:31.675084+00:00
+
+440 confronti in intera_controlli.csv.
+
+vera
+
+Inizio UTC 2026-12-12T09:02:32.625613+00:00  
+Fine UTC 2026-12-12T09:02:33.289508+00:00
+
+4 confronti in intera_vera.csv.
+
+{'A': {'errore_fit_svd': [0.0, np.float64(2.341449256704209e-11)], 'delta_tracking': [np.float64(1.3600232051658168e-13), np.float64(2.0317081350640365e-14), np.float64(4.596323321948148e-14)]}, 'B': {'errore_fit_svd': [0.0, 0.0], 'delta_tracking': [np.float64(5.6288307348495437e-14), np.float64(3.9812597663058114e-13), np.float64(1.0269562977782698e-13)]}, 'scala_mHz': 10620.535697906276}
+Spearman 0.0 0.7118539885641627
+Spearman 2.5 0.8294218562954923
+Verifiche concluse in ripetizione_b6jDt6qK

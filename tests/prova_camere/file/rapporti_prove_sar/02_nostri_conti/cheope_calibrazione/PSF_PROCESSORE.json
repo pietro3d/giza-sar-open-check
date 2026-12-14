@@ -1,0 +1,81 @@
+{
+  "scene": "0207",
+  "results": {
+    "full_rectangular": {
+      "peak_offset_m": 0.0,
+      "fwhm_power_m": 0.9073540483493967,
+      "first_minimum_negative_positive": [
+        {
+          "offset_m": 1.0,
+          "relative_power": 0.0005738456447787922
+        },
+        {
+          "offset_m": 1.0500000000000007,
+          "relative_power": 0.0005914266205986067
+        }
+      ],
+      "normalization": "unit peak separately per known point-response test, not for comparing cavity/null scores",
+      "pulse_count": 6920,
+      "duration_s": 1.26198166392957,
+      "offset_step_m": 0.04999999999999982
+    },
+    "short_rectangular": {
+      "peak_offset_m": 0.0,
+      "fwhm_power_m": 24.33418245949645,
+      "first_minimum_negative_positive": [
+        {
+          "offset_m": 27.0,
+          "relative_power": 0.000149182507474033
+        },
+        {
+          "offset_m": 27.75,
+          "relative_power": 4.82791167266324e-05
+        }
+      ],
+      "normalization": "unit peak separately per known point-response test, not for comparing cavity/null scores",
+      "pulse_count": 256,
+      "duration_s": 0.046509955849857176,
+      "offset_step_m": 0.25
+    },
+    "short_hann": {
+      "peak_offset_m": 0.25,
+      "fwhm_power_m": 39.799445192151,
+      "first_minimum_negative_positive": [
+        {
+          "offset_m": 54.25,
+          "relative_power": 1.2531672209993012e-05
+        },
+        {
+          "offset_m": 55.5,
+          "relative_power": 6.126424339090274e-07
+        }
+      ],
+      "normalization": "unit peak separately per known point-response test, not for comparing cavity/null scores",
+      "pulse_count": 256,
+      "duration_s": 0.046509955849857176,
+      "offset_step_m": 0.25
+    }
+  },
+  "method": "single fixed synthetic FX scatterer -> range FFT/interpolation -> geometric backprojection, same code as static real-data control",
+  "limits": [
+    "No real returns or internal cavity enter this point-response calculation.",
+    "Generator and processor share the differential geometric-delay model: this is a numerical self-consistency and resolution control, not independent physical validation.",
+    "Cross-range is transverse to the radar sightline, not a surveyed horizontal separation between chambers.",
+    "Real clutter, layover, surface shape and model errors can further impair separation.",
+    "Reported first minima have finite grid spacing; they are not exact analytical zeros."
+  ],
+  "sha256": {
+    "03_codice/cheope_calibrazione/verifica_psf.py": "12d5b05f763e9442b73f1f435952c433a33c9fad7b68821d709ff940cac99af1",
+    "03_codice/cheope_calibrazione/cphd/config.json": "935bab607ea5728d304f878e84fb320b3dd9bfcb77dc95e68e3247a9d11ceb28",
+    "03_codice/cheope_calibrazione/cphd/focusing.py": "daa2d04276548e6f1131ffb625b6ce10db53699e588ee8abbc6a8afddcc6e716",
+    "03_codice/cheope_calibrazione/cphd/cphd_io.py": "b2304342fb297608a1751b4d2a3ade960c1dc676293489fc87358b7c15404acb",
+    "02_nostri_conti/cheope_calibrazione/PSF_PROCESSORE.npz": "01d5d9e19a5a7d95e283c43404f0466d6fefd7811a0526898bf730768f61e93a",
+    "02_nostri_conti/cheope_calibrazione/PSF_PROCESSORE.png": "38c8e1437cf32f8968751c19585db4cef2b2a74714859e820dc88141d6dec060"
+  },
+  "pvp_sha256": "b18d33a766222ff514e7915b5e00e4d0384d762b9ffd93d92374a6d233eac942",
+  "selected_point_ecef_m": [
+    4732861.885806912,
+    2859063.5925132246,
+    3168558.1470971224
+  ]
+}

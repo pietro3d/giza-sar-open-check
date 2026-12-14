@@ -1,0 +1,54 @@
+{
+  "formula": "delta=lambda*R/(2*A); lambda=v/f; A=half the measured transmit orbit path",
+  "source": "01_loro/paper_2022_pagina_MDPI.txt, end of section4; consistent substitutions v6000/f12500 and half orbit, not the inconsistent 25000/84000 substitutions in the published numerical example",
+  "limits": [
+    "The acoustic tomographic interpretation of this formula is NOT validated by this calculation.",
+    "Orbit path length is used to implement the stated half-orbit convention, not a measured effective elevation baseline.",
+    "v and f are hypotheses from the paper, not quantities measured in the Giza CPHD.",
+    "These values are not measured resolution, not cavity depth, and not a universal limit on every possible inverse method.",
+    "The short CPHD tests cannot be treated as identical acquisitions to the longer SLC experiments."
+  ],
+  "cphd": [
+    {
+      "scene": "0207",
+      "valid_duration_s": 1.26198166392957,
+      "mean_bistatic_range_m": 635762.0924883886,
+      "transmit_orbit_path_length_m": 9701.594175601816,
+      "assumed_A_m": 4850.797087800908,
+      "assumed_sound_speed_m_s": 6000.0,
+      "assumed_investigation_frequency_hz": 12500.0,
+      "derived_sound_wavelength_m": 0.48,
+      "conditional_formula_delta_m": 31.455222602680784,
+      "input_npz_sha256": "26f73a366b9a177eeaf423d4c5452c3d083d6621ccc3117340c00278fddf0cf0"
+    },
+    {
+      "scene": "0208",
+      "valid_duration_s": 1.1738335670313895,
+      "mean_bistatic_range_m": 591898.1277733474,
+      "transmit_orbit_path_length_m": 9026.035215217558,
+      "assumed_A_m": 4513.017607608779,
+      "assumed_sound_speed_m_s": 6000.0,
+      "assumed_investigation_frequency_hz": 12500.0,
+      "derived_sound_wavelength_m": 0.48,
+      "conditional_formula_delta_m": 31.47684388071144,
+      "input_npz_sha256": "18630f30c9d58ce341f2c7566918f36d42751c225715e98bdd7299e2fbe6717e"
+    }
+  ],
+  "capella_collection_intervals": [
+    {
+      "metadata": "~/sar/data/meta_1004.json",
+      "start_timestamp": "2024-10-04T00:19:39.678111280Z",
+      "stop_timestamp": "2024-10-04T00:20:12.546729020Z",
+      "whole_collection_duration_s_to_microseconds": 32.868618,
+      "interpretation": "collection interval, not a certified per-pixel coherent aperture or a linear mapping from FFT bins to time"
+    },
+    {
+      "metadata": "~/sar/data/meta_0916.json",
+      "start_timestamp": "2024-09-16T21:57:11.063460090Z",
+      "stop_timestamp": "2024-09-16T21:57:42.910579579Z",
+      "whole_collection_duration_s_to_microseconds": 31.847119,
+      "interpretation": "collection interval, not a certified per-pixel coherent aperture or a linear mapping from FFT bins to time"
+    }
+  ],
+  "source_sha256": "5d46c26d8f5b8eb71e9158262e65b768a7a716a139f2e9ba55f0538310ce57c5"
+}

@@ -1,0 +1,106 @@
+{
+ "nota": "calcolato dopo aver visto i risultati, non nel protocollo sigillato",
+ "K": 3360,
+ "W": 1990,
+ "posizioni": [
+  0,
+  74,
+  131,
+  141,
+  148
+ ],
+ "forme": {
+  "orbita": {
+   "pendenza_rispetto_al_lineare": [
+    0.99849,
+    0.99849,
+    0.99849,
+    0.99849,
+    0.99849
+   ],
+   "fase_residua_massima_rad_a_30_m": [
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001
+   ],
+   "fase_residua_massima_rad_a_100_m": [
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003
+   ]
+  },
+  "per_look": {
+   "pendenza_rispetto_al_lineare": [
+    0.99847,
+    0.99847,
+    0.99847,
+    0.99847,
+    0.99847
+   ],
+   "fase_residua_massima_rad_a_30_m": [
+    0.0005,
+    0.0005,
+    0.0005,
+    0.0005,
+    0.0005
+   ],
+   "fase_residua_massima_rad_a_100_m": [
+    0.0017,
+    0.0017,
+    0.0017,
+    0.0017,
+    0.0017
+   ]
+  },
+  "per_look_bordo_scena": {
+   "pendenza_rispetto_al_lineare": [
+    0.99835,
+    0.99835,
+    0.99835,
+    0.99835,
+    0.99835
+   ],
+   "fase_residua_massima_rad_a_30_m": [
+    0.0045,
+    0.0045,
+    0.0045,
+    0.0045,
+    0.0045
+   ],
+   "fase_residua_massima_rad_a_100_m": [
+    0.0149,
+    0.0149,
+    0.0149,
+    0.0149,
+    0.0149
+   ]
+  },
+  "v19": {
+   "pendenza_rispetto_al_lineare": [
+    0.99849,
+    0.99849,
+    0.99849,
+    0.99849,
+    0.99849
+   ],
+   "fase_residua_massima_rad_a_30_m": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fase_residua_massima_rad_a_100_m": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

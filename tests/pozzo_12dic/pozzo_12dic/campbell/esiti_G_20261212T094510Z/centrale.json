@@ -1,0 +1,16 @@
+{
+  "esito": 0,
+  "somma_centrale": 0.0,
+  "ovest": 0.0,
+  "est": 0.0,
+  "picco": 0.0,
+  "posizione": null,
+  "z_m": null,
+  "picco_nella_banda_storica": false,
+  "somma_banda_storica": 0.0,
+  "massimo_altre_bande": 0.0,
+  "supera_altre_bande": false,
+  "fine_UTC": "2026-12-12T10:06:20.245628+00:00",
+  "sha256_controlli": "88d0a851abef3eb202158e8ce4b19f471bb704e1935c5ad90e04f747e01e5ce0",
+  "separazione": false
+}

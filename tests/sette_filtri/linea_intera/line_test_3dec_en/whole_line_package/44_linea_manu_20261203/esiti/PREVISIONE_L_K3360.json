@@ -1,0 +1,576 @@
+{
+ "K": 3360,
+ "W": 1990,
+ "linee": {
+  "manu": {
+   "sagoma": {
+    "A": {
+     "posizione": {
+      "valore": 0.7580057526366252,
+      "uguali_o_meglio": 9,
+      "su": 136,
+      "finestra_migliore_P": 127,
+      "riconosciuta": false
+     },
+     "quota": {
+      "valore": 0.7238666925915248,
+      "uguali_o_meglio": 75,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.8545067460503701,
+      "dp_del_massimo": -4,
+      "uguali_o_meglio": 92,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.7238666925915248,
+      "uguali_o_meglio": 3671,
+      "su": 32885
+     },
+     "riconosciuta": false
+    },
+    "B": {
+     "posizione": {
+      "valore": 0.7580057526366252,
+      "uguali_o_meglio": 9,
+      "su": 136,
+      "finestra_migliore_P": 127,
+      "riconosciuta": false
+     },
+     "quota": {
+      "valore": 0.7303410608779736,
+      "uguali_o_meglio": 68,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.8141017446386574,
+      "dp_del_massimo": -109,
+      "uguali_o_meglio": 135,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.7303410608779736,
+      "uguali_o_meglio": 3559,
+      "su": 32885
+     },
+     "riconosciuta": false
+    },
+    "C": {
+     "posizione": {
+      "valore": 0.7580057526366252,
+      "uguali_o_meglio": 9,
+      "su": 136,
+      "finestra_migliore_P": 127,
+      "riconosciuta": false
+     },
+     "quota": {
+      "valore": 0.7349004049227762,
+      "uguali_o_meglio": 59,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.8334597708199497,
+      "dp_del_massimo": -5,
+      "uguali_o_meglio": 110,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.7349004049227762,
+      "uguali_o_meglio": 3088,
+      "su": 32655
+     },
+     "riconosciuta": false
+    }
+   },
+   "finestre_13_piu_luminose_0_35m": [
+    {
+     "P_inizio": 127,
+     "valore": 0.8343535658971902
+    },
+    {
+     "P_inizio": 126,
+     "valore": 0.8213216313887456
+    },
+    {
+     "P_inizio": 128,
+     "valore": 0.8198023453057012
+    },
+    {
+     "P_inizio": 125,
+     "valore": 0.8064237775647173
+    },
+    {
+     "P_inizio": 129,
+     "valore": 0.7987830960985324
+    }
+   ],
+   "valore_P131_143": 0.7580057526366252,
+   "macchie_5pct": [
+    {
+     "celle": 441,
+     "P_da": 34,
+     "P_a": 51,
+     "z_da": 33.25,
+     "z_a": 76.25,
+     "P_centro": 43.7687074829932,
+     "z_centro": 52.664965986394556
+    },
+    {
+     "celle": 298,
+     "P_da": 66,
+     "P_a": 77,
+     "z_da": 72.25,
+     "z_a": 97.25,
+     "P_centro": 70.54026845637584,
+     "z_centro": 84.1510067114094
+    },
+    {
+     "celle": 215,
+     "P_da": 127,
+     "P_a": 138,
+     "z_da": 15.75,
+     "z_a": 42.75,
+     "P_centro": 131.96279069767442,
+     "z_centro": 26.64767441860465
+    },
+    {
+     "celle": 145,
+     "P_da": 138,
+     "P_a": 146,
+     "z_da": 0.25,
+     "z_a": 15.25,
+     "P_centro": 141.72413793103448,
+     "z_centro": 9.663793103448276
+    },
+    {
+     "celle": 68,
+     "P_da": 5,
+     "P_a": 11,
+     "z_da": 94.25,
+     "z_a": 99.75,
+     "P_centro": 8.455882352941176,
+     "z_centro": 97.41176470588235
+    },
+    {
+     "celle": 65,
+     "P_da": 53,
+     "P_a": 58,
+     "z_da": 65.75,
+     "z_a": 72.75,
+     "P_centro": 55.07692307692308,
+     "z_centro": 69.47307692307692
+    },
+    {
+     "celle": 36,
+     "P_da": 27,
+     "P_a": 30,
+     "z_da": 22.75,
+     "z_a": 29.75,
+     "P_centro": 28.944444444444443,
+     "z_centro": 25.875
+    },
+    {
+     "celle": 35,
+     "P_da": 125,
+     "P_a": 131,
+     "z_da": 0.25,
+     "z_a": 3.25,
+     "P_centro": 127.54285714285714,
+     "z_centro": 1.5071428571428571
+    }
+   ],
+   "soglia_top5": 0.9496644295302014,
+   "rho_L_contro_L_scarto200": -0.0005046336323006074
+  },
+  "c1": {
+   "sagoma": {
+    "A": {
+     "posizione": {
+      "valore": 0.7534552695626521,
+      "uguali_o_meglio": 1,
+      "su": 136,
+      "finestra_migliore_P": 132,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.7743500347527194,
+      "uguali_o_meglio": 59,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.7997643072810857,
+      "dp_del_massimo": -3,
+      "uguali_o_meglio": 138,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.7743500347527194,
+      "uguali_o_meglio": 1433,
+      "su": 32885
+     },
+     "riconosciuta": false
+    },
+    "B": {
+     "posizione": {
+      "valore": 0.7534552695626521,
+      "uguali_o_meglio": 1,
+      "su": 136,
+      "finestra_migliore_P": 132,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.8165433373487065,
+      "uguali_o_meglio": 39,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.8204693889257649,
+      "dp_del_massimo": 1,
+      "uguali_o_meglio": 113,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.8165433373487065,
+      "uguali_o_meglio": 753,
+      "su": 32885
+     },
+     "riconosciuta": false
+    },
+    "C": {
+     "posizione": {
+      "valore": 0.7534552695626521,
+      "uguali_o_meglio": 1,
+      "su": 136,
+      "finestra_migliore_P": 132,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.8117166659672251,
+      "uguali_o_meglio": 37,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.8175016921101931,
+      "dp_del_massimo": -1,
+      "uguali_o_meglio": 107,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.8117166659672251,
+      "uguali_o_meglio": 694,
+      "su": 32655
+     },
+     "riconosciuta": false
+    }
+   },
+   "finestre_13_piu_luminose_0_35m": [
+    {
+     "P_inizio": 132,
+     "valore": 0.7545984217125157
+    },
+    {
+     "P_inizio": 131,
+     "valore": 0.7534552695626521
+    },
+    {
+     "P_inizio": 133,
+     "valore": 0.7520097352312118
+    },
+    {
+     "P_inizio": 130,
+     "valore": 0.7505273250239692
+    },
+    {
+     "P_inizio": 134,
+     "valore": 0.7478280109152593
+    }
+   ],
+   "valore_P131_143": 0.7534552695626521,
+   "macchie_5pct": [
+    {
+     "celle": 204,
+     "P_da": 138,
+     "P_a": 148,
+     "z_da": 76.75,
+     "z_a": 99.75,
+     "P_centro": 144.54901960784315,
+     "z_centro": 90.88480392156863
+    },
+    {
+     "celle": 164,
+     "P_da": 16,
+     "P_a": 25,
+     "z_da": 44.75,
+     "z_a": 63.25,
+     "P_centro": 20.646341463414632,
+     "z_centro": 53.76219512195122
+    },
+    {
+     "celle": 133,
+     "P_da": 15,
+     "P_a": 24,
+     "z_da": 74.75,
+     "z_a": 89.75,
+     "P_centro": 20.24812030075188,
+     "z_centro": 82.6109022556391
+    },
+    {
+     "celle": 133,
+     "P_da": 136,
+     "P_a": 148,
+     "z_da": 30.75,
+     "z_a": 44.75,
+     "P_centro": 143.69172932330827,
+     "z_centro": 35.97932330827068
+    },
+    {
+     "celle": 117,
+     "P_da": 21,
+     "P_a": 30,
+     "z_da": 21.25,
+     "z_a": 29.75,
+     "P_centro": 25.435897435897434,
+     "z_centro": 25.604700854700855
+    },
+    {
+     "celle": 84,
+     "P_da": 56,
+     "P_a": 65,
+     "z_da": 11.75,
+     "z_a": 21.25,
+     "P_centro": 61.19047619047619,
+     "z_centro": 16.845238095238095
+    },
+    {
+     "celle": 79,
+     "P_da": 136,
+     "P_a": 141,
+     "z_da": 6.25,
+     "z_a": 15.25,
+     "P_centro": 138.54430379746836,
+     "z_centro": 10.275316455696203
+    },
+    {
+     "celle": 74,
+     "P_da": 94,
+     "P_a": 102,
+     "z_da": 0.25,
+     "z_a": 6.75,
+     "P_centro": 98.43243243243244,
+     "z_centro": 3.635135135135135
+    },
+    {
+     "celle": 68,
+     "P_da": 140,
+     "P_a": 146,
+     "z_da": 68.25,
+     "z_a": 76.25,
+     "P_centro": 143.58823529411765,
+     "z_centro": 72.125
+    },
+    {
+     "celle": 66,
+     "P_da": 134,
+     "P_a": 141,
+     "z_da": 38.25,
+     "z_a": 45.25,
+     "P_centro": 137.4848484848485,
+     "z_centro": 41.65151515151515
+    },
+    {
+     "celle": 59,
+     "P_da": 102,
+     "P_a": 110,
+     "z_da": 62.75,
+     "z_a": 69.25,
+     "P_centro": 106.52542372881356,
+     "z_centro": 65.60593220338983
+    },
+    {
+     "celle": 32,
+     "P_da": 0,
+     "P_a": 2,
+     "z_da": 57.75,
+     "z_a": 65.25,
+     "P_centro": 0.8125,
+     "z_centro": 61.1875
+    },
+    {
+     "celle": 30,
+     "P_da": 26,
+     "P_a": 29,
+     "z_da": 47.25,
+     "z_a": 52.75,
+     "P_centro": 27.3,
+     "z_centro": 50.18333333333333
+    }
+   ],
+   "soglia_top5": 0.9496644295302014,
+   "rho_L_contro_L_scarto200": 0.28004122673029175
+  },
+  "c2": {
+   "sagoma": {
+    "A": {
+     "posizione": {
+      "valore": 0.7697691570174793,
+      "uguali_o_meglio": 5,
+      "su": 136,
+      "finestra_migliore_P": 136,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.8206847291411051,
+      "uguali_o_meglio": 14,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "quota_libera": {
+      "valore": 0.8491329252403079,
+      "dp_del_massimo": 4,
+      "uguali_o_meglio": 87,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.8206847291411051,
+      "uguali_o_meglio": 819,
+      "su": 32885
+     },
+     "riconosciuta": false
+    },
+    "B": {
+     "posizione": {
+      "valore": 0.7697691570174793,
+      "uguali_o_meglio": 5,
+      "su": 136,
+      "finestra_migliore_P": 136,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.8472043988822513,
+      "uguali_o_meglio": 0,
+      "su": 230,
+      "riconosciuta": true
+     },
+     "quota_libera": {
+      "valore": 0.868740320082602,
+      "dp_del_massimo": -4,
+      "uguali_o_meglio": 57,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.8472043988822513,
+      "uguali_o_meglio": 480,
+      "su": 32885
+     },
+     "riconosciuta": true
+    },
+    "C": {
+     "posizione": {
+      "valore": 0.7697691570174793,
+      "uguali_o_meglio": 5,
+      "su": 136,
+      "finestra_migliore_P": 136,
+      "riconosciuta": true
+     },
+     "quota": {
+      "valore": 0.8490018432971453,
+      "uguali_o_meglio": 4,
+      "su": 230,
+      "riconosciuta": true
+     },
+     "quota_libera": {
+      "valore": 0.8490018432971453,
+      "dp_del_massimo": 0,
+      "uguali_o_meglio": 98,
+      "su": 230,
+      "riconosciuta": false
+     },
+     "due_d": {
+      "valore": 0.8490018432971453,
+      "uguali_o_meglio": 427,
+      "su": 32655
+     },
+     "riconosciuta": true
+    }
+   },
+   "finestre_13_piu_luminose_0_35m": [
+    {
+     "P_inizio": 136,
+     "valore": 0.8092042186001919
+    },
+    {
+     "P_inizio": 135,
+     "valore": 0.8046094844752563
+    },
+    {
+     "P_inizio": 134,
+     "valore": 0.797625193598348
+    },
+    {
+     "P_inizio": 133,
+     "valore": 0.788361973596873
+    },
+    {
+     "P_inizio": 132,
+     "valore": 0.7792905081495687
+    }
+   ],
+   "valore_P131_143": 0.7697691570174793,
+   "macchie_5pct": [
+    {
+     "celle": 434,
+     "P_da": 124,
+     "P_a": 148,
+     "z_da": 0.25,
+     "z_a": 37.25,
+     "P_centro": 140.24193548387098,
+     "z_centro": 17.756912442396313
+    },
+    {
+     "celle": 433,
+     "P_da": 34,
+     "P_a": 50,
+     "z_da": 63.75,
+     "z_a": 96.75,
+     "P_centro": 42.67898383371824,
+     "z_centro": 80.91166281755196
+    },
+    {
+     "celle": 332,
+     "P_da": 67,
+     "P_a": 80,
+     "z_da": 30.75,
+     "z_a": 59.25,
+     "P_centro": 73.06626506024097,
+     "z_centro": 45.58734939759036
+    },
+    {
+     "celle": 86,
+     "P_da": 53,
+     "P_a": 58,
+     "z_da": 56.75,
+     "z_a": 65.25,
+     "P_centro": 55.51162790697674,
+     "z_centro": 61.21511627906977
+    }
+   ],
+   "soglia_top5": 0.9496644295302014,
+   "rho_L_contro_L_scarto200": 0.23394535593509402
+  }
+ }
+}

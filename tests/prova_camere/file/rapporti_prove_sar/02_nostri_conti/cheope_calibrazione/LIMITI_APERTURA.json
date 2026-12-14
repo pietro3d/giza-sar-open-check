@@ -1,0 +1,139 @@
+{
+  "formula": "k=(2*pi*f/c)*(unit_tx+unit_rx); delta_k_perp projected off central LOS; delta_x=2*pi/|delta_k_perp|",
+  "meaning": "First-null geometric scale for locally linear, rectangular-aperture response. Not an empirical image resolution measurement.",
+  "limits": [
+    "SRP geometry, not a surveyed room position.",
+    "Weights, residual phase, clutter and tracking can worsen spatial isolation.",
+    "Shorter looks improve temporal localization at the cost of spatial resolution.",
+    "No conversion from vibration frequency to cavity depth is applied."
+  ],
+  "source_sha256": "14f65925964337d696e83fdd4f219a7150e8c823d1b940adbd7e31757c4f81b2",
+  "scenes": [
+    {
+      "file": "~/sar/umbra/cphd_0207.cphd",
+      "file_size_bytes": 435296400,
+      "pvp_array_sha256": {
+        "TxTime": "3dc0d85e6a88aaa42873ff1aaaac5a28124ef917ccdec76f00e5c7205697e36b",
+        "RcvTime": "e235f8b8babc69d0d1a89337c8ad651b7ab9615a45243ea06907fce9bd560c51",
+        "TxPos": "965bcb6b3a9168855d2af7c97ad4de002c23251625c6f0df1cac2d5dee2a935f",
+        "RcvPos": "bd5b07bb0a2ffd015b74458ee048584a57a0d4f9259e2cd23848ad260b4b0074",
+        "SRPPos": "1bf8baf290a281a1ef26c6ee3be09ce741b8813cb353373560ea3c6531eb2db9",
+        "SC0": "7400bc6a75bdc4e02fd96441b7bfd57b8d01d76b2eabb068459be04cc10b3dd5",
+        "SCSS": "e50d0f64af203963df882cc279c74ca7bbd959a7ca3e4a1a7b921e1ec7cbf20d",
+        "SIGNAL": "93085775e929aaf6adbb62785a82f72070abacc27f44247644b10d6190928c76"
+      },
+      "valid_pulses": 6920,
+      "first_valid_index": 46,
+      "duration_s": 1.2619811253333333,
+      "center_frequency_hz": 9599986657.965927,
+      "central_bistatic_slant_range_m": 635756.386700318,
+      "windows": [
+        {
+          "requested_window_s": 0.025,
+          "actual_span_s": 0.02480530133333325,
+          "pulse_count": 137,
+          "transverse_wavenumber_span_rad_m": 0.12068232116615513,
+          "approx_rectangular_first_null_cross_range_m": 52.063842047990704
+        },
+        {
+          "requested_window_s": 0.05,
+          "actual_span_s": 0.04979299199999998,
+          "pulse_count": 274,
+          "transverse_wavenumber_span_rad_m": 0.24225200063651106,
+          "approx_rectangular_first_null_cross_range_m": 25.936567255051244
+        },
+        {
+          "requested_window_s": 0.1,
+          "actual_span_s": 0.09976838399999999,
+          "pulse_count": 548,
+          "transverse_wavenumber_span_rad_m": 0.4853913489751769,
+          "approx_rectangular_first_null_cross_range_m": 12.944576207312897
+        },
+        {
+          "requested_window_s": 0.25,
+          "actual_span_s": 0.24987701866666667,
+          "pulse_count": 1371,
+          "transverse_wavenumber_span_rad_m": 1.2156960543436857,
+          "approx_rectangular_first_null_cross_range_m": 5.168385045529881
+        },
+        {
+          "requested_window_s": 0.5,
+          "actual_span_s": 0.49993694933333344,
+          "pulse_count": 2742,
+          "transverse_wavenumber_span_rad_m": 2.432274349100495,
+          "approx_rectangular_first_null_cross_range_m": 2.5832551782257775
+        },
+        {
+          "requested_window_s": 1.2619811253333333,
+          "actual_span_s": 1.2619811253333333,
+          "pulse_count": 6920,
+          "transverse_wavenumber_span_rad_m": 6.13960287858979,
+          "approx_rectangular_first_null_cross_range_m": 1.0233862729282541
+        }
+      ]
+    },
+    {
+      "file": "~/sar/umbra/cphd_0208.cphd",
+      "file_size_bytes": 519921744,
+      "pvp_array_sha256": {
+        "TxTime": "05ead51916481b97372a1fb320327dee2ac6878d3727fcb645f038fb850edcc0",
+        "RcvTime": "6a7950449b81981a99c226d7de3064e50bf1d359b15af51ee0442c2c305a0eb7",
+        "TxPos": "8cd68004551cd05b90a2377d6b54f7d4f4167b7f242f4ee4266f7b8e717a8170",
+        "RcvPos": "d36c3eb1515402592d9805943632c17ea1277180fd0f6fe87adeaa471036711f",
+        "SRPPos": "574138af888bcecb521ef0b001fdd80615272e221d78ab5bfaead3fad69cb362",
+        "SC0": "8be86a6e05b907ac2e2ab5af0a5046673512fb0814df3c95093ede4f917156ed",
+        "SCSS": "fe8c01c6522a8a179b3908d70cbeec6fe62bbfb5a631c947a6e17703573ecb4a",
+        "SIGNAL": "e0b8d66e9b0147c2955491f3be0a4801ed96aac8a00342a01bfe535d68a6c46c"
+      },
+      "valid_pulses": 6616,
+      "first_valid_index": 46,
+      "duration_s": 1.1738332853333333,
+      "center_frequency_hz": 9599986412.79526,
+      "central_bistatic_slant_range_m": 591892.8205544851,
+      "windows": [
+        {
+          "requested_window_s": 0.025,
+          "actual_span_s": 0.024842805333333273,
+          "pulse_count": 141,
+          "transverse_wavenumber_span_rad_m": 0.12986404785875041,
+          "approx_rectangular_first_null_cross_range_m": 48.382792703440415
+        },
+        {
+          "requested_window_s": 0.05,
+          "actual_span_s": 0.04986306133333329,
+          "pulse_count": 282,
+          "transverse_wavenumber_span_rad_m": 0.2606557026706691,
+          "approx_rectangular_first_null_cross_range_m": 24.105305361832837
+        },
+        {
+          "requested_window_s": 0.1,
+          "actual_span_s": 0.0999035840000001,
+          "pulse_count": 564,
+          "transverse_wavenumber_span_rad_m": 0.5222389955063481,
+          "approx_rectangular_first_null_cross_range_m": 12.031245007063458
+        },
+        {
+          "requested_window_s": 0.25,
+          "actual_span_s": 0.24984777066666675,
+          "pulse_count": 1409,
+          "transverse_wavenumber_span_rad_m": 1.3060603714098513,
+          "approx_rectangular_first_null_cross_range_m": 4.810792398820802
+        },
+        {
+          "requested_window_s": 0.5,
+          "actual_span_s": 0.4998735893333334,
+          "pulse_count": 2818,
+          "transverse_wavenumber_span_rad_m": 2.613041933783499,
+          "approx_rectangular_first_null_cross_range_m": 2.404548211012435
+        },
+        {
+          "requested_window_s": 1.1738332853333333,
+          "actual_span_s": 1.1738332853333333,
+          "pulse_count": 6616,
+          "transverse_wavenumber_span_rad_m": 6.135966941360554,
+          "approx_rectangular_first_null_cross_range_m": 1.023992692142241
+        }
+      ]
+    }
+  ]
+}

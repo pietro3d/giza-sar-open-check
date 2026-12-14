@@ -1,0 +1,470 @@
+{
+  "convenzioni": {
+    "orizzontale": "WGS84. EN locale: 96487 m/° longitudine e 110852 m/° latitudine.",
+    "quota": "HAE in metri da Copernicus DEM GLO-30 + ondulazione EGM2008 con campionamento a pixel più vicino, salvo indicazione.",
+    "linee": "Coordinate del centro. Direzione e tratto complessivo di lavoro sono stabiliti nel protocollo.",
+    "iceye": "RPC (riga range, colonna azimut). Il TIFF nominale è 29730 × 76182, ma la cache locale verificata comprende le righe 12800–14335, tutte le colonne.",
+    "copertura": "I pixel riportati sono i centri. Verificare nel protocollo anche il margine per riquadro 128×128 e fianchi."
+  },
+  "fonti": {
+    "impronte_locali_sha256": {
+      "28_seyfzadeh_validazione_20261122/archivio_pubblicato_20261122/Osiris_Shaft_Interactive_3D.html": "c2f748276b22c207d207a3438528d0b2316dfb12537c7e3dd6ebfbac7a936a29",
+      "28_seyfzadeh_validazione_20261122/archivio_pubblicato_20261122/Yoshimura_Y27_Y34_P8_Interactive_3D.html": "59da65f64dd53c56997c6360cc951653e59a6307025a985fb2c0a7b71083eed7",
+      "28_seyfzadeh_validazione_20261122/archivio_pubblicato_20261122/J3-2.jpg": "25448cd55cc214ce44582e5c24931de50ef8b9bf3e56bb36ed0347ae3509cfd3",
+      "28_seyfzadeh_validazione_20261122/archivio_pubblicato_20261122/WhatsApp-Image-2026-11-05-at-11.56.30.jpeg": "7f0b89c15bcb1f3ba89c9569b097a52739aaecc0a4766b330d42886a4e0a5828"
+    },
+    "Hawass": "https://www.gizapyramids.org/static/pdf%20library/hawass_fs_oconnor.pdf",
+    "Goodman_AERA": "https://aeraweb.org/projects/gpmp/",
+    "Sato_et_al": "https://doi.org/10.1002/arp.1940",
+    "mappa_GPR_Sato_fig_14": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/arp1940-fig-0014-m-959x1024.jpg",
+    "sovrapposizione_GPR": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/J3-2-1024x803.jpg",
+    "controlli_precedenti": "/home/pietro/giza_sar_per_codex/23_ricetta_cheope_capella_20261112/PREVISIONE.md"
+  },
+  "osiride": {
+    "notazione": "E,N,Z nel sistema locale dell’HTML. Centro ed estensione dai min/max dei vertici delle camere del livello. Si esclude la piattaforma di roccia in L3 e si include l’inviluppo di trincea.",
+    "limiti": "L’HTML ancora Point35355 a un GPS provvisorio e assume il bordo N del passaggio e una traslazione verticale dei livelli inferiori. Hawass Fig. 1 colloca l’apertura del pozzo A a 10,30 m dall’entrata sud. Le quote e pianta non sono un nuovo rilievo.",
+    "profondita_datum": "Pavimento del passaggio 44.799 m nel modello. Per riferirsi al piano stradale modellato 49.849 m, aggiungere 5.05 m. La conversione relativa è indipendente dall’HAE DEM usata per gli RPC.",
+    "GCF5_E_N_quota_m": [
+      499961.36,
+      99635.91,
+      60.44
+    ],
+    "GCF6_E_N_quota_m": [
+      500103.86,
+      99597.12,
+      46.49
+    ],
+    "lunghezza_GCF5_GCF6_m": 147.6852,
+    "livelli": {
+      "L1": {
+        "lon_deg": 31.13521285992853,
+        "lat_deg": 29.9755944901107,
+        "hae_m": 61.621,
+        "pixel_riga_colonna": {
+          "0916": [
+            61303,
+            6530
+          ],
+          "1004": [
+            54227,
+            7242
+          ],
+          "X50": [
+            13426,
+            40290
+          ]
+        },
+        "semilarghezza_E_m": 1.925,
+        "profondita_da_passaggio_m": [
+          6.97,
+          9.62
+        ],
+        "profondita_da_strada_modello_m": [
+          12.02,
+          14.67
+        ],
+        "distanza_da_GCF5_m": [
+          137.193,
+          143.167
+        ],
+        "scarto_trasversale_nord_dalla_linea_GCF5_GCF6_m": [
+          -0.759,
+          8.551
+        ]
+      },
+      "L2": {
+        "lon_deg": 31.135212870810825,
+        "lat_deg": 29.975654686679096,
+        "hae_m": 61.621,
+        "pixel_riga_colonna": {
+          "0916": [
+            61403,
+            6519
+          ],
+          "1004": [
+            54351,
+            7252
+          ],
+          "X50": [
+            13433,
+            40190
+          ]
+        },
+        "semilarghezza_E_m": 4.931,
+        "profondita_da_passaggio_m": [
+          20.75,
+          23.55
+        ],
+        "profondita_da_strada_modello_m": [
+          25.8,
+          28.6
+        ],
+        "distanza_da_GCF5_m": [
+          133.74,
+          144.076
+        ],
+        "scarto_trasversale_nord_dalla_linea_GCF5_GCF6_m": [
+          4.323,
+          16.104
+        ]
+      },
+      "L3": {
+        "lon_deg": 31.13518812934306,
+        "lat_deg": 29.97564704306419,
+        "hae_m": 61.621,
+        "pixel_riga_colonna": {
+          "0916": [
+            61353,
+            6516
+          ],
+          "1004": [
+            54371,
+            7246
+          ],
+          "X50": [
+            13446,
+            40209
+          ]
+        },
+        "semilarghezza_E_m": 6.058,
+        "profondita_da_passaggio_m": [
+          29.77,
+          34.27
+        ],
+        "profondita_da_strada_modello_m": [
+          34.82,
+          39.32
+        ],
+        "distanza_da_GCF5_m": [
+          131.095,
+          142.338
+        ],
+        "scarto_trasversale_nord_dalla_linea_GCF5_GCF6_m": [
+          3.614,
+          14.054
+        ]
+      }
+    }
+  },
+  "cimitero_ovest": {
+    "criterio": "Fig. 14 a 0.45, 0.96, 3.46, 4.97 m. Ovest e L sono anomalie GPR da confrontare. L’anomalia a L è interpretata come struttura probabilmente riempita. Più in profondità alcuni echi sono compatibili con resti di mastaba o materiale resistivo. Nessuna delle due è un vuoto accertato.",
+    "limite_controlli": "I centri di controllo sono in zone blu della composizione GPR J3-2, lontani dai massimi colorati. Solo il riquadro centrale è etichettato, l’intera linea può attraversare altre facies. La mappa è il confronto di quattro strati GPR, non certifica assenza di riflettori o cavità a ogni quota. L’allineamento assoluto GPR–base cartografica è quello grafico di Grassi e può avere errori di alcuni metri.",
+    "registrazione_GPR": {
+      "endpoint_img_px_Y27_Y33": [
+        [
+          [
+            1167,
+            758
+          ],
+          [
+            2109,
+            625
+          ]
+        ],
+        [
+          [
+            1166,
+            727
+          ],
+          [
+            2111,
+            596
+          ]
+        ],
+        [
+          [
+            1167,
+            698
+          ],
+          [
+            2113,
+            565
+          ]
+        ],
+        [
+          [
+            1167,
+            670
+          ],
+          [
+            1982,
+            556
+          ]
+        ],
+        [
+          [
+            1167,
+            642
+          ],
+          [
+            1786,
+            557
+          ]
+        ],
+        [
+          [
+            1167,
+            611
+          ],
+          [
+            1580,
+            556
+          ]
+        ],
+        [
+          [
+            1167,
+            581
+          ],
+          [
+            1375,
+            553
+          ]
+        ]
+      ],
+      "matrice_da_x_y_1_a_E_N": [
+        [
+          0.06299817356220855,
+          0.0015741777640100923
+        ],
+        [
+          0.0013150332791517644,
+          -0.06982362239733728
+        ],
+        [
+          -74.51780247082237,
+          51.00238951384003
+        ]
+      ],
+      "rms_geometria_linee_m": 0.13966635820256562,
+      "massimo_geometria_linee_m": 0.2480520249154266,
+      "origine": {
+        "longitude_deg": 31.129750776559995,
+        "latitude_deg": 29.978876889013627,
+        "surface_orthometric_m": 76.88760178303733,
+        "definition": "Local E/N origin at Y27 P0; vertical zero at the highest supplied Y27 surface point."
+      }
+    },
+    "linee": {
+      "Ovest": {
+        "lon_deg": 31.129868739325996,
+        "lat_deg": 29.978947991223617,
+        "hae_m": 92.362,
+        "pixel_riga_colonna": {
+          "0916": [
+            58970,
+            4983
+          ],
+          "1004": [
+            68740,
+            6713
+          ],
+          "X50": [
+            16581,
+            36114
+          ]
+        },
+        "pixel_mappa_J3_2": [
+          1350,
+          648
+        ],
+        "profondita_m": [
+          0.5,
+          5.0
+        ],
+        "semilarghezza_E_m": 5.0,
+        "nota": "Anomalia occidentale della composizione GPR"
+      },
+      "L": {
+        "lon_deg": 31.130202533297243,
+        "lat_deg": 29.978887822069115,
+        "hae_m": 91.36,
+        "pixel_riga_colonna": {
+          "0916": [
+            59363,
+            5049
+          ],
+          "1004": [
+            68141,
+            6769
+          ],
+          "X50": [
+            16394,
+            36127
+          ]
+        },
+        "pixel_mappa_J3_2": [
+          1859,
+          755
+        ],
+        "profondita_m": [
+          0.5,
+          2.0
+        ],
+        "semilarghezza_E_m": 5.0,
+        "nota": "Ramo orientale della struttura a L nella fig. 14b"
+      },
+      "GPR_fondo_1": {
+        "lon_deg": 31.130098964536714,
+        "lat_deg": 29.978874226288546,
+        "hae_m": 92.362,
+        "pixel_riga_colonna": {
+          "0916": [
+            59188,
+            5033
+          ],
+          "1004": [
+            68261,
+            6744
+          ],
+          "X50": [
+            16443,
+            36177
+          ]
+        },
+        "pixel_mappa_J3_2": [
+          1700,
+          773
+        ],
+        "profondita_m": [
+          0.5,
+          2.0
+        ],
+        "semilarghezza_E_m": 5.0,
+        "nota": "Zona blu interna al rilievo, a ovest della L"
+      },
+      "GPR_fondo_2": {
+        "lon_deg": 31.13030078330373,
+        "lat_deg": 29.978905713414353,
+        "hae_m": 91.36,
+        "pixel_riga_colonna": {
+          "0916": [
+            59538,
+            5061
+          ],
+          "1004": [
+            68038,
+            6790
+          ],
+          "X50": [
+            16341,
+            36072
+          ]
+        },
+        "pixel_mappa_J3_2": [
+          2010,
+          730
+        ],
+        "profondita_m": [
+          0.5,
+          2.0
+        ],
+        "semilarghezza_E_m": 5.0,
+        "nota": "Zona blu interna al rilievo, a est della L"
+      },
+      "GPR_fondo_3": {
+        "lon_deg": 31.13010246722156,
+        "lat_deg": 29.97871234674685,
+        "hae_m": 92.574,
+        "pixel_riga_colonna": {
+          "0916": [
+            58925,
+            5063
+          ],
+          "1004": [
+            67922,
+            6716
+          ],
+          "X50": [
+            16420,
+            36445
+          ]
+        },
+        "pixel_mappa_J3_2": [
+          1700,
+          1030
+        ],
+        "profondita_m": [
+          0.5,
+          5.0
+        ],
+        "semilarghezza_E_m": 5.0,
+        "nota": "Zona blu interna al rilievo, a sud della L"
+      }
+    }
+  },
+  "controlli_ambientali": {
+    "piana": {
+      "lon_deg": 31.134186925488848,
+      "lat_deg": 29.976377512222072,
+      "hae_m": 73.585,
+      "pixel_riga_colonna": {
+        "0916": [
+          61086,
+          6193
+        ],
+        "1004": [
+          57300,
+          7145
+        ],
+        "X50": [
+          13997,
+          39257
+        ]
+      },
+      "pixel_origine_Capella_1004": [
+        57300,
+        7145
+      ],
+      "nota": "Centro della linea piana del protocollo 23, adottabile anche nella cache ICEYE se riquadro e fianchi sono coperti."
+    },
+    "piana_sud": {
+      "lon_deg": 31.13406959334131,
+      "lat_deg": 29.97590856647479,
+      "hae_m": 70.147,
+      "pixel_riga_colonna": {
+        "0916": [
+          60136,
+          6269
+        ],
+        "1004": [
+          56500,
+          7053
+        ],
+        "X50": [
+          14037,
+          40067
+        ]
+      },
+      "pixel_origine_Capella_1004": [
+        56500,
+        7053
+      ],
+      "nota": "Settore sud della stessa linea piana, confronto interno al terreno di controllo."
+    },
+    "strada_e_mastabe": {
+      "lon_deg": 31.131336266198414,
+      "lat_deg": 29.978243271612154,
+      "hae_m": 87.113,
+      "pixel_riga_colonna": {
+        "0916": [
+          59969,
+          5360
+        ],
+        "1004": [
+          65200,
+          6885
+        ],
+        "X50": [
+          15713,
+          36902
+        ]
+      },
+      "pixel_origine_Capella_1004": [
+        65200,
+        6885
+      ],
+      "nota": "Centro del controllo misto del protocollo 23. Sono presenti mastabe, quindi confronto secondario per l’effetto della strada e dell’intensità."
+    }
+  }
+}

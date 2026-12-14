@@ -1,0 +1,17 @@
+{
+  "sealed_utc": "2026-09-23T13:17:29.989859+00:00",
+  "files_sha256": {
+    "/home/pietro/giza_sar_per_codex/13_biondistyle_camere_20260923/PROTOCOLLO.md": "4cdebf3a6c7d689904ef30be20f1675143f52eb26957aa1e169919aa7a2274e8",
+    "/home/pietro/giza_sar_per_codex/03_codice/cheope_calibrazione/biondistyle_20260923/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/pietro/giza_sar_per_codex/03_codice/cheope_calibrazione/biondistyle_20260923/chain.py": "a6f7af8aa1a39649f7204ebc1ed3b9fc67369cf9e673809176305648018534ee",
+    "/home/pietro/giza_sar_per_codex/03_codice/cheope_calibrazione/biondistyle_20260923/run.py": "940e5231e7b1e12ef209a35c67f39447bb10d5e07a5b945617becbeb0371ec4c",
+    "/home/pietro/giza_sar_per_codex/03_codice/cheope_calibrazione/biondistyle_20260923/scoring.py": "03404dcca9df68d38269f39e3a91f72c019f91a4ae340b9f410f08d9065027f1",
+    "/home/pietro/giza_sar_per_codex/03_codice/cheope_calibrazione/biondistyle_20260923/tests.py": "47e2211b37d93dee2b25cd4dc87888c19e20a86c59c8be100b90dfd5450bbec6",
+    "/home/pietro/giza_sar_per_codex/02_nostri_conti/cheope_calibrazione/geometria_v2/targets.json": "560570fcfad2e0ca12a244f79557ba167471a2ede31bf22f664fd125570d16e6",
+    "/home/pietro/giza_sar_per_codex/02_nostri_conti/cheope_calibrazione/holdout_geometria/targets.json": "4ad4b7264870d5773fab3cf935d6356728cfa74a091c0ee137c9acec4ad2b0f6",
+    "/home/pietro/giza_sar_per_codex/03_codice/cheope_calibrazione/capella_integrazione/calibration_config.json": "eb503a9ae21d27b20bf93e5c366e9bf45e662c7fbe4d0df7c53c9c0da31221b6",
+    "/home/pietro/sar/data/meta_1004.json": "a878a0c1a23f6a4148d6fe64c365c8e470487c53b24bfe6023685876568f3598",
+    "/home/pietro/sar/data/meta_0916.json": "1826640092384b7980e03f5fa30fe0d352517b7c655a0907f2e98ec7688d4a37"
+  },
+  "note": "Sigillato dopo i controlli sintetici e prima di aprire le immagini radar."
+}

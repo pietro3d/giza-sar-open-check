@@ -1,0 +1,114 @@
+{
+  "aree": [
+    {
+      "centro_UTM_relativo_m": [
+        -75,
+        -55
+      ],
+      "N_pixel": 50625,
+      "rho_zero": 0.973108302135702,
+      "rho_max": 0.9939339477239664,
+      "scarto_UTM_SLC_meno_GRD_m": [
+        -0.125,
+        -0.375
+      ]
+    },
+    {
+      "centro_UTM_relativo_m": [
+        -75,
+        0
+      ],
+      "N_pixel": 50625,
+      "rho_zero": 0.9659455789552361,
+      "rho_max": 0.9912764969296143,
+      "scarto_UTM_SLC_meno_GRD_m": [
+        -0.125,
+        -0.25
+      ]
+    },
+    {
+      "centro_UTM_relativo_m": [
+        -75,
+        55
+      ],
+      "N_pixel": 50625,
+      "rho_zero": 0.9544169730755143,
+      "rho_max": 0.9785485469717597,
+      "scarto_UTM_SLC_meno_GRD_m": [
+        -0.125,
+        -0.375
+      ]
+    }
+  ],
+  "mediana_SLC_meno_GRD_UTM_m": [
+    -0.125,
+    -0.375
+  ],
+  "GRD_meno_foto_48_UTM_m": [
+    -1.3,
+    11.65
+  ],
+  "proposta_SLC_meno_foto_UTM_m": [
+    -1.425,
+    11.275
+  ],
+  "proposta_lon_lat": [
+    31.136400337622856,
+    29.975662489889707
+  ],
+  "proposta_RC": [
+    12855.328473106367,
+    39866.49826655517
+  ],
+  "n_righe_mancanti_nel_riquadro_128": 9,
+  "scarto_locale_EN_m": [
+    -1.6080973361814177,
+    11.25045014316326
+  ],
+  "parallele_m": [
+    -120,
+    -80,
+    -40,
+    40,
+    80,
+    120
+  ],
+  "posizione_dal_contrasto_GRD_48_solo_diagnostica_RC": [
+    12835.806868109015,
+    39864.367597832315
+  ],
+  "centro_e_fianchi": {
+    "riquadri": 81,
+    "righe_incluse": [
+      12613,
+      13097
+    ],
+    "colonne_incluse": [
+      39726,
+      40006
+    ],
+    "tile_richieste": [
+      24,
+      25
+    ],
+    "tile_mancanti": [],
+    "MiB_payload_aggiuntivo": 0.0
+  },
+  "controlli_e_fianchi": {
+    "riquadri": 486,
+    "righe_incluse": [
+      12613,
+      13097
+    ],
+    "colonne_incluse": [
+      37898,
+      41834
+    ],
+    "tile_richieste": [
+      24,
+      25
+    ],
+    "tile_mancanti": [],
+    "MiB_payload_aggiuntivo": 0.0
+  }
+}

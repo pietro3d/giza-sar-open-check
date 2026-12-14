@@ -1,0 +1,5 @@
+Stessa catena di prova_campbell.py su 61 posizioni sopra il pozzo di Osiride (P105-P165), passo 0,0001, lettura dai vettori salvati.
+P 10 celle 480 max a P141 z 12.75 {"esito": 0, "somma_centrale": 1.6078293010632478, "ovest": 0.10039930621132953, "est": 0.0007966709963511676, "posizione": 36, "z_m": 12.75}
+  posizioni da P105 a P152, quote da 7.25 a 18.25
+P 5 celle 692 max a P141 z 12.75 {"esito": 0, "somma_centrale": 1.7661360419715493, "ovest": 0.2570424141440526, "est": 0.13000553724486963, "posizione": 36, "z_m": 12.75}
+  posizioni da P105 a P159, quote da 6.25 a 37.25

@@ -1,0 +1,23 @@
+{
+ "lavoro": "manu_rumore_intera",
+ "K": 295,
+ "linea": "manu",
+ "scarto_azimut_px": 0,
+ "tipo": "rumore",
+ "parte": "intera",
+ "centro_hz": 0,
+ "bin_per_maschera": 1772,
+ "riquadri": 487,
+ "striscia_range": [
+  13313,
+  14207
+ ],
+ "errore_DFT_relativo": 5.566748246022836e-12,
+ "errore_look_relativo": 6.307283236995671e-16,
+ "errore_moduli_massimo_relativo": 1.947660655747425e-16,
+ "qualita_mediana_centro": 0.9996213445705523,
+ "processi": 28,
+ "secondi": 62.23154538000381,
+ "rss_picco_kib": 4382204,
+ "fine_utc": "2026-12-03T18:15:25Z"
+}

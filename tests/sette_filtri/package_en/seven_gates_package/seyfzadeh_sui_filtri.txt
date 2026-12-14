@@ -1,0 +1,173 @@
+### 1795046400 id UgzFKVNG4kJFHRd0r4F4AaABAg.AdKjdWHoA2sAdLHaSNc5yq (7330 caratteri)
+Hello Dan, after the answers, I have questions for how you performed your tomogram computations. As to your questions:
+
+"1. Deramp. Before cutting the masks, do you deramp the spotlight data or shift the spectrum to zero Doppler (ICEYE X13 / X33, Capella)? Yes or no."
+
+It looks like ICEYE already deramped the data. Dramping and zero-Doppler conversion are separate pre-processing operations. We are not doing either, but it depends on the product you are working with. I also did an analysis to see if either X13 or X33 have a ramped or zero-ed Doppler spectrum. X33 is flat. X13 has a very slight trend, but the the slope is not sufficient to explain the distance-dependent Doppler rate and centroid sweep. So tentatively, my answer is not to both.
+
+"2. Complex or amplitude. Your v1.9 diagram shows "Parent SLC (complex)" and "unnormalized phase" cross-correlation. Do you cross-correlate the complex sub-aperture images, or their amplitudes?"
+
+We cross-correlate the complex images, phase preserved, in the Frequency Domain after FFT, in a two-step process, a 128x128 pixel context gross registration and the a 24x32 patch fine correlation. One issue I saw in your paper is that for the 1-Hz-K-banks your oversampling is at 100x, not 10000x in each azimuth and range. To give you a rough idea, the shifts we are registering are between 10 and 100 sub-pixels at this grid size...just a rough idea.
+
+"3. Arc-pixel sampling. We sample flanks at 42, 58, 74 and 90 px on both sides of the line, take the geometric median of each, average them, and subtract that from every raw vector before the run fit. What are your outer distance, number of pixels, sides of the line and statistic? Do you subtract before or after the run fit?"
+
+This has changed, Dan. On each flank of the experimental placements (tomograms), we choose 10 128x128 reference patches along a range column flanking the experimental placements at a distance of 42 azimuth rows, each reference patch with its own 24x32 refined patch to extract one range/azimuth regional nuisance correction vector. The 10 vectors from each flank are geometrically averaged and the two resulting average flank vectors are then arithmetically averaged. The resultant vector C(k) is the arc-correction applied to each and every raw displacement vector Y(k) at placement position P for each and every pixel. The resultant vectors are the q(k)-vectors at position P.  These vectors are still in range and azimuth pixel "currencies." Before you move on, you convert them to meters. This is extremely important. It took me an entire month of troubleshooting a tomogram artifact  to figure this out.
+
+"4. What makes a cell zero. In your Western Cemetery Y27–Y34 file (ICEYE X13, K 3208, W 1900, P 8), 92.5–97.3% of the cells on Y27–Y30 are exactly 0, and the largest value is 0.0027–0.0041. With your settings (b/a > 0.1, best adjusted R² over every run of 1,900 vectors, P 8), 3–40% of our cells are 0 with S open, and 98.5–100% with S at same start. Which gates set a cell to 0, and at what threshold each: b/a, a minimum adjusted R² (what value?), P, anything else?"
+
+Zero means the gate settings terminated the vector signal. All the low R2 values mean is that the DFT of the vector runs at a certain depth produce a weak match. A low R2 does not have anything to do with pulse reflection power back to satellite. Remember that the Steering Matrix is a set of depth solutions that may not be exhaustive. Also, a vector family may have a poor fit an one depth and a better fit at another depth. Finally, if a non-motion related vector run sneaks through the gates, it could give a poor signal. For example, if you relax W to fish for more signal, you will invite "unwanted guests." The Biondi Protocol in my hands with a several gates I had to invent, requires fine tuning and experience to get a feel for the right tuning to maximize meaningful signal. Again, this is my version of a protocol whose inner workings I had to reconstruct on my own without help.
+
+"5. S gate. Which S did you use for the Western Cemetery values, Osiris Scans 1, 2 and 3, and the Khufu X33 curtains and P40 traverse? (You said Khafre south was S open.)"
+
+The S gate is very restrictive. In the later experiments I tended to leave it open like the M-gate, when I realized I am cutting off potentially good candidate signals. But it may be useful when you have a noisy field. 
+
+"6. Depth formula. We convert each vector's frequency f to depth with Biondi's steering relation, depth = f × λ × R × sin θ / (2V), with slant range R, incidence θ and platform speed V taken from each scene (1.53–3.21 m per Hz on our passes). Is that your formula? If not, what is it, and which frequency is f?"
+
+I think you mean the time-variant, parallax-corrected wave number equation, right?  This is K(z) 4π/λ   x    1/T(k)-T(0)     x    Slant Range Perpendicular Base/Slant Range × sin θ x t
+
+I had to add the elapsed time term to cancel out seconds, since Biondi published this wave number as time-variant. Also, the Slant Range Perpendicular Base in my understanding is NOT the cumulative B-perp, but the marginal incremental B-perp from sub-aperture to sub-aperture. This, too, was a key insight that took me a long time to realize and correct.
+
+"7. λ on other scenes. Do you use λ = 0.0807481657 m unchanged on every scene and satellite, or recalibrate it per scene?"
+
+I used that value for λ based on the calibration experiment at Campbell's Tomb and the Roman shaft. From it, taking the Dobecki/Schoch's Mokattam sound limestone empirical value, I used 3124 m/s, not Biondi's 6000 m/s nor his λ of 0.24 m, you can reverse compute the "Frequency of Investigation" but it is inconsequential in my opinion, which may of course be a misjudgement on my part.
+
+"8. Calibration scene. Which scene did you calibrate λ on (Campbell's Tomb, checked on the Khufu temple shaft): X13, X33 or another?"
+
+X33
+
+
+"9. Calibration lines. What are the end points (lat, lon, WGS84 height) of your lines over Campbell's Tomb (16.3 m) and the temple shaft (14 m), and the K, W and P you used? On our six passes neither shaft comes out at its depth more often than in our scrambled and noise controls."
+
+a) Initial adjustment of Biondi's depth model to the known Campbell's Tomb shaft depth of 16.3 meter: I think we used a line between Geolocators 5 and 6 at  
+Geo 5 — western start	29.9758757007° N	31.1338866008° E
+Geo 6 — eastern end	29.9755555556° N	31.1369964214° E
+WGS84 ellipsoidal heights are 71.498 m and 48.028 m, respectively.
+
+We used, I think,  λ≈0.24 m, K=50, W=25, P=3, Track=10. The Track Gate, T, says that a vector window (25 in this case) of a specific mode M (number of ellipsoid cycles of the vector family) must be frame-shifted at least 9 times and each time still qualify at that mode. I believe we used accepted modes M=1-6 in those experiments because we only had 50 R/O pairs and a window size gate of W=26 and so we wanted to have at least 4 vectors per cycle, therefore M=6 means 6 cycles of 4 vectors each with minimum b/a 0.1
+
+b) The confirmation experiment on the Roman shaft on the east side of G1. We used Dash's NE and SE corners converted to the Giza Map by Dash from Petrie.
+
+"10. Could you post those two calibration tomograms?"
+
+Yes, back over at FB. I have to take a break before I get to the next set.
+
+### 1795046400 id UgzFKVNG4kJFHRd0r4F4AaABAg.AdKjdWHoA2sAdLNK3eiLf1 (5964 caratteri)
+ @coder-au  
+
+"The rest:"
+
+I had this one almost done, then everything was deleted....
+Sorry Dan have to take a break. I am going to try this again tomorrow, but this is taking too long. Let me do this another way. Let me read your paper and see where the issue may be and then I post suggestions. But I will try this one again tomorrow. So I will edit this reply with the answers as I go so I don't delete this again.
+
+"11. Mask width: you gave ≈1,773 Hz with K 3208. What is it exactly at K 295 and at K 3,360, and are the masks rectangular or tapered?"
+
+1,772.85 Hz, both. Rectangular
+
+"12. Osiris Scan 1 (K 295, W 175, P 8): an 88 Hz B-shift with an 11 Hz leap, as transcribed from your Khafre west post, or 1 Hz / 1 Hz like Scans 2–3? If 88 Hz, exactly 88.0 or 88.42 Hz?"
+
+88.57 Hz
+
+13. "Fixed reference history" (Scan 2 footnote): one fixed R mask against a moving O mask, the sliding R/O pairs, or the same reference flanks for every run?
+
+I don't understand
+
+"14. Western Cemetery: one flank arc per line (v1.9), or one for the whole area (after v1.9)?"
+
+One for the whole area. This changed after 1.9.
+
+"15. In the same Western Cemetery file, Y31, Y33 and Y34 are entirely zero, and Y32 has values at only 12 of its 28 positions. Is that what the gates left, or were values lost in the export?"
+
+In the Egyptian Book of Gates deadly snakes guard the gates. If you don't say the right pass phrase, you're dead....;)
+
+16. "0–50 m values retained exactly" (Scan 2): from the K 295 run (Scan 1) or the K 3,360 run? Read off the images, Scans 1 and 2 agree only weakly over 0–50 m.
+
+I don't understand
+
+"17. Osiris two-layer depth: we use λ 0.05704 m (1426 m/s ÷ 25 kHz) above 2.4 m and 0.12496 m (3124 m/s ÷ 25 kHz) below. Are those your values? Is the boundary 2.4 m or 2.5 m, and is it below the passage-floor datum or below the ground surface?"
+
+the two vel. model is best used in the Sphinx ditch. The velocities are based on Dobecki Schoch S4 line. The boundary in their experiment undulates around 2.5 meters. In the depth model we cut it at 2.4 meters.
+
+
+"18. Have you run any scan with the phase scrambled and the amplitude kept? Does the feature disappear?"
+
+This is not a clean experiment because if your delete phase info in the SLC image and then synthesize the sub-apertures you get a different pixel-to-pixel amplitude distribution than if you leave phase info intact as the protocol does. The problem arises during co-registration. Reference and Offset images could be aligned by ostensible amplitude identity when they should not. Then, you get a face displacement shift unrelated to true motion. So, failure to extinguish signal after phase scramble does not unequivocally tell you that signal is phase dependent.
+In any case, I would focus on the finish line and not the intermediates to get you there. Your primary goal is to confirm known voids with signal spatially at the right depth or by geometry. Once you are at the finish line, you can look back and see how can you wreck the signal.  
+
+
+
+"19. X33: is it the ICEYE Spotlight Dwell Fine of 27 Aug 2025 (24.763 s, 0.7 s used), as transcribed from your posts? What are its start and stop times (UTC), as you gave for X13?"
+
+27 August 2025
+20:26:54.327037
+20:27:19.089845
+
+"20. Look direction (ascending or descending, left or right) and incidence angle of X13 and X33 at Giza?"
+
+X13, X33
+
+Polarization	VV	VV
+Orbit direction	Ascending	Ascending
+Radar look side	Right	Right
+Heading, clockwise from north	349.792°	348.869°
+Scene-center incidence angle	34.975°	20.805°
+
+"21. Have you run v1.9 on any of the open Umbra or Capella passes above? Did Campbell's Tomb show at 16.3 m? Which Capella scene did your September posts (B-shift 88.42 Hz) use?"
+
+Yes, Capella C03
+Campbell's Tomb showed at about 3x of 16 using Filippo's 0.24 m for λ
+I adjusted the depth scale to match the known depth and test the model at the Roman Shaft where it gave a good match to 14 meters.
+The model was then used to identify the Osiris Shaft's three levels.
+
+"22. Is K for the P40 traverse 3,360, as in your X33 curtains?"
+
+Both P40 in the GG experiment was evaluated with both X13 and X33. In that experiment X13 was nearly blank and X33 gave a strong signal c/w with the position and course of the GG. The main difference is the look and incidence angle and that is a good negative control to exclude processing, random scatter,  and regional nuisance artifacts, but not all possible causes of fictitious signal. However, the shape and position of the X33 signal are compelling positive evidence that this is the GG. In fact,  if the incidence angle eliminates signal, this is a better test than phase scramble because you are effectively changing the look onto the wave front. This does not mean that X13 cannot detect high signal elsewhere. It depends on the angle of the signal origin to the surface, as in the main polarization of the wave relative to surface and relative to satellite. The perfect experiment would be to test two different data sets with similar angle and compare them to two other sets both at an angle distinct from the first set. If you get duplication in a theta-dependent fashion, signal or blank, it is good confirmation.
+
+In the Big Void experiment P60 was processed with X33 and matched with X13 as the control once I realized that X13 is good negative control at this location.
+
+
+"23. What do you read the traverse's bright band as (about 45 to 100 m along, 97 to 52 m deep)? Along the inward face normal it reaches the pavement at about 81 m, and we don't find a known chamber there."
+
+Show me on FB
+
+
+"24. What do "no central sector gate", "canonical central starts", "modes 1–10", "Track7" and "Track10" mean, and were any of them used for the ARF report scans?"
+
+That was yet another gate I devised to force windows to match to the central 3/5 of the K-bank in an expanded bank I made. Mode and Track, see above.
+
+
+"Thanks again for doing this in public."
+
+My pleasure, Dan
+
+### 1795305600 id UgzFKVNG4kJFHRd0r4F4AaABAg.AdKjdWHoA2sAdTzw3MW7c7 (3467 caratteri)
+Here are four more questions from Dan posted to my FB Belzoni's Chamber post (https://www.facebook.com/manu.seyfzadeh.2025/posts/pfbid0Vd713nF3cfqZGRDqdGE6FZW7KEwbxvPUWgL3FNyED3x4EJL7PYsAcoWhXCaH59Mal) with answers. The images to which we refer are in the comments to that post:
+
+"1. The adjusted R² formula. Your values look like mine minus about 0.0024, with anything below zero left black, at every b/a gate. I use R²adj = 1 − (1 − R²)(2W − 2)/(2W − 6): 2W observations (x and y), two means and four coefficients. With W = 2,500 that subtracts about 0.0008; yours behaves like about 0.0032. What n and how many parameters do you use, or is there another cut that zeroes a cell?
+2. Depth in the +30 kHz sector. There your depths come out about 3.5 % deeper than mine. In the −30 and 0 kHz sectors they match exactly. Do you recompute the depth scale (R, θ, V⊥ or the Doppler rate) for each sector, and with what values?
+3. Your X50 file. Mine is ICEYE_STQ4S3_20250602T202139Z_4806740_X50_SLEDP_SLC.tif from ICEYE's open-data catalogue (10,017,264,302 bytes; processor ICEYE_I_1.5.20, processed 11 Sep 2026; SHA-256 begins 4b714856). Is yours the same file, from the same processing?
+4. The flank correction on X50. I use your 10 patches per side, 42 rows from the line. The older perpendicular flanks match your X50 maps slightly better, on 8 of the 9 maps (ρ +0.02 on average). Which layout did you use on X50, and with what spacing and statistic?"
+
+
+Answers: 
+1. As to your statistical treatment of the ellipse fit, your degrees of freedom reduction (i.e. the R² "adjustment") at 2 and 6 suggests that you track ellipse centers coordinates as offsets from zero az./zero range. We set both to zero, hence our displacements are net-shifts from the ellipse model centers. The difference is that your vectors may include, each of them, those offset component vectors, while ours do not. A blank score, black cell, is one that didn't make the b/a axial ratio cut to an R²>0 or, if it did, the neighboring pixel did not since we are P=2. The M and T gates were wide open in this experiment.
+
+2.  I am not sure as to cause of the depth discrepancy in the +Doppler sector. My guess is it has to do with elapsed time versus incremental B-perp. Please check. Here is the wave formula we use for our depth model. So remember that time is cumulative across the entire Doppler band, +/near 0/-, but slant range perpendicular baseline, as per Biondi's graphic, is incremental not cumulative. 
+
+3. The X50 Sage downloaded is ICEYE_STQ4S3_20250602T202139Z_4806740_X50_SLEDP_SLC.tif, 10,017,264,302 bytes, processor ICEYE_I_1.5.20. The product metadata gives a creation timestamp of 2026-09-11 07:03:44 UTC. If the timestamp also matches, it's a perfect match.
+
+4. Each flank provides 10 samples for a total of 20. The statistic is geometric mean for each flank first (made up of the 10 vectors), then arithmetic mean of the two flank geometric means. That's your correction. In the minus 11 line and P40/60 we used the same flank design. This is a new feature we did not implement in v. 1.9. yet. The flanks were at +/- 5 meters from the minus 11 line. Each flank had 10 patches going up the wall, 8 meters apart. The complex image pixel coordinates were (34529, 13614) to (34723, 13277) and (34379, 13625) to (34573, 13288) as in azimuth column number and range row number. If you design this as +/- 42 range rows away the arc-flanks will be slightly off what I just quoted you.
+
+### 1794873600 id Ugwut_tpHdtaBL1PF-94AaABAg.AdEs9P0tDzdAdFz3Qa1F9w (8705 caratteri)
+Hello Robert, the question has partial merit even though it appears to lack some basic knowledge about what satellites can do apart from what Filippo Biondi's new angle on InSAR and TomoSAR can do. Before I try to explain this as intuitively as possible, I want to preface this by saying that theoretical fencing on the rationale of the Biondi Protocol is increasingly becoming a mute exercise since what really matters is what the method does in real life situations which is what we are doing. We are doing actual experiments. I hope you see why I am past arguing with people about the theoretical merits of the Biondi Protocol. People are sending me flawed-assumption based theoretical exposes, largely AI-composted, why they think this can't work when we are already performing experiments that show it does and there satellite-experts who are taking a look at this independently of all the work Biondi has already done. Trevor showed some of these. Also, I have now read several AI evaluations of the Biondi Protocol and they are laced both with biases collected from the internet and false assumptions. In order for AI to help with this, it has to be extensively trained with cumulative context building and multiple episodes of corrected errors made. AI agents that come at this cold fail miserably from what I have seen, for example Claude Opus. The main problem is that AI is configured to expedite answers and so it will skim text and formulas to give you fast answers. AI cheats. I hope the recent news about Open AI's rogue agents hacking Hugging Face has proven this point to all AI users by now. You have to call it out and train it not to take short-cuts. It also means you need higher level agents to perform the C/C++ computations via Python that would take you months to do. 
+
+With that said, a few words about typical SAR satellite resolution, then adding to what Trevor already wrote. 
+
+1) Range resolution depends on bandwidth. For example, the X33 ICEYE data set I use has 600 Megabytes bandwidth. Native resolution therefore is 299,792,458  m/s divided by 600,000,000 Hz = 0.5 meter. Azimuth resolution in spot light mode depends on the carrier wavelength, typically 3.1 cm, and twice the antenna angle in radians swept due to the spotlight fixed on target stare. In the high resolution, extended stare data we are using this angle amounts to about 0.1 radians. Native azimuth resolution is therefore circa 3.1 cm/2x 0.1 = 15.5 cm. By the way, satellites overcome distance with CHIRPing the pulses to achieve these sort of natives.
+2) Satellites, due to their rapid-fire pulsing (slow time), are excellent at tracking phase, fractions of wave cycles. The resolution of this is driven by  λ/4π x 1/√(2 SNR) with SNR as a unit-less dB ratio. The point about ground-truthing the BP is obviously also something that independent verification efforts will incorporate but this should not be construed to think that ground-based observations are in all aspects better than satellite observations. Try spatially sampling a 5 square kilometer scene 10000 times a second on the ground at 15x50 cm density for a total of 250,000 times to produce 15,000,000 resolution bins. The satellite does that at the speed of light in fast time taking about 25 seconds.
+3) The Biondi Protocol is a significant advance on the older InSAR technique where multiple fly-overs are needed to measure serial image signal interference. As Trevor already mentioned, the method is based on partitioning the Range-Doppler 2-D Frequency domain along the Doppler band into a series of lower azimuth resolution "looks", each composed of a pair of ever so slightly offset 1/2 Doppler band masks, rigidly shifted to generate a stack of these pairs. A stack that ranges in the 100s t0 1000s, all from the same single flyover SAR data acquisition. As Trevor points out, this synthesis is performed near the zero-Doppler centroid where the motion effect of the platform is near 0 and ground motion Doppler shifts become a greater ratio relative to satellite motion....your SNR question addressed in part, more below.
+4) A common and trivial misunderstanding of the method is to confuse amplitude with velocities. Biondi showed figures in which the range and azimuth orientated vibration signature of a pixel on the pyramid had amplitudes ranging from 1/10 to 1 micrometer.  But SAR emitting satellites detect velocity with pulsed Doppler measurements, which, in case of oscillating surface movements, are proportional to both amplitude and frequency. This insight helps better to define the lower limits of detection of the method. If a vibration maxes at 1 micrometer amplitude, in this example, and oscillates at 100 Hz, then the velocity at Vmax particle velocity at surface is approx. 0.628 mm/s. This causes a Doppler phase effect that disturbs the otherwise coherent Doppler trace due to satellite only motion and a motion-less surface.
+5) The Biondi Protocol measures pixel motion at the sub-pixel level, and we are talking here a fine sub-pixel grid of 1/10000 of a pixel in each range and azimuth, 100,000,000 total sub-pixels for each image pixel under investigation by the sub-aperture bank. You co-register the two slightly different copies of each sub-aperture pair and then look for tiny displacement shifts at this grid resolution. No one sub-aperture can generate a meaningful result like this, but 1000s of serial displacement vectors can, if they pass further screenings.
+6) Biondi, in his mathematical treatment of the method, cites Nicolas Tuffilaro's non-linear coupled string oscillation equations to model what he is detecting as phase-modulated standing waves between voids and surface. At the surface, the pixel motion has range and azimuth velocity and acceleration components that under linear assumptions in most cases simplify to a harmonic oscillation, both forced and damped, with two degrees of freedom whose instantaneous vectors live inside of the pixel displacement shifts I mention in 5). These represent the semi-major a and semi-minor b axes of the displacement. In other words, the specific type of motion sought is elliptical, a phase-modulated p-wave that carries void resonance from void to surface.  The goal is to purify these motion-triggered ellipsoid shifts from nuisance and scatter than contaminates the signal....here again I address the point of the person X in whose stead you act as proxy here, the SNR. There are several procedures I myself devised in my rendition of the the BP to do that: a) nuisance correction using a sample of pixels flanking the region of interest. b) a minimum window of contiguous displacement vectors that must obey a minimum semimajor/semiminor axis ratio of 0.1., and, besides several others, adjacent pixel context support.
+
+So, to sum up the main points:
+The BP, on theoretical grounds, is after sub-pixel shifts that it measures by comparing a series of two-copy 1/2 Doppler band slightly offset partitions that must be co-registered at high resolution, much much higher than the native resolution of the satellite. These shifts, when they appear, represent Biondi's version of InSAR, an interference pattern due to Doppler phase aberration between these two copies. Not all shift are due to motion but all motion will cause these shifts. The goal of the protocol is to purify that component of pixel shifts attributable to structured ellipsoid excursions over long stretches of such shift, quantified as vectors. Only after this purification process, are candidates admitted for depth focus, an adaptation of a long-published method for above-ground height estimation Biondi has developed for under-ground depth reconstruction. The rationale behind the depth focus is a complex inner product between stacks of purified, qualifying displacement vector families and a matrix of steering vectors against which they are compared....this is basically a discrete Fourier Transform to unwrap phase, meaning to identify that depth whose steering vector is the best match for the displacement vector family. This is done for each pixel at each depth and that is how you arrive at the depth-focused tomograms we are showing in the video and elsewhere. Depth is not directly measured by the satellite. Depth is computed from surface measurements exactly like height is computed by SAR-operators world-wide. There are a few nuances that differ but this break the format of what I want to do here. This post is not just for you. It is for anyone with similar questions about theory. My disclaimer here is that I am not a SAR satellite expert but I know experts who are in the midst of working on this and Trevor's video helped to launch those efforts.

@@ -1,0 +1,128 @@
+{
+ "zona": [
+  109,
+  136
+ ],
+ "larghezza": 28,
+ "serie": {
+  "manu_reale_seconda": {
+   "partenze": 11,
+   "nella_zona": 11,
+   "quali": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133
+   ]
+  },
+  "manu_reale_intera": {
+   "partenze": 12,
+   "nella_zona": 1,
+   "quali": [
+    128
+   ]
+  },
+  "manu_reale_prima": {
+   "partenze": 13,
+   "nella_zona": 0,
+   "quali": []
+  },
+  "c1_reale_intera": {
+   "partenze": 9,
+   "nella_zona": 9,
+   "quali": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    136
+   ]
+  },
+  "c2_reale_intera": {
+   "partenze": 5,
+   "nella_zona": 5,
+   "quali": [
+    132,
+    133,
+    134,
+    135,
+    136
+   ]
+  },
+  "manu_rumore_intera": {
+   "partenze": 11,
+   "nella_zona": 0,
+   "quali": []
+  },
+  "c1_reale_seconda": {
+   "partenze": 20,
+   "nella_zona": 16,
+   "quali": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130
+   ]
+  },
+  "c2_reale_seconda": {
+   "partenze": 9,
+   "nella_zona": 3,
+   "quali": [
+    115,
+    116,
+    117
+   ]
+  },
+  "manu_rumore_seconda": {
+   "partenze": 8,
+   "nella_zona": 0,
+   "quali": []
+  }
+ },
+ "serie_sui_dati_veri_con_un_tratto_nella_zona": [
+  6,
+  7
+ ],
+ "serie_di_rumore_con_un_tratto_nella_zona": [
+  0,
+  2
+ ],
+ "controlli_veri": {
+  "partenze_con_J_almeno_1": 43,
+  "nella_zona": 33,
+  "partenze_nella_zona": 112,
+  "partenze_fuori": 436,
+  "fuori": 10
+ },
+ "scorrimento_della_zona": {
+  "zone": 110,
+  "uguali_o_meglio": 1,
+  "massimo": 33,
+  "dove_il_massimo": [
+   109
+  ]
+ }
+}

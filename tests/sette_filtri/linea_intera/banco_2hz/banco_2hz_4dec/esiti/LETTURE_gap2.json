@@ -1,0 +1,1002 @@
+{
+ "gap_hz": 2,
+ "finestra": 1990,
+ "somma": {
+  "manu_reale_intera": {
+   "azimut": {
+    "pearson_con_la_somma": {
+     "mediana": 0.6887387431306474,
+     "min": 0.6463128006765722,
+     "max": 0.7852835549317327
+    },
+    "pearson_con_la_sola_coppia_i": {
+     "mediana": 0.5351899827035687
+    },
+    "rapporto_rms_y2_su_y1": 2.168739685963955,
+    "rms_residuo_su_rms_y2": 0.7114315019446303
+   },
+   "range": {
+    "pearson_con_la_somma": {
+     "mediana": 0.9997338292996948,
+     "min": 0.9991655294922849,
+     "max": 0.9998229211275631
+    },
+    "pearson_con_la_sola_coppia_i": {
+     "mediana": 0.8178449080854676
+    },
+    "rapporto_rms_y2_su_y1": 1.6386700311928042,
+    "rms_residuo_su_rms_y2": 0.0276414355826259
+   }
+  },
+  "c1_reale_intera": {
+   "azimut": {
+    "pearson_con_la_somma": {
+     "mediana": 0.7152512902793409,
+     "min": 0.6340443131357771,
+     "max": 0.7736451874789798
+    },
+    "pearson_con_la_sola_coppia_i": {
+     "mediana": 0.5604311071451137
+    },
+    "rapporto_rms_y2_su_y1": 2.1083089136602804,
+    "rms_residuo_su_rms_y2": 0.6992139233636804
+   },
+   "range": {
+    "pearson_con_la_somma": {
+     "mediana": 0.9997240422528926,
+     "min": 0.9994985896876538,
+     "max": 0.9997980995626006
+    },
+    "pearson_con_la_sola_coppia_i": {
+     "mediana": 0.8248051552513831
+    },
+    "rapporto_rms_y2_su_y1": 1.658935205378821,
+    "rms_residuo_su_rms_y2": 0.02501436039708066
+   }
+  },
+  "manu_reale_seconda": {
+   "azimut": {
+    "pearson_con_la_somma": {
+     "mediana": 0.6719893180118154,
+     "min": 0.5776904456067546,
+     "max": 0.7931568540768753
+    },
+    "pearson_con_la_sola_coppia_i": {
+     "mediana": 0.5205653131672038
+    },
+    "rapporto_rms_y2_su_y1": 2.4558662730207463,
+    "rms_residuo_su_rms_y2": 0.7314384714017805
+   },
+   "range": {
+    "pearson_con_la_somma": {
+     "mediana": 0.9997092254389669,
+     "min": 0.9988759789535775,
+     "max": 0.9998098858168842
+    },
+    "pearson_con_la_sola_coppia_i": {
+     "mediana": 0.8147092405995755
+    },
+    "rapporto_rms_y2_su_y1": 1.639765185828206,
+    "rms_residuo_su_rms_y2": 0.03143966451607281
+   }
+  },
+  "manu_reale_prima": {
+   "azimut": {
+    "pearson_con_la_somma": {
+     "mediana": 0.6428745147873443,
+     "min": 0.5802669958070799,
+     "max": 0.8417964517287804
+    },
+    "pearson_con_la_sola_coppia_i": {
+     "mediana": 0.506984355617344
+    },
+    "rapporto_rms_y2_su_y1": 2.5221374007413533,
+    "rms_residuo_su_rms_y2": 0.7456189322827074
+   },
+   "range": {
+    "pearson_con_la_somma": {
+     "mediana": 0.9997350636596515,
+     "min": 0.9982159544666555,
+     "max": 0.9998057290728126
+    },
+    "pearson_con_la_sola_coppia_i": {
+     "mediana": 0.8207546939928176
+    },
+    "rapporto_rms_y2_su_y1": 1.6601972585270994,
+    "rms_residuo_su_rms_y2": 0.028737475914709414
+   }
+  }
+ },
+ "mappe": {
+  "manu_reale_intera|F1": {
+   "rho_0_100": 0.8844881530466793,
+   "rho_8_100": 0.8866343432514248,
+   "rho_0_150": 0.8887570801907798,
+   "rho_normalizzate_0_100": 0.87391286472734,
+   "media_nuova": 0.0021075662894946656,
+   "media_3dic": 0.001308377691259675,
+   "mediana_rapporto_nuova_su_3dic": 1.5830495653415384
+  },
+  "manu_reale_intera|F3": {
+   "rho_0_100": 0.9739608677677245,
+   "rho_8_100": 0.9741596297380134,
+   "rho_0_150": 0.9712714721970118,
+   "rho_normalizzate_0_100": 0.9672860431112963,
+   "media_nuova": 0.0025050526160724307,
+   "media_3dic": 0.0015041144035335776,
+   "mediana_rapporto_nuova_su_3dic": 1.7125461706541798
+  },
+  "c1_reale_intera|F1": {
+   "rho_0_100": 0.8902236077955353,
+   "rho_8_100": 0.8888368841520997,
+   "rho_0_150": 0.8998168564106281,
+   "rho_normalizzate_0_100": 0.8755373820193324,
+   "media_nuova": 0.0013067525238186196,
+   "media_3dic": 0.0008166703258332425,
+   "mediana_rapporto_nuova_su_3dic": 1.552944120202938
+  },
+  "c1_reale_intera|F3": {
+   "rho_0_100": 0.9587065136765904,
+   "rho_8_100": 0.959655038265789,
+   "rho_0_150": 0.9679478255690132,
+   "rho_normalizzate_0_100": 0.9471914719576828,
+   "media_nuova": 0.0015001662687448957,
+   "media_3dic": 0.0008466294586289319,
+   "mediana_rapporto_nuova_su_3dic": 1.798646594573676
+  },
+  "manu_reale_seconda|F1": {
+   "rho_0_100": 0.9092671768612917,
+   "rho_8_100": 0.9152340699441197,
+   "rho_0_150": 0.9150923842727364,
+   "rho_normalizzate_0_100": 0.8951544311452257,
+   "media_nuova": 0.001962621220771622,
+   "media_3dic": 0.0011844511653492783,
+   "mediana_rapporto_nuova_su_3dic": 1.648871830037037
+  },
+  "manu_reale_seconda|F3": {
+   "rho_0_100": 0.9722015771673155,
+   "rho_8_100": 0.9759219434618355,
+   "rho_0_150": 0.9745089532764419,
+   "rho_normalizzate_0_100": 0.9649292878458965,
+   "media_nuova": 0.0022199254310773828,
+   "media_3dic": 0.0013498150159842986,
+   "mediana_rapporto_nuova_su_3dic": 1.6935354388360964
+  },
+  "manu_reale_prima|F1": {
+   "rho_0_100": 0.9287974061446396,
+   "rho_8_100": 0.9303884080105609,
+   "rho_0_150": 0.9303238995245133,
+   "rho_normalizzate_0_100": 0.9226290243366567,
+   "media_nuova": 0.0021514957073617154,
+   "media_3dic": 0.001419791988240711,
+   "mediana_rapporto_nuova_su_3dic": 1.5110993013264604
+  },
+  "manu_reale_prima|F3": {
+   "rho_0_100": 0.9723834241221053,
+   "rho_8_100": 0.9732038756966119,
+   "rho_0_150": 0.9729833955157466,
+   "rho_normalizzate_0_100": 0.966299431868074,
+   "media_nuova": 0.002327175830113298,
+   "media_3dic": 0.0014557678365367647,
+   "mediana_rapporto_nuova_su_3dic": 1.6179811652886098
+  }
+ },
+ "figura07": {
+  "nuova|F1": {
+   "rho": 0.5897392723908245,
+   "uguali_o_meglio": 0,
+   "su": 133,
+   "nullo_medio": -0.00790501247281902,
+   "nullo_max": 0.11764883187727704
+  },
+  "3dic|F1": {
+   "rho": 0.6035430962482199,
+   "uguali_o_meglio": 0,
+   "su": 133,
+   "nullo_medio": -0.008798845434923472,
+   "nullo_max": 0.12558874228600939
+  },
+  "nuova|F3": {
+   "rho": 0.36492776749672645,
+   "uguali_o_meglio": 0,
+   "su": 133,
+   "nullo_medio": -0.0017287893580268234,
+   "nullo_max": 0.15459955830914238
+  },
+  "3dic|F3": {
+   "rho": 0.3686523000422876,
+   "uguali_o_meglio": 0,
+   "su": 133,
+   "nullo_medio": -0.0011755269333306529,
+   "nullo_max": 0.1544536569555061
+  }
+ },
+ "sagoma": {
+  "manu_reale_intera|F1": {
+   "nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "42/136",
+     "quota": "63/230",
+     "quota_libera": "216/230",
+     "due_d": "9494/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "42/136",
+     "quota": "112/230",
+     "quota_libera": "193/230",
+     "due_d": "14101/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "42/136",
+     "quota": "78/230",
+     "quota_libera": "230/230",
+     "due_d": "11011/32655"
+    }
+   },
+   "3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "5/136",
+     "quota": "57/230",
+     "quota_libera": "221/230",
+     "due_d": "3648/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "5/136",
+     "quota": "41/230",
+     "quota_libera": "196/230",
+     "due_d": "2876/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "5/136",
+     "quota": "49/230",
+     "quota_libera": "213/230",
+     "due_d": "3230/32655"
+    }
+   }
+  },
+  "manu_reale_intera|F3": {
+   "nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "45/136",
+     "quota": "9/230",
+     "quota_libera": "221/230",
+     "due_d": "4496/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "45/136",
+     "quota": "46/230",
+     "quota_libera": "184/230",
+     "due_d": "13052/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "45/136",
+     "quota": "16/230",
+     "quota_libera": "171/230",
+     "due_d": "5862/32655"
+    }
+   },
+   "3dic": {
+    "A": {
+     "riconosciuta": true,
+     "posizione": "35/136",
+     "quota": "4/230",
+     "quota_libera": "180/230",
+     "due_d": "3837/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "35/136",
+     "quota": "38/230",
+     "quota_libera": "194/230",
+     "due_d": "9377/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "35/136",
+     "quota": "13/230",
+     "quota_libera": "141/230",
+     "due_d": "4670/32655"
+    }
+   }
+  },
+  "c1_reale_intera|F1": {
+   "nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "33/136",
+     "quota": "79/230",
+     "quota_libera": "226/230",
+     "due_d": "8874/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "33/136",
+     "quota": "98/230",
+     "quota_libera": "142/230",
+     "due_d": "10459/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "33/136",
+     "quota": "109/230",
+     "quota_libera": "159/230",
+     "due_d": "12160/32655"
+    }
+   },
+   "3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "33/136",
+     "quota": "95/230",
+     "quota_libera": "176/230",
+     "due_d": "8905/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "33/136",
+     "quota": "137/230",
+     "quota_libera": "152/230",
+     "due_d": "13512/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "33/136",
+     "quota": "100/230",
+     "quota_libera": "47/230",
+     "due_d": "9430/32655"
+    }
+   }
+  },
+  "c1_reale_intera|F3": {
+   "nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "41/136",
+     "quota": "81/230",
+     "quota_libera": "123/230",
+     "due_d": "7567/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "41/136",
+     "quota": "107/230",
+     "quota_libera": "65/230",
+     "due_d": "11006/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "41/136",
+     "quota": "72/230",
+     "quota_libera": "102/230",
+     "due_d": "6763/32655"
+    }
+   },
+   "3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "38/136",
+     "quota": "99/230",
+     "quota_libera": "144/230",
+     "due_d": "8043/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "38/136",
+     "quota": "117/230",
+     "quota_libera": "86/230",
+     "due_d": "10355/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "38/136",
+     "quota": "85/230",
+     "quota_libera": "98/230",
+     "due_d": "6695/32655"
+    }
+   }
+  },
+  "manu_reale_seconda|F1": {
+   "nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "70/136",
+     "quota": "16/230",
+     "quota_libera": "230/230",
+     "due_d": "12535/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "70/136",
+     "quota": "107/230",
+     "quota_libera": "190/230",
+     "due_d": "23308/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "70/136",
+     "quota": "52/230",
+     "quota_libera": "229/230",
+     "due_d": "19488/32655"
+    }
+   },
+   "3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "55/136",
+     "quota": "28/230",
+     "quota_libera": "219/230",
+     "due_d": "10042/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "55/136",
+     "quota": "130/230",
+     "quota_libera": "131/230",
+     "due_d": "21435/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "55/136",
+     "quota": "79/230",
+     "quota_libera": "225/230",
+     "due_d": "17875/32655"
+    }
+   }
+  },
+  "manu_reale_seconda|F3": {
+   "nuova": {
+    "A": {
+     "riconosciuta": true,
+     "posizione": "12/136",
+     "quota": "0/230",
+     "quota_libera": "206/230",
+     "due_d": "2916/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "12/136",
+     "quota": "46/230",
+     "quota_libera": "202/230",
+     "due_d": "10361/32885"
+    },
+    "C": {
+     "riconosciuta": true,
+     "posizione": "12/136",
+     "quota": "3/230",
+     "quota_libera": "225/230",
+     "due_d": "4059/32655"
+    }
+   },
+   "3dic": {
+    "A": {
+     "riconosciuta": true,
+     "posizione": "8/136",
+     "quota": "0/230",
+     "quota_libera": "191/230",
+     "due_d": "2003/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "8/136",
+     "quota": "26/230",
+     "quota_libera": "200/230",
+     "due_d": "7035/32885"
+    },
+    "C": {
+     "riconosciuta": true,
+     "posizione": "8/136",
+     "quota": "1/230",
+     "quota_libera": "210/230",
+     "due_d": "2965/32655"
+    }
+   }
+  },
+  "manu_reale_prima|F1": {
+   "nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "26/136",
+     "quota": "82/230",
+     "quota_libera": "79/230",
+     "due_d": "5888/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "26/136",
+     "quota": "36/230",
+     "quota_libera": "180/230",
+     "due_d": "1804/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "26/136",
+     "quota": "39/230",
+     "quota_libera": "112/230",
+     "due_d": "2502/32655"
+    }
+   },
+   "3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "21/136",
+     "quota": "95/230",
+     "quota_libera": "99/230",
+     "due_d": "4627/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "21/136",
+     "quota": "27/230",
+     "quota_libera": "155/230",
+     "due_d": "1261/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "21/136",
+     "quota": "39/230",
+     "quota_libera": "128/230",
+     "due_d": "1870/32655"
+    }
+   }
+  },
+  "manu_reale_prima|F3": {
+   "nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "71/136",
+     "quota": "152/230",
+     "quota_libera": "196/230",
+     "due_d": "19668/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "71/136",
+     "quota": "103/230",
+     "quota_libera": "175/230",
+     "due_d": "10139/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "71/136",
+     "quota": "103/230",
+     "quota_libera": "200/230",
+     "due_d": "12591/32655"
+    }
+   },
+   "3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "74/136",
+     "quota": "145/230",
+     "quota_libera": "192/230",
+     "due_d": "18600/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "74/136",
+     "quota": "106/230",
+     "quota_libera": "197/230",
+     "due_d": "10321/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "74/136",
+     "quota": "103/230",
+     "quota_libera": "209/230",
+     "due_d": "12304/32655"
+    }
+   }
+  }
+ },
+ "dopo_il_sigillo_solo_range": {
+  "manu_reale_intera|F1": {
+   "rho_0_100": 0.9570031351235185,
+   "rho_8_100": 0.9609320884253182,
+   "sagoma_nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "3/136",
+     "quota": "75/230",
+     "quota_libera": "230/230",
+     "due_d": "4861/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "3/136",
+     "quota": "66/230",
+     "quota_libera": "208/230",
+     "due_d": "4707/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "3/136",
+     "quota": "79/230",
+     "quota_libera": "230/230",
+     "due_d": "5647/32655"
+    }
+   },
+   "sagoma_3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "3/136",
+     "quota": "81/230",
+     "quota_libera": "230/230",
+     "due_d": "6167/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "3/136",
+     "quota": "57/230",
+     "quota_libera": "208/230",
+     "due_d": "3635/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "3/136",
+     "quota": "82/230",
+     "quota_libera": "226/230",
+     "due_d": "6410/32655"
+    }
+   }
+  },
+  "manu_reale_intera|F3": {
+   "rho_0_100": 0.9863632233935978,
+   "rho_8_100": 0.9870601638589743,
+   "sagoma_nuova": {
+    "A": {
+     "riconosciuta": true,
+     "posizione": "40/136",
+     "quota": "4/230",
+     "quota_libera": "218/230",
+     "due_d": "4146/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "40/136",
+     "quota": "44/230",
+     "quota_libera": "205/230",
+     "due_d": "11321/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "40/136",
+     "quota": "15/230",
+     "quota_libera": "173/230",
+     "due_d": "5287/32655"
+    }
+   },
+   "sagoma_3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "37/136",
+     "quota": "7/230",
+     "quota_libera": "180/230",
+     "due_d": "4431/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "37/136",
+     "quota": "40/230",
+     "quota_libera": "214/230",
+     "due_d": "10725/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "37/136",
+     "quota": "16/230",
+     "quota_libera": "153/230",
+     "due_d": "5453/32655"
+    }
+   }
+  },
+  "c1_reale_intera|F1": {
+   "rho_0_100": 0.9549640596235883,
+   "rho_8_100": 0.956027083312472,
+   "sagoma_nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "56/136",
+     "quota": "123/230",
+     "quota_libera": "145/230",
+     "due_d": "14828/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "56/136",
+     "quota": "179/230",
+     "quota_libera": "177/230",
+     "due_d": "18471/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "56/136",
+     "quota": "150/230",
+     "quota_libera": "31/230",
+     "due_d": "17461/32655"
+    }
+   },
+   "sagoma_3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "45/136",
+     "quota": "112/230",
+     "quota_libera": "160/230",
+     "due_d": "11608/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "45/136",
+     "quota": "183/230",
+     "quota_libera": "138/230",
+     "due_d": "18306/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "45/136",
+     "quota": "141/230",
+     "quota_libera": "42/230",
+     "due_d": "14775/32655"
+    }
+   }
+  },
+  "c1_reale_intera|F3": {
+   "rho_0_100": 0.9754263177744645,
+   "rho_8_100": 0.9759674848175196,
+   "sagoma_nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "47/136",
+     "quota": "96/230",
+     "quota_libera": "108/230",
+     "due_d": "9572/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "47/136",
+     "quota": "112/230",
+     "quota_libera": "66/230",
+     "due_d": "11734/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "47/136",
+     "quota": "88/230",
+     "quota_libera": "102/230",
+     "due_d": "8737/32655"
+    }
+   },
+   "sagoma_3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "43/136",
+     "quota": "98/230",
+     "quota_libera": "121/230",
+     "due_d": "8633/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "43/136",
+     "quota": "111/230",
+     "quota_libera": "81/230",
+     "due_d": "11072/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "43/136",
+     "quota": "86/230",
+     "quota_libera": "74/230",
+     "due_d": "7722/32655"
+    }
+   }
+  },
+  "manu_reale_seconda|F1": {
+   "rho_0_100": 0.9427120354100382,
+   "rho_8_100": 0.9466085751504274,
+   "sagoma_nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "53/136",
+     "quota": "13/230",
+     "quota_libera": "225/230",
+     "due_d": "6795/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "53/136",
+     "quota": "114/230",
+     "quota_libera": "156/230",
+     "due_d": "20270/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "53/136",
+     "quota": "58/230",
+     "quota_libera": "228/230",
+     "due_d": "15237/32655"
+    }
+   },
+   "sagoma_3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "57/136",
+     "quota": "25/230",
+     "quota_libera": "221/230",
+     "due_d": "8472/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "57/136",
+     "quota": "122/230",
+     "quota_libera": "120/230",
+     "due_d": "21081/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "57/136",
+     "quota": "76/230",
+     "quota_libera": "225/230",
+     "due_d": "17349/32655"
+    }
+   }
+  },
+  "manu_reale_seconda|F3": {
+   "rho_0_100": 0.9794116494345532,
+   "rho_8_100": 0.983305437151778,
+   "sagoma_nuova": {
+    "A": {
+     "riconosciuta": true,
+     "posizione": "8/136",
+     "quota": "0/230",
+     "quota_libera": "188/230",
+     "due_d": "1794/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "8/136",
+     "quota": "40/230",
+     "quota_libera": "199/230",
+     "due_d": "8467/32885"
+    },
+    "C": {
+     "riconosciuta": true,
+     "posizione": "8/136",
+     "quota": "1/230",
+     "quota_libera": "217/230",
+     "due_d": "3041/32655"
+    }
+   },
+   "sagoma_3dic": {
+    "A": {
+     "riconosciuta": true,
+     "posizione": "8/136",
+     "quota": "0/230",
+     "quota_libera": "184/230",
+     "due_d": "1836/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "8/136",
+     "quota": "27/230",
+     "quota_libera": "202/230",
+     "due_d": "6799/32885"
+    },
+    "C": {
+     "riconosciuta": true,
+     "posizione": "8/136",
+     "quota": "1/230",
+     "quota_libera": "212/230",
+     "due_d": "2780/32655"
+    }
+   }
+  },
+  "manu_reale_prima|F1": {
+   "rho_0_100": 0.9681824296053068,
+   "rho_8_100": 0.9682447163460317,
+   "sagoma_nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "29/136",
+     "quota": "77/230",
+     "quota_libera": "103/230",
+     "due_d": "5628/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "29/136",
+     "quota": "37/230",
+     "quota_libera": "193/230",
+     "due_d": "1942/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "29/136",
+     "quota": "28/230",
+     "quota_libera": "146/230",
+     "due_d": "2115/32655"
+    }
+   },
+   "sagoma_3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "27/136",
+     "quota": "91/230",
+     "quota_libera": "111/230",
+     "due_d": "5517/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "27/136",
+     "quota": "31/230",
+     "quota_libera": "175/230",
+     "due_d": "1684/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "27/136",
+     "quota": "33/230",
+     "quota_libera": "147/230",
+     "due_d": "2049/32655"
+    }
+   }
+  },
+  "manu_reale_prima|F3": {
+   "rho_0_100": 0.9828507699159746,
+   "rho_8_100": 0.9838118923586795,
+   "sagoma_nuova": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "78/136",
+     "quota": "151/230",
+     "quota_libera": "173/230",
+     "due_d": "20623/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "78/136",
+     "quota": "106/230",
+     "quota_libera": "155/230",
+     "due_d": "11812/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "78/136",
+     "quota": "104/230",
+     "quota_libera": "171/230",
+     "due_d": "13404/32655"
+    }
+   },
+   "sagoma_3dic": {
+    "A": {
+     "riconosciuta": false,
+     "posizione": "76/136",
+     "quota": "145/230",
+     "quota_libera": "175/230",
+     "due_d": "19428/32885"
+    },
+    "B": {
+     "riconosciuta": false,
+     "posizione": "76/136",
+     "quota": "107/230",
+     "quota_libera": "165/230",
+     "due_d": "11452/32885"
+    },
+    "C": {
+     "riconosciuta": false,
+     "posizione": "76/136",
+     "quota": "104/230",
+     "quota_libera": "159/230",
+     "due_d": "13249/32655"
+    }
+   }
+  }
+ }
+}

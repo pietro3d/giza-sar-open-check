@@ -1,0 +1,32 @@
+L849 0.3_1_10 manu diminuzioni 0 su 5 pendenza 0.9578
+massa [  0.       4.9494  16.8728  33.3726  50.9148 100.8348] ge [120, 10, 0, 0, 0, 0]
+L849 0.3_1_10 c1 diminuzioni 2 su 5 pendenza 0.2219
+massa [0.     1.5548 0.7937 1.9248 3.0425 2.0135] ge [120, 43, 109, 109, 110, 111]
+L849 0.3_1_10 rumore diminuzioni 0 su 5 pendenza 0.8547
+massa [0.     0.4444 1.6529 4.0671 4.236  6.571 ] ge [120, 83, 100, 90, 82, 72]
+L849 0.3_1_10 mescolato diminuzioni 1 su 5 pendenza nd
+massa [0.     0.     0.     0.0154 0.     0.    ] ge [120, 120, 120, 11, 120, 120]
+L849 0.3_1_5 manu diminuzioni 0 su 5 pendenza 0.9534
+massa [  0.       5.9515  19.2065  38.4069  60.1479 117.6281] ge [120, 55, 42, 16, 19, 0]
+L849 0.3_1_5 c1 diminuzioni 0 su 5 pendenza 0.7041
+massa [ 0.1644  3.24    5.3615  9.9568 17.6154 25.6306] ge [65, 28, 85, 90, 79, 63]
+L849 0.3_1_5 rumore diminuzioni 0 su 5 pendenza 0.9118
+massa [ 0.      2.2152  6.4281 11.24   21.2835 36.7627] ge [120, 77, 96, 90, 79, 67]
+L849 0.3_1_5 mescolato diminuzioni 3 su 5 pendenza nd
+massa [0.0877 0.0753 0.0137 0.0237 0.     0.0716] ge [36, 17, 50, 31, 120, 11]
+L1773 0.3_1_10 manu diminuzioni 1 su 24 pendenza 1.0453
+L1773 0.3_1_10 c1 diminuzioni 5 su 24 pendenza 1.0339
+L1773 0.3_1_10 rumore diminuzioni 1 su 9 pendenza 0.6
+L1773 0.3_1_10 mescolato diminuzioni 2 su 9 pendenza nd
+L1773 0.3_1_5 manu diminuzioni 0 su 24 pendenza 1.016
+L1773 0.3_1_5 c1 diminuzioni 2 su 24 pendenza 1.1882
+L1773 0.3_1_5 rumore diminuzioni 0 su 9 pendenza 0.7883
+L1773 0.3_1_5 mescolato diminuzioni 7 su 9 pendenza nd
+L1701x2 0.3_1_10 manu diminuzioni 0 su 5 pendenza 0.6827
+L1701x2 0.3_1_10 c1 diminuzioni 2 su 5 pendenza 0.1921
+L1701x2 0.3_1_10 rumore diminuzioni 2 su 5 pendenza -1.2055
+L1701x2 0.3_1_10 mescolato diminuzioni 1 su 5 pendenza nd
+L1701x2 0.3_1_5 manu diminuzioni 0 su 5 pendenza 0.7744
+L1701x2 0.3_1_5 c1 diminuzioni 1 su 5 pendenza 0.6995
+L1701x2 0.3_1_5 rumore diminuzioni 1 su 5 pendenza 0.2826
+L1701x2 0.3_1_5 mescolato diminuzioni 3 su 5 pendenza nd

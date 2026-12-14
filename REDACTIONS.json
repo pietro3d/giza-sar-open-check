@@ -1,0 +1,95 @@
+{
+ "note": "Files whose text differs from the sealed originals on the Lab page. Only the surname of a private correspondent and one quoted line of a private email were removed.",
+ "files": [
+  {
+   "file": "tests/sette_filtri/PROTOCOLLO.md",
+   "sha256_originale": "19279894a9f9f21ba5692bc905036004b9f366b1c11c0aaa48a62f3dabdf5ff6",
+   "sha256_qui": "0b4ddb67901c9d8ca5943a5f7321a00664244217b326a8e7b3853aaadcfb0749"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/ESITO.md",
+   "sha256_originale": "a0ad40b996b354ec3f54de59f72dcd906e33b1200da2e92db950d6ea722d6a0e",
+   "sha256_qui": "cd240cfc85ad27b75846452b28bcb563adf5d5d847176e9fa04ed6b9d8aaf8de"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/PROTOCOLLO.md",
+   "sha256_originale": "59a7f71d5c6ed2f2add234a0507c785c0e480b6ba493de55e10b8596c6aa5321",
+   "sha256_qui": "4a4f0035d0a25d1b6c335ae9b8020e5e40ac605952324e26d0b02b1f455699ff"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/PROTOCOL_EN.md",
+   "sha256_originale": "17cbfe136b917a07173a4151e420b22773d9ae1465992890afce2cdcb4f5d3d6",
+   "sha256_qui": "ee94beb2ece9703358b74626a22d85d6c6eb80908a33da3c3cef397a14548948"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/RESULT_EN.md",
+   "sha256_originale": "a08bcdabfcbe4ec096090899a331b4c49c50c5399ebf1e38bed3ba17f99bb84a",
+   "sha256_qui": "87d161e7884835b3c13c86aca24b92da49610cd49f8b1b8315271d1f78258781"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/44_linea_manu_20261203/ESITO.md",
+   "sha256_originale": "a0ad40b996b354ec3f54de59f72dcd906e33b1200da2e92db950d6ea722d6a0e",
+   "sha256_qui": "cd240cfc85ad27b75846452b28bcb563adf5d5d847176e9fa04ed6b9d8aaf8de"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/44_linea_manu_20261203/ESITO.v1_prima_dei_revisori.md",
+   "sha256_originale": "8f647b95e0f790ed8de2c73345982c2f43761f5efdac2bd23ef8d497de1d0ad1",
+   "sha256_qui": "8dd7984ac755d3dc7286c48797ee8bd88494b761d705d9fb39c31dd12264b415"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/44_linea_manu_20261203/ESITO.v2_prima_delle_correzioni_del_revisore.md",
+   "sha256_originale": "8a191685aca2f24017e71ce3a007e37ba869dec6730e0186e142c913ba038e60",
+   "sha256_qui": "11ac5f16cb016a8fb202fba9270fbb724343f7bed44b486ba3ea061dd351519b"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/44_linea_manu_20261203/ESITO.v3_prima_del_secondo_giro.md",
+   "sha256_originale": "1ea69d75828853e314ad722193c84cac49d4b1710dc3a88a00a6ff05d7db028f",
+   "sha256_qui": "38f3114621d3d451627f09a137e0b26cb91487f9bb3060212e650913996ad1cb"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/44_linea_manu_20261203/ESITO.v4_prima_del_terzo_giro.md",
+   "sha256_originale": "be210af69bbebdaa5db71658ff1bb73f7567008ce7a4d370c4e83df396f05c88",
+   "sha256_qui": "8e2014602274179254ff18478a5c0fc063c50279a4304ef02a80c82f218de65b"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/44_linea_manu_20261203/ESITO.v5_prima_del_quarto_giro.md",
+   "sha256_originale": "536332699ffcb3a08694205242716a3f3338e56184c20652d60be1303cfd884f",
+   "sha256_qui": "2d41b8dddccdf4505bc11483752c3cb56977c51eb4c7a02453a9785fe060ae9c"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/44_linea_manu_20261203/ESITO.v6_prima_del_quinto_giro.md",
+   "sha256_originale": "932328513630dcf6c842be9636c8e16db56040b5d351b6ebff5d2614a1690f62",
+   "sha256_qui": "5c9d047f45dd84a173fb5331b7d02a3646a130c29b526fb717e4dc14bcccfc06"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/44_linea_manu_20261203/ESITO.v7_prima_del_sesto_controllo.md",
+   "sha256_originale": "f25a112ea6b1a2826f4b24d6e551dd4697dadd02a0b89bc1a65ef5e01dc7f6a8",
+   "sha256_qui": "7677cf91fc785ebf68591c093ddd12269b7132d55273389ee255abc0f9260c52"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/44_linea_manu_20261203/PROTOCOLLO.md",
+   "sha256_originale": "59a7f71d5c6ed2f2add234a0507c785c0e480b6ba493de55e10b8596c6aa5321",
+   "sha256_qui": "4a4f0035d0a25d1b6c335ae9b8020e5e40ac605952324e26d0b02b1f455699ff"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/PROTOCOL_EN.md",
+   "sha256_originale": "17cbfe136b917a07173a4151e420b22773d9ae1465992890afce2cdcb4f5d3d6",
+   "sha256_qui": "ee94beb2ece9703358b74626a22d85d6c6eb80908a33da3c3cef397a14548948"
+  },
+  {
+   "file": "tests/sette_filtri/linea_intera/line_test_3dec_en/whole_line_package/RESULT_EN.md",
+   "sha256_originale": "a08bcdabfcbe4ec096090899a331b4c49c50c5399ebf1e38bed3ba17f99bb84a",
+   "sha256_qui": "87d161e7884835b3c13c86aca24b92da49610cd49f8b1b8315271d1f78258781"
+  },
+  {
+   "file": "tests/sette_filtri/package_en/seven_gates_package/PROTOCOLLO.md",
+   "sha256_originale": "19279894a9f9f21ba5692bc905036004b9f366b1c11c0aaa48a62f3dabdf5ff6",
+   "sha256_qui": "0b4ddb67901c9d8ca5943a5f7321a00664244217b326a8e7b3853aaadcfb0749"
+  },
+  {
+   "file": "tests/sette_filtri/package_en/seven_gates_package/PROTOCOL_EN.md",
+   "sha256_originale": "87dac67bac36a277ce21cf218639e3d4913ad98eab41f00c1318a50030a57cdd",
+   "sha256_qui": "8e57e74a974ab79301b411ed6eb4c047dd8331ba9d8802766dedbdba22306b79"
+  }
+ ]
+}

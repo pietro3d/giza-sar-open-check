@@ -1,0 +1,362 @@
+{
+ "manu_reale_seconda": {
+  "F1": {
+   "colonna": [
+    55,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    33,
+    125
+   ],
+   "quota": [
+    28,
+    230
+   ],
+   "livelli": [
+    0.571,
+    0.623,
+    0.501
+   ]
+  },
+  "F3": {
+   "colonna": [
+    8,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    2,
+    125
+   ],
+   "quota": [
+    0,
+    230
+   ],
+   "livelli": [
+    0.748,
+    0.698,
+    0.671
+   ]
+  }
+ },
+ "manu_reale_intera": {
+  "F1": {
+   "colonna": [
+    5,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    0,
+    125
+   ],
+   "quota": [
+    57,
+    230
+   ],
+   "livelli": [
+    0.829,
+    0.626,
+    0.504
+   ]
+  },
+  "F3": {
+   "colonna": [
+    35,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    2,
+    125
+   ],
+   "quota": [
+    4,
+    230
+   ],
+   "livelli": [
+    0.909,
+    0.625,
+    0.395
+   ]
+  }
+ },
+ "manu_reale_prima": {
+  "F1": {
+   "colonna": [
+    21,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    11,
+    125
+   ],
+   "quota": [
+    95,
+    230
+   ],
+   "livelli": [
+    0.56,
+    0.557,
+    0.732
+   ]
+  },
+  "F3": {
+   "colonna": [
+    74,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    75,
+    125
+   ],
+   "quota": [
+    145,
+    230
+   ],
+   "livelli": [
+    0.417,
+    0.4,
+    0.58
+   ]
+  }
+ },
+ "c1_reale_intera": {
+  "F1": {
+   "colonna": [
+    33,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    27,
+    125
+   ],
+   "quota": [
+    95,
+    230
+   ],
+   "livelli": [
+    0.507,
+    0.775,
+    0.498
+   ]
+  },
+  "F3": {
+   "colonna": [
+    38,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    22,
+    125
+   ],
+   "quota": [
+    99,
+    230
+   ],
+   "livelli": [
+    0.687,
+    0.587,
+    0.492
+   ]
+  }
+ },
+ "c2_reale_intera": {
+  "F1": {
+   "colonna": [
+    13,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    3,
+    125
+   ],
+   "quota": [
+    25,
+    230
+   ],
+   "livelli": [
+    0.557,
+    0.582,
+    0.752
+   ]
+  },
+  "F3": {
+   "colonna": [
+    49,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    42,
+    125
+   ],
+   "quota": [
+    51,
+    230
+   ],
+   "livelli": [
+    0.513,
+    0.492,
+    0.67
+   ]
+  }
+ },
+ "manu_rumore_intera": {
+  "F1": {
+   "colonna": [
+    18,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    50,
+    125
+   ],
+   "quota": [
+    136,
+    230
+   ],
+   "livelli": [
+    0.697,
+    0.526,
+    0.386
+   ]
+  },
+  "F3": {
+   "colonna": [
+    12,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    73,
+    125
+   ],
+   "quota": [
+    165,
+    230
+   ],
+   "livelli": [
+    0.489,
+    0.593,
+    0.416
+   ]
+  }
+ },
+ "c1_reale_seconda": {
+  "F1": {
+   "colonna": [
+    6,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    0,
+    125
+   ],
+   "quota": [
+    8,
+    230
+   ],
+   "livelli": [
+    0.795,
+    0.674,
+    0.588
+   ]
+  },
+  "F3": {
+   "colonna": [
+    6,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    21,
+    125
+   ],
+   "quota": [
+    91,
+    230
+   ],
+   "livelli": [
+    0.413,
+    0.795,
+    0.553
+   ]
+  }
+ },
+ "c2_reale_seconda": {
+  "F1": {
+   "colonna": [
+    58,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    49,
+    125
+   ],
+   "quota": [
+    148,
+    230
+   ],
+   "livelli": [
+    0.429,
+    0.718,
+    0.45
+   ]
+  },
+  "F3": {
+   "colonna": [
+    48,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    44,
+    125
+   ],
+   "quota": [
+    205,
+    230
+   ],
+   "livelli": [
+    0.355,
+    0.754,
+    0.472
+   ]
+  }
+ },
+ "manu_rumore_seconda": {
+  "F1": {
+   "colonna": [
+    106,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    99,
+    125
+   ],
+   "quota": [
+    107,
+    230
+   ],
+   "livelli": [
+    0.29,
+    0.459,
+    0.562
+   ]
+  },
+  "F3": {
+   "colonna": [
+    104,
+    136
+   ],
+   "posizione_lungo_la_linea": [
+    75,
+    125
+   ],
+   "quota": [
+    8,
+    230
+   ],
+   "livelli": [
+    0.47,
+    0.433,
+    0.538
+   ]
+  }
+ }
+}

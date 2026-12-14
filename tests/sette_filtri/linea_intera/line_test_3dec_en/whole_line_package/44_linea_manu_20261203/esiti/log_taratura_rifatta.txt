@@ -1,0 +1,12 @@
+falsi positivi su 200 mappe casuali lisciate: {'quota': 8, 'quota_libera': 8, 'posizione': 9, 'una_delle_2': 16}
+sagoma piantata a 2 sigma: {'posizione': (42, 136), 'quota': (0, 230), 'quota_libera': (83, 230), 'due_d': (516, 32885)} True
+sagoma piantata 20 a ovest: {'posizione': (92, 136), 'quota': (205, 230), 'quota_libera': (18, 230)} dp -20
+colonna accesa a tutte le quote: {'posizione': (0, 136), 'quota': (80, 230), 'quota_libera': (82, 230)} False
+ampiezza 1 sigma, sagoma spostata di 0: riconosciuta su 30 prove -> {'quota': 19, 'quota_libera': 5, 'dp_giusto': 18}
+ampiezza 1 sigma, sagoma spostata di -20: riconosciuta su 30 prove -> {'quota': 2, 'quota_libera': 5, 'dp_giusto': 17}
+ampiezza 2 sigma, sagoma spostata di 0: riconosciuta su 30 prove -> {'quota': 28, 'quota_libera': 21, 'dp_giusto': 28}
+ampiezza 2 sigma, sagoma spostata di -20: riconosciuta su 30 prove -> {'quota': 0, 'quota_libera': 22, 'dp_giusto': 30}
+ampiezza 3 sigma, sagoma spostata di 0: riconosciuta su 30 prove -> {'quota': 30, 'quota_libera': 30, 'dp_giusto': 30}
+ampiezza 3 sigma, sagoma spostata di -20: riconosciuta su 30 prove -> {'quota': 0, 'quota_libera': 28, 'dp_giusto': 30}
+ampiezza 4 sigma, sagoma spostata di 0: riconosciuta su 30 prove -> {'quota': 30, 'quota_libera': 30, 'dp_giusto': 30}
+ampiezza 4 sigma, sagoma spostata di -20: riconosciuta su 30 prove -> {'quota': 0, 'quota_libera': 30, 'dp_giusto': 30}

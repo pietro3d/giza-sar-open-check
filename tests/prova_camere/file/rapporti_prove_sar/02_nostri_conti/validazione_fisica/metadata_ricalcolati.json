@@ -1,0 +1,73 @@
+{
+  "source_code_sha256": "d21bcbf1f7a838c15ee3eacbf781cf8edf92cee4b03fbf97ff6522d238eadd67",
+  "scenes": [
+    {
+      "file": "~/sar/data/meta_1004.json",
+      "sha256": "a878a0c1a23f6a4148d6fe64c365c8e470487c53b24bfe6023685876568f3598",
+      "start_timestamp": "2024-10-04T00:19:39.678111280Z",
+      "stop_timestamp": "2024-10-04T00:20:12.546729020Z",
+      "duration_s_exact_decimal": "32.868617740",
+      "carrier_hz": 9600000000.0,
+      "radar_wavelength_m": 0.031228381041666666,
+      "prf_min_hz": 10121.457489878543,
+      "prf_max_hz": 10235.274851247339,
+      "prf_median_of_records_hz": 10201.860819413461,
+      "prf_record_count": 61,
+      "pulse_duration_min_s": 1.9541333333333332e-05,
+      "pulse_duration_max_s": 1.9541333333333332e-05,
+      "pulse_bandwidth_min_hz": 599999999.9999999,
+      "pulse_bandwidth_max_hz": 599999999.9999999,
+      "slant_range_to_scene_reference_m": 754207.8736833517,
+      "slant_range_to_center_pixel_target_m": 754214.369193111,
+      "platform_ecef_speed_m_s": 7263.627439456258,
+      "velocity_conversion_per_s": 0.009630802982714333,
+      "look_direction": "left",
+      "incidence_angle_deg": 38.57864091319983,
+      "transmit_antenna_gain_as_recorded": 49.58,
+      "processed_azimuth_bandwidth_hz": 130280.74917132837
+    },
+    {
+      "file": "~/sar/data/meta_0916.json",
+      "sha256": "1826640092384b7980e03f5fa30fe0d352517b7c655a0907f2e98ec7688d4a37",
+      "start_timestamp": "2024-09-16T21:57:11.063460090Z",
+      "stop_timestamp": "2024-09-16T21:57:42.910579579Z",
+      "duration_s_exact_decimal": "31.847119489",
+      "carrier_hz": 9649999872.0,
+      "radar_wavelength_m": 0.03106657637062402,
+      "prf_min_hz": 9710.497695375214,
+      "prf_max_hz": 9796.750091436334,
+      "prf_median_of_records_hz": 9770.204783492261,
+      "prf_record_count": 57,
+      "pulse_duration_min_s": 2.0416e-05,
+      "pulse_duration_max_s": 2.0416e-05,
+      "pulse_bandwidth_min_hz": 499999999.99999994,
+      "pulse_bandwidth_max_hz": 499999999.99999994,
+      "slant_range_to_scene_reference_m": 818536.6787081526,
+      "slant_range_to_center_pixel_target_m": 818542.0749753973,
+      "platform_ecef_speed_m_s": 7266.528383736371,
+      "velocity_conversion_per_s": 0.008877462150144204,
+      "look_direction": "right",
+      "incidence_angle_deg": 44.892177802865035,
+      "transmit_antenna_gain_as_recorded": 49.58,
+      "processed_azimuth_bandwidth_hz": 117716.15779320171
+    }
+  ],
+  "interpretation_limits": [
+    "La mediana dei record PRF non e una media temporale pesata ne la sequenza esatta degli impulsi.",
+    "La banda azimutale processata non e la frequenza di campionamento del moto.",
+    "R e V sono riferimenti al centro apertura, non un modello completo di focalizzazione PFA.",
+    "Il guadagno antenna e riportato come nel file; non e potenza trasmessa.",
+    "Il fattore V/R converte offset azimutali in velocita LOS nel modello locale, non in profondita."
+  ],
+  "inputs_not_available_for_absolute_subsurface_prediction": [
+    "Energia per impulso o potenza trasmessa utilizzabile per il bilancio termoacustico.",
+    "Assorbimento e conversione termoelastica della superficie reale durante il passaggio.",
+    "Modello elastico e attenuazione del sito, incluse fratture e acqua.",
+    "Sorgenti sismiche e misure di moto sincronizzate alle acquisizioni."
+  ],
+  "conditional_example_not_a_measurement": {
+    "depth_m_assumed": 648.0,
+    "velocity_m_s_assumed": 6000.0,
+    "vertical_two_way_travel_time_s": 0.216
+  }
+}

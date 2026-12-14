@@ -1,0 +1,143 @@
+{
+ "linea_vera_meno_F1_F1m_quota": {
+  "minimo": 16,
+  "massimo": 47,
+  "varianti": 16
+ },
+ "celle_che_toccano": {
+  "c1_reale_seconda": {
+   "F3_scatta": [
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "J_a_P131": 0
+  },
+  "c2_reale_seconda": {
+   "F3_scatta": [
+    8,
+    9,
+    10,
+    50
+   ],
+   "J_a_P131": 0
+  },
+  "manu_rumore_seconda": {
+   "F3_scatta": [
+    128,
+    129
+   ],
+   "J_a_P131": 0
+  },
+  "manu_reale_seconda": {
+   "F3_scatta": [
+    89,
+    90,
+    91,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "J_a_P131": 6
+  }
+ },
+ "famiglie": {
+  "c1_reale_seconda P115-130": {
+   "F1": 20,
+   "F1m": 21,
+   "F2": 24,
+   "F0": 36
+  },
+  "c1_reale_seconda P32-35": {
+   "F3": 7,
+   "F0": 4
+  },
+  "manu_reale_seconda P123-133": {
+   "F2": 12,
+   "F3": 37,
+   "F0": 6
+  },
+  "c2_reale_intera P132-136": {
+   "F1": 11,
+   "F1m": 22,
+   "F2": 6,
+   "F0": 11
+  },
+  "manu_rumore_intera P72-82": {
+   "F1": 27,
+   "F1m": 19,
+   "F2": 17,
+   "F3": 7,
+   "F0": 16
+  },
+  "manu_rumore_seconda": {
+   "F1": 14,
+   "F1m": 4,
+   "F2": 13,
+   "F3": 6,
+   "F0": 6
+  }
+ },
+ "componenti": {
+  "c1_reale_seconda P115-130": {
+   "ar": 27,
+   "r": 74
+  },
+  "c1_reale_seconda P125-130": {
+   "ar": 7,
+   "r": 54
+  },
+  "manu_reale_seconda P123-133": {
+   "ar": 29,
+   "r": 26
+  },
+  "c2_reale_intera P132-136": {
+   "ar": 27,
+   "r": 23
+  }
+ },
+ "F1_F1m_con_una_congiunta": {
+  "manu_reale_seconda": [],
+  "manu_reale_intera": [],
+  "manu_reale_prima": [
+   "F1m|ar|2500",
+   "F1m|r|1300",
+   "F1m|r|2500",
+   "F1|ar|1300",
+   "F1|ar|1990",
+   "F1|ar|2500",
+   "F1|r|1300",
+   "F1|r|1990",
+   "F1|r|2500"
+  ]
+ },
+ "c1_reale_seconda F1|r|1990 congiunte": [
+  125,
+  126,
+  127,
+  128,
+  129,
+  130
+ ],
+ "c1_reale_seconda P130": [
+  "F1m|r|1300",
+  "F1m|r|1990",
+  "F1m|r|2500",
+  "F1|r|1300",
+  "F1|r|1990"
+ ]
+}

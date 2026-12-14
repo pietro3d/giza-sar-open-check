@@ -1,0 +1,3 @@
+2026-12-01T09:11:24Z filtri.py riscritto per velocità (apertura per raddoppio, np.max con where): mappe identiche alla versione sigillata su 270 combinazioni casuali e sul file reale piana W=1000; fit interrotto a 14/102 e ripreso
+2026-12-01T09:30:44Z traccia_riflettore.py: corretta la precedenza nel nome del file di uscita (errore mio al salvataggio, i 3 tracking di A2-bis rifatti); nessun'altra modifica
+2026-12-01T10:08:51Z ESITO.md corretto dopo la revisione indipendente (copia di prima conservata)

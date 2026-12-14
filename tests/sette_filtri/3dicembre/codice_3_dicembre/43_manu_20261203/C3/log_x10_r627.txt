@@ -1,0 +1,1 @@
+{'fattore': 10.0, 'rms_ampiezza_striscia': 177.21078206325515, 'righe_di_scarto': 627, 'metri_azimut': 41.151264, 'riga_riflettore_min_max': [39884, 39884], 'riga_linea_min_max': [39257, 39257], 'errore_DFT': 5.237977635241673e-12, 'secondi': 554.0009544390005}
